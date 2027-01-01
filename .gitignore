@@ -1,0 +1,20 @@
+# Never commit game saves, password files, secrets or local working files.
+node_modules/
+*.orig
+*.bak
+*.tmp
+*.log
+*.sav
+*.met
+SaveData.dat
+Password.json
+PlayerPassword.json
+.env
+.env.*
+*.pem.key
+*.p12
+Thumbs.db
+.DS_Store
+dist/
+# Local state of deployment tools.
+.wrangler/

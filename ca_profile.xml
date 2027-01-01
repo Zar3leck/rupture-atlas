@@ -1,0 +1,9 @@
+<CommunityApplications>
+  <Profile>
+    Hi, I'm Zar3leck. I run my game servers on Unraid and I build Rupture Atlas, an open source dedicated server for StarRupture with its own web interface: live map, saves and archives, game settings, players. I share it here so that anyone can host a server without touching a command line.
+  </Profile>
+  <Icon>https://raw.githubusercontent.com/Zar3leck/rupture-atlas/main/web/assets/icons/round-96.png</Icon>
+  <WebPage>https://rupture-atlas.com/</WebPage>
+  <DonateLink>https://ko-fi.com/zareleck</DonateLink>
+  <DonateText>Support the development of Rupture Atlas</DonateText>
+</CommunityApplications>

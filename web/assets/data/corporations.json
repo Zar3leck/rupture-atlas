@@ -1,0 +1,6071 @@
+{
+ "version": 1,
+ "build": "27247824",
+ "corporations": [
+  {
+   "id": "CleverCorporation",
+   "asset": "CD_CleverCorp",
+   "textKey": "CleverCorp",
+   "name": {
+    "en": "Clever Robotics",
+    "fr": "Clever Robotics",
+    "de": "Clever Robotics",
+    "es": "Clever Robotics",
+    "pl": "Clever Robotics",
+    "pt-BR": "Clever Robotics",
+    "ru": "Clever Robotics",
+    "ja": "Clever Robotics",
+    "ko": "클레버 로보틱스",
+    "th": "เคลเวอร์ โรโบติกส์",
+    "zh-Hans": "智械科技",
+    "zh-Hant": "智械科技"
+   },
+   "description": {
+    "en": "A drone and logistics corporation.",
+    "fr": "Une société spécialisée dans les drones et la logistique.",
+    "de": "Ein Unternehmen im Bereich Drohnen und Logistik.",
+    "es": "Una corporación de drones y logística.",
+    "pl": "Korporacja dronowo-logistyczna.",
+    "pt-BR": "Corporação de drones e logística.",
+    "ru": "Компания, занимающаяся дронами и перевозкой.",
+    "ja": "ドローンおよびロジスティクスの会社。",
+    "ko": "드론 및 물류 기업입니다.",
+    "th": "บริษัทด้านโดรนและโลจิสติกส์",
+    "zh-Hans": "一家无人机与物流公司。",
+    "zh-Hant": "一家無人機與物流公司。"
+   },
+   "logo": "/assets/corporations/clever-128.png",
+   "levels": [
+    {
+     "level": 1,
+     "reputationRequired": 0,
+     "buildings": [
+      {
+       "id": "BD_ResearchTerminal",
+       "name": {
+        "en": "Corpo Terminal",
+        "fr": "Terminal des sociétés",
+        "de": "Konzernterminal",
+        "es": "Terminal de corporaciones",
+        "pl": "Terminal Korporacji",
+        "pt-BR": "Terminal das Corporações",
+        "ru": "Терминал корпораций",
+        "ja": "会社ターミナル",
+        "ko": "기업 터미널",
+        "th": "เทอร์มินัลบริษัท",
+        "zh-Hans": "公司终端",
+        "zh-Hant": "公司終端"
+       },
+       "icon": "/assets/items/t_researchterminal_icon-64.png"
+      },
+      {
+       "id": "BD_DroneRailT1",
+       "name": {
+        "en": "Rail v.1",
+        "fr": "Rail v1",
+        "de": "Schiene V. 1",
+        "es": "Raíl v. 1",
+        "pl": "Szyna v.1",
+        "pt-BR": "Trilhos v.1",
+        "ru": "Рельс вер.1",
+        "ja": "レール v.1",
+        "ko": "레일 v.1",
+        "th": "รางเวอร์ชัน 1",
+        "zh-Hans": "轨道 v.1",
+        "zh-Hant": "軌道 v.1"
+       },
+       "icon": "/assets/items/t_dronerailt1_icon-64.png"
+      },
+      {
+       "id": "BD_DronePole_320",
+       "name": {
+        "en": "Rail Support",
+        "fr": "Pilier de rails",
+        "de": "Schienenstütze",
+        "es": "Soporte de raíl",
+        "pl": "Wsparcie Szyn",
+        "pt-BR": "Suporte de Trilho",
+        "ru": "Опора рельсов",
+        "ja": "レールサポート",
+        "ko": "레일 지지대",
+        "th": "ตัวรองรับราง",
+        "zh-Hans": "轨道支撑架",
+        "zh-Hant": "軌道支撐架"
+       },
+       "icon": "/assets/items/t_dronerailsupport_icon-64.png"
+      },
+      {
+       "id": "BD_DroneJunction_4_320",
+       "name": {
+        "en": "Rail Connector",
+        "fr": "Connecteur de rails",
+        "de": "Schienenverbindung",
+        "es": "Conector de raíles",
+        "pl": "Łącznik Szyn",
+        "pt-BR": "Conector de trilhos",
+        "ru": "Коннектор рельсов",
+        "ja": "レールコネクター",
+        "ko": "레일 연결 장치",
+        "th": "ตัวเชื่อมต่อราง",
+        "zh-Hans": "轨道连接器",
+        "zh-Hant": "軌道連接器"
+       },
+       "icon": "/assets/items/t_dronejunction_4_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 2,
+     "reputationRequired": 200,
+     "buildings": [
+      {
+       "id": "BD_PersonalStorage",
+       "name": {
+        "en": "Personal Storage",
+        "fr": "Coffre personnel",
+        "de": "Persönliches Lager",
+        "es": "Almacén personal",
+        "pl": "Osobista Skrzynka",
+        "pt-BR": "Armazenamento Pessoal",
+        "ru": "Личное хранилище",
+        "ja": "個人用格納箱",
+        "ko": "개인용 보관함",
+        "th": "ที่เก็บของส่วนตัว",
+        "zh-Hans": "私人储物箱",
+        "zh-Hant": "私人儲物箱"
+       },
+       "icon": "/assets/items/t_personalstorage-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 3,
+     "reputationRequired": 1500,
+     "buildings": [
+      {
+       "id": "BD_ResourceRedistributor",
+       "name": {
+        "en": "Storage Depot v.1",
+        "fr": "Entrepôt v1",
+        "de": "Lagerdepot V. 1",
+        "es": "Depósito de almacenamiento v. 1",
+        "pl": "Magazyn v.1",
+        "pt-BR": "Depósito de Armazenamento v.1",
+        "ru": "Склад хранения вер.1",
+        "ja": "ストレージデポ v.1",
+        "ko": "보관 창고 v.1",
+        "th": "คลังเก็บของเวอร์ชัน 1",
+        "zh-Hans": "储物仓库 v.1",
+        "zh-Hant": "儲物倉庫 v.1"
+       },
+       "icon": "/assets/items/t_resourceredistributor_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [
+      {
+       "id": "BR_PersonalStorageBig",
+       "name": {
+        "en": "Large Personal Storage",
+        "fr": "Grand coffre personnel",
+        "de": "Großes persönliches Lager",
+        "es": "Almacén personal grande",
+        "pl": "Duża Szafka Osobista",
+        "pt-BR": "Armazenamento Pessoal Grande",
+        "ru": "Большое личное хранилище",
+        "ja": "大型個人用格納箱",
+        "ko": "대형 개인용 보관함",
+        "th": "ที่เก็บของส่วนตัวขนาดใหญ่",
+        "zh-Hans": "大型私人储物箱",
+        "zh-Hant": "大型私人儲物箱"
+       },
+       "icon": "/assets/items/t_personalstoragebig-64.png",
+       "building": "BD_PersonalStorageBig"
+      }
+     ],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 4,
+     "reputationRequired": 6400,
+     "buildings": [],
+     "items": [],
+     "upgrades": [
+      {
+       "id": "BR_RailT2",
+       "name": {
+        "en": "Rail v.2",
+        "fr": "Rail v2",
+        "de": "Schiene V. 2",
+        "es": "Raíl v. 2",
+        "pl": "Szyna v.2",
+        "pt-BR": "Trilhos v.2",
+        "ru": "Рельс вер.2",
+        "ja": "レール v.2",
+        "ko": "레일 v.2",
+        "th": "รางเวอร์ชัน 2",
+        "zh-Hans": "轨道 v.2",
+        "zh-Hant": "軌道 v.2"
+       },
+       "icon": "/assets/items/t_dronerailt2_icon-64.png",
+       "building": "BD_DroneRailT2"
+      }
+     ],
+     "collections": [
+      {
+       "id": "BuildingDroneCollection",
+       "name": {
+        "en": "Building Drone",
+        "fr": "Drone de construction",
+        "de": "Baudrohne",
+        "es": "Dron de construcción",
+        "pl": "Dron Budowlany",
+        "pt-BR": "Drone de Construção",
+        "ru": "Дрон-строитель",
+        "ja": "建設ドローン",
+        "ko": "건설 드론",
+        "th": "โดรนก่อสร้าง",
+        "zh-Hans": "建造无人机",
+        "zh-Hant": "建造無人機"
+       },
+       "icon": "/assets/items/t_bulidingdronecollection_icon-64.png"
+      }
+     ],
+     "features": [
+      "BuildingDrone"
+     ],
+     "inventorySlots": 0
+    },
+    {
+     "level": 5,
+     "reputationRequired": 17600,
+     "buildings": [
+      {
+       "id": "BD_DroneLane_3_320",
+       "name": {
+        "en": "Multirail 3",
+        "fr": "Multirail 3",
+        "de": "Multischiene 3",
+        "es": "Multirraíl 3",
+        "pl": "Multiszyna 3",
+        "pt-BR": "Multitrilhos 3",
+        "ru": "Многорельс 3",
+        "ja": "マルチレール3",
+        "ko": "멀티레일 3",
+        "th": "รางหลายสาย 3",
+        "zh-Hans": "三轨连接器",
+        "zh-Hant": "三軌連接器"
+       },
+       "icon": "/assets/items/t_dronelane_3_icon-64.png"
+      },
+      {
+       "id": "BD_DroneMerger_3To1_320",
+       "name": {
+        "en": "Rail Modulator 3",
+        "fr": "Modulateur de rails - 3",
+        "de": "Schienenmodulator 3",
+        "es": "Modulador de raíles 3",
+        "pl": "Modulator Szyn 3",
+        "pt-BR": "Modulador de Trilhos 3",
+        "ru": "Модулятор рельсов 3",
+        "ja": "レールモジュレーター3",
+        "ko": "레일 모듈레이터 3",
+        "th": "ตัวควบคุมราง 3",
+        "zh-Hans": "三向轨道调制器",
+        "zh-Hant": "三向軌道調變器"
+       },
+       "icon": "/assets/items/t_dronemerger3to1_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 6,
+     "reputationRequired": 37800,
+     "buildings": [
+      {
+       "id": "BD_Zipline_320",
+       "name": {
+        "en": "Zipline Pole",
+        "fr": "Pylône de tyrolienne",
+        "de": "Seilrutschenmast",
+        "es": "Poste de tirolina",
+        "pl": "Wspornik Tyrolki",
+        "pt-BR": "Poste de Tirolesa",
+        "ru": "Столб троса",
+        "ja": "ジップラインポール",
+        "ko": "집라인 기둥",
+        "th": "เสาซิปไลน์",
+        "zh-Hans": "滑索支架",
+        "zh-Hant": "滑索支架"
+       },
+       "icon": "/assets/items/t_zipline_icon-64.png"
+      },
+      {
+       "id": "BD_ZipRail",
+       "name": {
+        "en": "Zipline",
+        "fr": "Tyrolienne",
+        "de": "Seilrutsche",
+        "es": "Tirolina",
+        "pl": "Tyrolka",
+        "pt-BR": "Tirolesa",
+        "ru": "Трос",
+        "ja": "ジップライン",
+        "ko": "집라인",
+        "th": "ซิปไลน์",
+        "zh-Hans": "滑索",
+        "zh-Hant": "滑索"
+       },
+       "icon": "/assets/items/t_ziplinerail_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [
+      {
+       "id": "BR_Storage",
+       "name": {
+        "en": "Storage Depot v.2",
+        "fr": "Entrepôt v2",
+        "de": "Lagerdepot V. 2",
+        "es": "Depósito de almacenamiento v. 2",
+        "pl": "Magazyn v.2",
+        "pt-BR": "Depósito de Armazenamento v.2",
+        "ru": "Склад хранения вер.2",
+        "ja": "ストレージデポ v.2",
+        "ko": "보관 창고 v.2",
+        "th": "คลังเก็บของเวอร์ชัน 2",
+        "zh-Hans": "储物仓库 v.2",
+        "zh-Hant": "儲物倉庫 v.2"
+       },
+       "icon": "/assets/items/t_storage_icon-64.png",
+       "building": "BD_Storage"
+      }
+     ],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 7,
+     "reputationRequired": 69700,
+     "buildings": [
+      {
+       "id": "BD_PackageSender",
+       "name": {
+        "en": "Cargo Dispatcher",
+        "fr": "Expéditeur de cargaison",
+        "de": "Frachtversender",
+        "es": "Emisor de mercancía",
+        "pl": "Punkt Nadawczy i Odbiorczy",
+        "pt-BR": "Remetente de Carga",
+        "ru": "Устройство отправки грузов",
+        "ja": "貨物センダー",
+        "ko": "화물 발송기",
+        "th": "เครื่องส่งสินค้า",
+        "zh-Hans": "货物发送器",
+        "zh-Hant": "貨物發送器"
+       },
+       "icon": "/assets/items/t_packagesender_icon-64.png"
+      },
+      {
+       "id": "BD_PackageReceiver",
+       "name": {
+        "en": "Cargo Receiver",
+        "fr": "Récepteur de cargaison",
+        "de": "Frachtempfänger",
+        "es": "Receptor de mercancía",
+        "pl": "Punkt Odbiorczy",
+        "pt-BR": "Recebedor de Carga",
+        "ru": "Устройство получения грузов",
+        "ja": "貨物レシーバー",
+        "ko": "화물 수취기",
+        "th": "เครื่องรับสินค้า",
+        "zh-Hans": "货物接收器",
+        "zh-Hant": "貨物接收器"
+       },
+       "icon": "/assets/items/t_packagereceiver_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [
+      {
+       "id": "BR_RailT3",
+       "name": {
+        "en": "Rail v.3",
+        "fr": "Rail v3",
+        "de": "Schiene V. 3",
+        "es": "Raíl v. 3",
+        "pl": "Szyna v.3",
+        "pt-BR": "Trilhos v.3",
+        "ru": "Рельс вер.3",
+        "ja": "レール v.3",
+        "ko": "레일 v.3",
+        "th": "รางเวอร์ชัน 3",
+        "zh-Hans": "轨道 v.3",
+        "zh-Hant": "軌道 v.3"
+       },
+       "icon": "/assets/items/t_dronerailt3_icon-64.png",
+       "building": "BD_DroneRailT3"
+      }
+     ],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 8,
+     "reputationRequired": 116000,
+     "buildings": [
+      {
+       "id": "BD_DroneRoundabout_2x2_320",
+       "name": {
+        "en": "Drone Roundabout",
+        "fr": "Connecteur de rails radial",
+        "de": "Radiale Schienenverbindung",
+        "es": "Conector radial de raíles",
+        "pl": "Rondo Dronowe",
+        "pt-BR": "Conector de Trilho Radial",
+        "ru": "Радиальный коннектор рельсов",
+        "ja": "ラジアルレールコネクター",
+        "ko": "방사형 레일 연결 장치",
+        "th": "ตัวเชื่อมต่อรางแบบรัศมี",
+        "zh-Hans": "径向轨道连接器",
+        "zh-Hant": "徑向軌道連接器"
+       },
+       "icon": "/assets/items/t_roundabout_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [
+      {
+       "id": "BR_StorageDepot",
+       "name": {
+        "en": "Expandable Storage",
+        "fr": "Coffre extensible",
+        "de": "Erweiterbares Lager",
+        "es": "Almacén ampliable",
+        "pl": "Rozciągalny Magazyn",
+        "pt-BR": "Armazenamento Expansível",
+        "ru": "Расширяемое хранилище",
+        "ja": "拡張可能ストレージ",
+        "ko": "확장형 보관함",
+        "th": "ที่เก็บของแบบขยายได้",
+        "zh-Hans": "可扩展仓库",
+        "zh-Hant": "可擴展倉庫"
+       },
+       "icon": "/assets/items/t_storagedepot_icon-64.png",
+       "building": "BD_StorageDepot"
+      }
+     ],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 9,
+     "reputationRequired": 179400,
+     "buildings": [
+      {
+       "id": "BD_Teleporter",
+       "name": {
+        "en": "Teleporter",
+        "fr": "Téléporteur",
+        "de": "Teleporter",
+        "es": "Teletransportador",
+        "pl": "Teleporter",
+        "pt-BR": "Teletransporte",
+        "ru": "Телепорт",
+        "ja": "テレポーター",
+        "ko": "텔레포터",
+        "th": "เครื่องเทเลพอร์ต",
+        "zh-Hans": "传送器",
+        "zh-Hant": "傳送器"
+       },
+       "icon": "/assets/items/t_teleporter_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 10,
+     "reputationRequired": 262600,
+     "buildings": [
+      {
+       "id": "BD_DroneLane_5_320",
+       "name": {
+        "en": "Multirail 5",
+        "fr": "Multirail 5",
+        "de": "Multischiene 5",
+        "es": "Multirraíl 5",
+        "pl": "Multiszyna 5",
+        "pt-BR": "Multitrilhos 5",
+        "ru": "Многорельс 5",
+        "ja": "マルチレール5",
+        "ko": "멀티레일 5",
+        "th": "รางหลายสาย 5",
+        "zh-Hans": "五轨连接器",
+        "zh-Hant": "五軌連接器"
+       },
+       "icon": "/assets/items/t_dronelane_5_icon-64.png"
+      },
+      {
+       "id": "BD_DroneMerger_5To1_320",
+       "name": {
+        "en": "Rail Modulator 5",
+        "fr": "Modulateur de rails - 5",
+        "de": "Schienenmodulator 5",
+        "es": "Modulador de raíles 5",
+        "pl": "Modulator Szyn 5",
+        "pt-BR": "Modulador de Trilhos 5",
+        "ru": "Модулятор рельсов 5",
+        "ja": "レールモジュレーター5",
+        "ko": "레일 모듈레이터 5",
+        "th": "ตัวควบคุมราง 5",
+        "zh-Hans": "五向轨道调制器",
+        "zh-Hant": "五向軌道調變器"
+       },
+       "icon": "/assets/items/t_dronemerger5to1_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 11,
+     "reputationRequired": 368300,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_QuartzOre",
+       "name": {
+        "en": "Quartz Ore",
+        "fr": "Minerai de quartz",
+        "de": "Quarzerz",
+        "es": "Cuarzo en bruto",
+        "pl": "Ruda Kwarcu",
+        "pt-BR": "Minério de Quartzo",
+        "ru": "Кварцевая руда",
+        "ja": "クオーツ鉱石",
+        "ko": "석영 광석",
+        "th": "แร่ควอตซ์",
+        "zh-Hans": "石英矿石",
+        "zh-Hant": "石英礦石"
+       },
+       "icon": "/assets/items/t_quartzore_icon-64.png",
+       "amount": 50
+      }
+     ],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 12,
+     "reputationRequired": 499200,
+     "buildings": [
+      {
+       "id": "BD_UniversalStorage",
+       "name": {
+        "en": "Multistorage",
+        "fr": "Multistockage",
+        "de": "Multilager",
+        "es": "Multialmacén",
+        "pl": "Multimagazyn",
+        "pt-BR": "Multiarmazenamento",
+        "ru": "Мультисклад",
+        "ja": "マルチストレージ",
+        "ko": "다중 보관함",
+        "th": "ที่เก็บของหลายชนิด",
+        "zh-Hans": "多功能仓库",
+        "zh-Hant": "多功能倉庫"
+       },
+       "icon": "/assets/items/t_universalstorage_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 13,
+     "reputationRequired": 658000,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_QuartzOre",
+       "name": {
+        "en": "Quartz Ore",
+        "fr": "Minerai de quartz",
+        "de": "Quarzerz",
+        "es": "Cuarzo en bruto",
+        "pl": "Ruda Kwarcu",
+        "pt-BR": "Minério de Quartzo",
+        "ru": "Кварцевая руда",
+        "ja": "クオーツ鉱石",
+        "ko": "석영 광석",
+        "th": "แร่ควอตซ์",
+        "zh-Hans": "石英矿石",
+        "zh-Hant": "石英礦石"
+       },
+       "icon": "/assets/items/t_quartzore_icon-64.png",
+       "amount": 70
+      }
+     ],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 14,
+     "reputationRequired": 847400,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_QuartzOre",
+       "name": {
+        "en": "Quartz Ore",
+        "fr": "Minerai de quartz",
+        "de": "Quarzerz",
+        "es": "Cuarzo en bruto",
+        "pl": "Ruda Kwarcu",
+        "pt-BR": "Minério de Quartzo",
+        "ru": "Кварцевая руда",
+        "ja": "クオーツ鉱石",
+        "ko": "석영 광석",
+        "th": "แร่ควอตซ์",
+        "zh-Hans": "石英矿石",
+        "zh-Hant": "石英礦石"
+       },
+       "icon": "/assets/items/t_quartzore_icon-64.png",
+       "amount": 100
+      }
+     ],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    }
+   ],
+   "reputationItems": [
+    {
+     "id": "I_WolframBar",
+     "name": {
+      "en": "Wolfram Bar",
+      "fr": "Lingot de tungstène",
+      "de": "Wolframbarren",
+      "es": "Barra de wolframio",
+      "pl": "Sztabka Wolframu",
+      "pt-BR": "Barra de Tungstênio",
+      "ru": "Вольфрамовый слиток",
+      "ja": "タングステンバー",
+      "ko": "울프럼 바",
+      "th": "แท่งวูลแฟรม",
+      "zh-Hans": "钨条",
+      "zh-Hant": "鎢條"
+     },
+     "icon": "/assets/items/t_wolframbar_icon-64.png",
+     "points": 1,
+     "level": 1,
+     "recipe": "CrItemRecipeData_2147479155",
+     "inExportTable": true
+    },
+    {
+     "id": "I_WolframBar",
+     "name": {
+      "en": "Wolfram Bar",
+      "fr": "Lingot de tungstène",
+      "de": "Wolframbarren",
+      "es": "Barra de wolframio",
+      "pl": "Sztabka Wolframu",
+      "pt-BR": "Barra de Tungstênio",
+      "ru": "Вольфрамовый слиток",
+      "ja": "タングステンバー",
+      "ko": "울프럼 바",
+      "th": "แท่งวูลแฟรม",
+      "zh-Hans": "钨条",
+      "zh-Hant": "鎢條"
+     },
+     "icon": "/assets/items/t_wolframbar_icon-64.png",
+     "points": 1,
+     "level": 2,
+     "recipe": "CrItemRecipeData_2147479151",
+     "inExportTable": true
+    },
+    {
+     "id": "I_WolframWire",
+     "name": {
+      "en": "Wolfram Wire",
+      "fr": "Fil de tungstène",
+      "de": "Wolframdraht",
+      "es": "Hilo de wolframio",
+      "pl": "Drut Wolframowy",
+      "pt-BR": "Fio de Tungstênio",
+      "ru": "Вольфрамовая проволока",
+      "ja": "タングステンワイヤー",
+      "ko": "울프럼 와이어",
+      "th": "เส้นลวดวูลแฟรม",
+      "zh-Hans": "钨丝",
+      "zh-Hant": "鎢絲"
+     },
+     "icon": "/assets/items/t_wolframwire_icon-64.png",
+     "points": 5,
+     "level": 2,
+     "recipe": "CrItemRecipeData_2147479147",
+     "inExportTable": true
+    },
+    {
+     "id": "I_WolframPlate",
+     "name": {
+      "en": "Wolfram Plate",
+      "fr": "Plaque en tungstène",
+      "de": "Wolframplatte",
+      "es": "Placa de wolframio",
+      "pl": "Płyta Wolframowa",
+      "pt-BR": "Placa de Tungstênio",
+      "ru": "Вольфрамовая пластина",
+      "ja": "タングステンプレート",
+      "ko": "울프럼 판",
+      "th": "แผ่นโลหะวูลแฟรม",
+      "zh-Hans": "钨板",
+      "zh-Hant": "鎢板"
+     },
+     "icon": "/assets/items/t_wolframplate_icon-64.png",
+     "points": 15,
+     "level": 3,
+     "recipe": "CrItemRecipeData_2147479141",
+     "inExportTable": true
+    },
+    {
+     "id": "I_WolframWire",
+     "name": {
+      "en": "Wolfram Wire",
+      "fr": "Fil de tungstène",
+      "de": "Wolframdraht",
+      "es": "Hilo de wolframio",
+      "pl": "Drut Wolframowy",
+      "pt-BR": "Fio de Tungstênio",
+      "ru": "Вольфрамовая проволока",
+      "ja": "タングステンワイヤー",
+      "ko": "울프럼 와이어",
+      "th": "เส้นลวดวูลแฟรม",
+      "zh-Hans": "钨丝",
+      "zh-Hant": "鎢絲"
+     },
+     "icon": "/assets/items/t_wolframwire_icon-64.png",
+     "points": 4,
+     "level": 3,
+     "recipe": "CrItemRecipeData_2147479136",
+     "inExportTable": true
+    },
+    {
+     "id": "I_TitaniumHousing",
+     "name": {
+      "en": "Titanium Housing",
+      "fr": "Armature en titane",
+      "de": "Titangehäuse",
+      "es": "Carcasa de titanio",
+      "pl": "Płaszcz Tytanowy",
+      "pt-BR": "Compartimento de Titânio",
+      "ru": "Титановая оболочка",
+      "ja": "チタンハウジング",
+      "ko": "티타늄 하우징",
+      "th": "ที่อยู่อาศัยไททาเนียม",
+      "zh-Hans": "钛金属外壳",
+      "zh-Hant": "鈦金屬外殼"
+     },
+     "icon": "/assets/items/t_titaniumhousing_icon-64.png",
+     "points": 35,
+     "level": 4,
+     "recipe": "CrItemRecipeData_2147479132",
+     "inExportTable": true
+    },
+    {
+     "id": "I_WolframPlate",
+     "name": {
+      "en": "Wolfram Plate",
+      "fr": "Plaque en tungstène",
+      "de": "Wolframplatte",
+      "es": "Placa de wolframio",
+      "pl": "Płyta Wolframowa",
+      "pt-BR": "Placa de Tungstênio",
+      "ru": "Вольфрамовая пластина",
+      "ja": "タングステンプレート",
+      "ko": "울프럼 판",
+      "th": "แผ่นโลหะวูลแฟรม",
+      "zh-Hans": "钨板",
+      "zh-Hant": "鎢板"
+     },
+     "icon": "/assets/items/t_wolframplate_icon-64.png",
+     "points": 12,
+     "level": 4,
+     "recipe": "CrItemRecipeData_2147479133",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Stator",
+     "name": {
+      "en": "Stator",
+      "fr": "Stator",
+      "de": "Stator",
+      "es": "Estátor",
+      "pl": "Statecznik",
+      "pt-BR": "Estator",
+      "ru": "Статор",
+      "ja": "ステーター",
+      "ko": "고정자",
+      "th": "สเตเตอร์",
+      "zh-Hans": "定子",
+      "zh-Hant": "定子"
+     },
+     "icon": "/assets/items/t_stator_icon-64.png",
+     "points": 50,
+     "level": 5,
+     "recipe": "CrItemRecipeData_2147479119",
+     "inExportTable": true
+    },
+    {
+     "id": "I_HeatResistantSheet",
+     "name": {
+      "en": "Heat Resistant Sheet",
+      "fr": "Plaque résistante à la chaleur",
+      "de": "Hitzeresistente Tafel",
+      "es": "Lámina resistente al calor",
+      "pl": "Arkusz Żaroodporny",
+      "pt-BR": "Placa Antitérmica",
+      "ru": "Жаропрочный лист",
+      "ja": "耐熱シート",
+      "ko": "내열판",
+      "th": "แผ่นทนความร้อน",
+      "zh-Hans": "耐热板",
+      "zh-Hant": "耐熱板"
+     },
+     "icon": "/assets/items/t_heatresistantsheet_icon-64.png",
+     "points": 40,
+     "level": 6,
+     "recipe": "CrItemRecipeData_2147479115",
+     "inExportTable": true
+    },
+    {
+     "id": "I_SilicaSand",
+     "name": {
+      "en": "Synthetic Silicon",
+      "fr": "Silicone synthétique",
+      "de": "Synthetisches Silikon",
+      "es": "Silicio sintético",
+      "pl": "Syntetyczny Krzem",
+      "pt-BR": "Silício Sintético",
+      "ru": "Синтетический кремний",
+      "ja": "合成シリコン",
+      "ko": "합성 실리콘",
+      "th": "ซิลิคอนสังเคราะห์",
+      "zh-Hans": "合成硅",
+      "zh-Hant": "合成矽"
+     },
+     "icon": "/assets/items/t_silicasand_icon-64.png",
+     "points": 50,
+     "level": 6,
+     "recipe": "CrItemRecipeData_2147479111",
+     "inExportTable": true
+    },
+    {
+     "id": "I_HardeningAgent",
+     "name": {
+      "en": "Hardening Agent",
+      "fr": "Agent de renforcement",
+      "de": "Härtungsmittel",
+      "es": "Agente endurecedor",
+      "pl": "Utwardzacz",
+      "pt-BR": "Agente Solidificante",
+      "ru": "Отвердитель",
+      "ja": "硬化剤",
+      "ko": "경화제",
+      "th": "สารทำให้แข็งตัว",
+      "zh-Hans": "硬化剂",
+      "zh-Hant": "硬化劑"
+     },
+     "icon": "/assets/items/t_hardeningagent_icon-64.png",
+     "points": 70,
+     "level": 7,
+     "recipe": "CrItemRecipeData_2147479103",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Supermagnet",
+     "name": {
+      "en": "Supermagnet",
+      "fr": "Super-aimant",
+      "de": "Supermagnet",
+      "es": "Superimán",
+      "pl": "Supermagnes",
+      "pt-BR": "Superímã",
+      "ru": "Супермагнит",
+      "ja": "超伝導磁石",
+      "ko": "초자석",
+      "th": "แม่เหล็กแรงสูง",
+      "zh-Hans": "超磁体",
+      "zh-Hant": "超磁體"
+     },
+     "icon": "/assets/items/t_supermagnet_icon-64.png",
+     "points": 150,
+     "level": 7,
+     "recipe": "CrItemRecipeData_2147479107",
+     "inExportTable": true
+    },
+    {
+     "id": "I_ElectromagneticCoil",
+     "name": {
+      "en": "Electromagnetic Coil",
+      "fr": "Bobine électromagnétique",
+      "de": "Elektromagnetische Spule",
+      "es": "Bobina electromagnética",
+      "pl": "Uzwojenie",
+      "pt-BR": "Bobina Eletromagnética",
+      "ru": "Электромагнитная катушка",
+      "ja": "電磁コイル",
+      "ko": "전자기 코일",
+      "th": "ขดลวดแม่เหล็กไฟฟ้า",
+      "zh-Hans": "电磁线圈",
+      "zh-Hant": "電磁線圈"
+     },
+     "icon": "/assets/items/t_electromagneticcoil_icon-64.png",
+     "points": 160,
+     "level": 8,
+     "recipe": "CrItemRecipeData_2147479096",
+     "inExportTable": true
+    },
+    {
+     "id": "I_GoethiteLattice",
+     "name": {
+      "en": "Goethite Lattice",
+      "fr": "Treillis en goethite",
+      "de": "Goethitgitter",
+      "es": "Entramado de goetita",
+      "pl": "Kostka Goetytowa",
+      "pt-BR": "Trama de Goethita",
+      "ru": "Гетитовая решетка",
+      "ja": "ゲーサイト格子",
+      "ko": "침철석 격자",
+      "th": "โครงตาข่ายเกอไทต์",
+      "zh-Hans": "针铁矿晶格",
+      "zh-Hant": "針鐵礦晶格"
+     },
+     "icon": "/assets/items/t_goethitelattice_icon-64.png",
+     "points": 90,
+     "level": 8,
+     "recipe": "CrItemRecipeData_2147479093",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Lens",
+     "name": {
+      "en": "Lens",
+      "fr": "Lentille",
+      "de": "Linse",
+      "es": "Lente",
+      "pl": "Soczewka",
+      "pt-BR": "Lentes",
+      "ru": "Линза",
+      "ja": "レンズ",
+      "ko": "렌즈",
+      "th": "เลนส์",
+      "zh-Hans": "透镜",
+      "zh-Hant": "透鏡"
+     },
+     "icon": "/assets/items/t_lens_icon-64.png",
+     "points": 320,
+     "level": 9,
+     "recipe": "CrItemRecipeData_2147479087",
+     "inExportTable": true
+    },
+    {
+     "id": "I_ReinforcedFrame",
+     "name": {
+      "en": "Reinforced Frame",
+      "fr": "Charpente renforcée",
+      "de": "Verstärkter Rahmen",
+      "es": "Marco reforzado",
+      "pl": "Wzmocniona Rama",
+      "pt-BR": "Quadro Reforçado",
+      "ru": "Усиленная рама",
+      "ja": "補強フレーム",
+      "ko": "강화 프레임",
+      "th": "เฟรมเสริมความแข็งแกร่ง",
+      "zh-Hans": "强化框架",
+      "zh-Hant": "強化框架"
+     },
+     "icon": "/assets/items/t_reinforcedframe_icon-64.png",
+     "points": 150,
+     "level": 9,
+     "recipe": "CrItemRecipeData_2147479085",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Aerogel",
+     "name": {
+      "en": "Aerogel",
+      "fr": "Aérogel",
+      "de": "Aerogel",
+      "es": "Aerogel",
+      "pl": "Aerożel",
+      "pt-BR": "Aerogel",
+      "ru": "Аэрогель",
+      "ja": "エアロゲル",
+      "ko": "에어로겔",
+      "th": "แอโรเจล",
+      "zh-Hans": "气凝胶",
+      "zh-Hant": "氣凝膠"
+     },
+     "icon": "/assets/items/t_aerogel_icon-64.png",
+     "points": 250,
+     "level": 10,
+     "recipe": "CrItemRecipeData_2147479073",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Electromagnet",
+     "name": {
+      "en": "Electromagnet",
+      "fr": "Aimant électrique",
+      "de": "Elektromagnet",
+      "es": "Electroimán",
+      "pl": "Elektromagnes",
+      "pt-BR": "Eletroímã",
+      "ru": "Электромагнит",
+      "ja": "電磁石",
+      "ko": "전자석",
+      "th": "แม่เหล็กไฟฟ้า",
+      "zh-Hans": "电磁铁",
+      "zh-Hant": "電磁鐵"
+     },
+     "icon": "/assets/items/t_electromagnet_icon-64.png",
+     "points": 500,
+     "level": 10,
+     "recipe": "CrItemRecipeData_2147479079",
+     "inExportTable": true
+    },
+    {
+     "id": "I_UberOil",
+     "name": {
+      "en": "Plastic",
+      "fr": "Plastique",
+      "de": "Plastik",
+      "es": "Plástico",
+      "pl": "Tworzywo Sztuczne",
+      "pt-BR": "Plástico",
+      "ru": "Пластмасса",
+      "ja": "プラスチック",
+      "ko": "플라스틱",
+      "th": "พลาสติก",
+      "zh-Hans": "塑料",
+      "zh-Hant": "塑膠"
+     },
+     "icon": "/assets/items/t_uberoil_icon-64.png",
+     "points": 150,
+     "level": 10,
+     "recipe": "CrItemRecipeData_2147479072",
+     "inExportTable": true
+    },
+    {
+     "id": "I_HeatShield",
+     "name": {
+      "en": "Heat Shield",
+      "fr": "Bouclier anti-chaleur",
+      "de": "Hitzeschild",
+      "es": "Escudo térmico",
+      "pl": "Osłona Termiczna",
+      "pt-BR": "Escudo Antitérmico",
+      "ru": "Тепловой щит",
+      "ja": "熱シールド",
+      "ko": "열 차폐막",
+      "th": "แผ่นกันความร้อน",
+      "zh-Hans": "隔热罩",
+      "zh-Hant": "隔熱罩"
+     },
+     "icon": "/assets/items/t_heatshield_icon-64.png",
+     "points": 400,
+     "level": 11,
+     "recipe": "CrItemRecipeData_2147479066",
+     "inExportTable": true
+    },
+    {
+     "id": "I_RocketFuel",
+     "name": {
+      "en": "Rocket Fuel",
+      "fr": "Carburant de roquette",
+      "de": "Raketentreibstoff",
+      "es": "Combustible de cohete",
+      "pl": "Paliwo Rakietowe",
+      "pt-BR": "Combustível de Foguete",
+      "ru": "Ракетное топливо",
+      "ja": "ロケット燃料",
+      "ko": "로켓 연료",
+      "th": "เชื้อเพลิงจรวด",
+      "zh-Hans": "火箭燃料",
+      "zh-Hant": "火箭燃料"
+     },
+     "icon": "/assets/items/t_rocketfuel_icon-64.png",
+     "points": 250,
+     "level": 11,
+     "recipe": "CrItemRecipeData_2147479065",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Superconductor",
+     "name": {
+      "en": "Superconductor",
+      "fr": "Supraconducteur",
+      "de": "Supraleiter",
+      "es": "Superconductor",
+      "pl": "Nadprzewodnik",
+      "pt-BR": "Supercondutor",
+      "ru": "Сверхпроводник",
+      "ja": "超伝導体",
+      "ko": "초전도체",
+      "th": "ตัวนำยิ่งยวด",
+      "zh-Hans": "超导体",
+      "zh-Hant": "超導體"
+     },
+     "icon": "/assets/items/t_superconductor_icon-64.png",
+     "points": 500,
+     "level": 11,
+     "recipe": "CrItemRecipeData_2147479064",
+     "inExportTable": true
+    },
+    {
+     "id": "I_IonThrusters",
+     "name": {
+      "en": "Ion Thrusters",
+      "fr": "Propulseurs ioniques",
+      "de": "Ionentriebwerk",
+      "es": "Propulsores de iones",
+      "pl": "Silniki Jonowe",
+      "pt-BR": "Propulsores Iônicos",
+      "ru": "Ионные двигатели",
+      "ja": "イオンスラスター",
+      "ko": "이온 추진기",
+      "th": "เครื่องขับเคลื่อนไอออน",
+      "zh-Hans": "离子推进器",
+      "zh-Hant": "離子推進器"
+     },
+     "icon": "/assets/items/t_ionthrusters_icon-64.png",
+     "points": 450,
+     "level": 12,
+     "recipe": "CrItemRecipeData_2147479054",
+     "inExportTable": true
+    },
+    {
+     "id": "I_RocketEngine",
+     "name": {
+      "en": "Rocket Engine",
+      "fr": "Propulseur de roquette",
+      "de": "Raketentriebwerk",
+      "es": "Motor de cohete",
+      "pl": "Silnik Rakietowy",
+      "pt-BR": "Motor de Foguete",
+      "ru": "Ракетный двигатель",
+      "ja": "ロケットエンジン",
+      "ko": "로켓 엔진",
+      "th": "เครื่องยนต์จรวด",
+      "zh-Hans": "火箭引擎",
+      "zh-Hant": "火箭引擎"
+     },
+     "icon": "/assets/items/t_rocketengine_icon-64.png",
+     "points": 800,
+     "level": 12,
+     "recipe": "CrItemRecipeData_2147479055",
+     "inExportTable": true
+    },
+    {
+     "id": "I_SatelliteBody",
+     "name": {
+      "en": "Satellite Body",
+      "fr": "Corps de satellite",
+      "de": "Satellitenrumpf",
+      "es": "Cuerpo de satélite",
+      "pl": "Korpus Satelity",
+      "pt-BR": "Corpo de Satélite",
+      "ru": "Корпус спутника",
+      "ja": "衛星本体",
+      "ko": "위성 본체",
+      "th": "ช่วงตัวดาวเทียม",
+      "zh-Hans": "卫星主体",
+      "zh-Hant": "衛星主體"
+     },
+     "icon": "/assets/items/t_satellitebody_icon-64.png",
+     "points": 1000,
+     "level": 13,
+     "recipe": "CrItemRecipeData_2147479045",
+     "inExportTable": true
+    },
+    {
+     "id": "I_SatelliteBody",
+     "name": {
+      "en": "Satellite Body",
+      "fr": "Corps de satellite",
+      "de": "Satellitenrumpf",
+      "es": "Cuerpo de satélite",
+      "pl": "Korpus Satelity",
+      "pt-BR": "Corpo de Satélite",
+      "ru": "Корпус спутника",
+      "ja": "衛星本体",
+      "ko": "위성 본체",
+      "th": "ช่วงตัวดาวเทียม",
+      "zh-Hans": "卫星主体",
+      "zh-Hant": "衛星主體"
+     },
+     "icon": "/assets/items/t_satellitebody_icon-64.png",
+     "points": 1000,
+     "level": 14,
+     "recipe": "CrItemRecipeData_2147479037",
+     "inExportTable": true
+    }
+   ],
+   "reputationColumn": "p5",
+   "reputationItemsProof": "releve serveur : recettes creees a l'execution (entree = objet, sortie = I_CleverCorpReputation x points, Level = niveau); recoupe avec la colonne p5 de ExporterItemsDataTable"
+  },
+  {
+   "id": "MoonCorporation",
+   "asset": "CD_MoonCorp",
+   "textKey": "MoonCorp",
+   "name": {
+    "en": "Moon Energy Corporation",
+    "fr": "Moon Energy Corporation",
+    "de": "Moon Energy Corporation",
+    "es": "Moon Energy Corporation",
+    "pl": "Moon Energy Corporation",
+    "pt-BR": "Moon Energy Corporation",
+    "ru": "Корпорация Moon Energy",
+    "ja": "Moon Energy Corporation",
+    "ko": "문 에너지 코퍼레이션",
+    "th": "มูนเอเนอร์จี คอร์ป",
+    "zh-Hans": "月球能源公司",
+    "zh-Hant": "月球能源公司"
+   },
+   "description": {
+    "en": "An energy corporation.",
+    "fr": "Une société spécialisée dans l’énergie.",
+    "de": "Ein Energieunternehmen.",
+    "es": "Una corporación energética.",
+    "pl": "Korporacja energetyczna",
+    "pt-BR": "Corporação energética.",
+    "ru": "Энергетическая корпорация.",
+    "ja": "エネルギーの会社。",
+    "ko": "에너지 기업입니다.",
+    "th": "บริษัทด้านพลังงาน",
+    "zh-Hans": "一家能源公司。",
+    "zh-Hant": "一家能源公司。"
+   },
+   "logo": "/assets/corporations/moon-128.png",
+   "levels": [
+    {
+     "level": 1,
+     "reputationRequired": 0,
+     "buildings": [
+      {
+       "id": "BD_SolarPowerGenerator",
+       "name": {
+        "en": "Solar Generator v.1",
+        "fr": "Générateur solaire v1",
+        "de": "Solargenerator V. 1",
+        "es": "Generador solar v. 1",
+        "pl": "Generator Słoneczny v.1",
+        "pt-BR": "Gerador Solar v.1",
+        "ru": "Солнечный генератор вер.1",
+        "ja": "ソーラージェネレーター v.1",
+        "ko": "태양광 발전기 v.1",
+        "th": "เครื่องกำเนิดไฟฟ้าพลังงานแสงอาทิตย์เวอร์ชัน 1",
+        "zh-Hans": "太阳能发电机 v.1",
+        "zh-Hant": "太陽能發電機 v.1"
+       },
+       "icon": "/assets/items/t_solarpowergenerator_icon-64.png"
+      },
+      {
+       "id": "BD_Analyzer",
+       "name": {
+        "en": "Analyzing Station",
+        "fr": "Station d’analyse",
+        "de": "Analysestation",
+        "es": "Puesto de análisis",
+        "pl": "Stacja Analizowania",
+        "pt-BR": "Estação de Análises",
+        "ru": "Анализатор",
+        "ja": "分析ステーション",
+        "ko": "분석 스테이션",
+        "th": "เครื่องวิเคราะห์",
+        "zh-Hans": "分析站",
+        "zh-Hant": "分析站"
+       },
+       "icon": "/assets/items/t_analyzer_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 2,
+     "reputationRequired": 200,
+     "buildings": [
+      {
+       "id": "BD_RecipeTable",
+       "name": {
+        "en": "Recipe Station",
+        "fr": "Terminal des schémas",
+        "de": "Anleitungsstation",
+        "es": "Puesto de recetas",
+        "pl": "Biblioteka Przepisów",
+        "pt-BR": "Estação de Fórmulas",
+        "ru": "Станция рецептов",
+        "ja": "レシピステーション",
+        "ko": "제조법 스테이션",
+        "th": "เครื่องปลดล็อกสูตร",
+        "zh-Hans": "配方站",
+        "zh-Hant": "配方站"
+       },
+       "icon": "/assets/items/t_recipetable_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 3,
+     "reputationRequired": 1500,
+     "buildings": [],
+     "items": [],
+     "upgrades": [],
+     "collections": [
+      {
+       "id": "MapCollection",
+       "name": {
+        "en": "Map",
+        "fr": "Carte",
+        "de": "Karte",
+        "es": "Mapa",
+        "pl": "Mapa",
+        "pt-BR": "Mapa",
+        "ru": "Карта",
+        "ja": "地図",
+        "ko": "지도",
+        "th": "แผนที่",
+        "zh-Hans": "地图",
+        "zh-Hant": "地圖"
+       },
+       "icon": "/assets/items/t_mapcollection_icon-64.png"
+      }
+     ],
+     "features": [
+      "Map"
+     ],
+     "inventorySlots": 0
+    },
+    {
+     "level": 4,
+     "reputationRequired": 6400,
+     "buildings": [
+      {
+       "id": "BD_Walkway",
+       "name": {
+        "en": "Extendable walkway",
+        "fr": "Rampe extensible",
+        "de": "Flexibler Fußweg",
+        "es": "Pasarela extensible",
+        "pl": "Rozciągliwy Chodnik",
+        "pt-BR": "Passarela Extensível",
+        "ru": "Выдвижной мостик",
+        "ja": "拡張可能ウォークウェイ",
+        "ko": "확장형 보도",
+        "th": "ทางเดินแบบยืดได้",
+        "zh-Hans": "可伸展步道",
+        "zh-Hant": "可伸展步道"
+       },
+       "icon": "/assets/items/t_walkway_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [
+      {
+       "id": "BR_SolarPowerGeneratorTier2",
+       "name": {
+        "en": "Solar Generator v.2",
+        "fr": "Générateur solaire v2",
+        "de": "Solargenerator V. 2",
+        "es": "Generador solar v. 2",
+        "pl": "Generator Słoneczny v.2",
+        "pt-BR": "Gerador Solar v.2",
+        "ru": "Солнечный генератор вер.2",
+        "ja": "ソーラージェネレーター v.2",
+        "ko": "태양광 발전기 v.2",
+        "th": "เครื่องกำเนิดไฟฟ้าพลังงานแสงอาทิตย์เวอร์ชัน 2",
+        "zh-Hans": "太阳能发电机 v.2",
+        "zh-Hant": "太陽能發電機 v.2"
+       },
+       "icon": "/assets/items/t_solarpowergeneratort2_icon-64.png",
+       "building": "BD_SolarPowerGeneratorTier2"
+      }
+     ],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 5,
+     "reputationRequired": 17600,
+     "buildings": [
+      {
+       "id": "BD_UpgradeStation",
+       "name": {
+        "en": "Development Station",
+        "fr": "Station de développement",
+        "de": "Entwicklungsstation",
+        "es": "Puesto de desarrollo",
+        "pl": "Stacja Rozwoju",
+        "pt-BR": "Estação de Desenvolvimento",
+        "ru": "Станция развития",
+        "ja": "開発ステーション",
+        "ko": "개발 스테이션",
+        "th": "สถานีพัฒนา",
+        "zh-Hans": "研发站",
+        "zh-Hant": "研發站"
+       },
+       "icon": "/assets/items/t_upgradestation_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 6,
+     "reputationRequired": 37800,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_FogOfWarRadiusGem",
+       "name": {
+        "en": "Lesser Infiltrator LEM",
+        "fr": "LEM Exploration I",
+        "de": "LEM „Kleine Infiltration“",
+        "es": "LEM infiltradora menor",
+        "pl": "Słaby LEM Infiltrator",
+        "pt-BR": "LEM Infiltradora Menor",
+        "ru": "ЛЭМ «Лазутчик (малый)»",
+        "ja": "下級インフィルトレーターLEM",
+        "ko": "하급 인필트레이터 LEM",
+        "th": "LEM นักแทรกซึมระดับต้น",
+        "zh-Hans": "渗透学徒LEM",
+        "zh-Hant": "滲透學徒 LEM"
+       },
+       "icon": "/assets/items/sr_lemmovement_l1_icon-64.png",
+       "amount": 1
+      }
+     ],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 7,
+     "reputationRequired": 69700,
+     "buildings": [
+      {
+       "id": "BD_CoolerPassive",
+       "name": {
+        "en": "Base Core Amplifier",
+        "fr": "Amplificateur de tour de base",
+        "de": "Basiskern-Verstärker",
+        "es": "Amplificador del núcleo de la base",
+        "pl": "Wzmacniacz Rdzenia Bazy",
+        "pt-BR": "Amplificador do Núcleo da Base",
+        "ru": "Усилитель центров базы",
+        "ja": "ベースコアアンプ",
+        "ko": "기지 코어 증폭기",
+        "th": "ตัวขยายแกนฐาน",
+        "zh-Hans": "基地核心增幅器",
+        "zh-Hant": "基地核心增幅器"
+       },
+       "icon": "/assets/items/t_coolerpassive_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 8,
+     "reputationRequired": 116000,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_FogOfWarRadiusGemT2",
+       "name": {
+        "en": "Infiltrator LEM",
+        "fr": "LEM Exploration II",
+        "de": "LEM „Infiltration“",
+        "es": "LEM infiltradora",
+        "pl": "LEM Infiltrator",
+        "pt-BR": "LEM Infiltradora",
+        "ru": "ЛЭМ «Лазутчик»",
+        "ja": "インフィルトレーターLEM",
+        "ko": "인필트레이터 LEM",
+        "th": "LEM นักแทรกซึม",
+        "zh-Hans": "渗透专家LEM",
+        "zh-Hant": "滲透專家 LEM"
+       },
+       "icon": "/assets/items/sr_lemmovement_l2_icon-64.png",
+       "amount": 1
+      }
+     ],
+     "upgrades": [
+      {
+       "id": "BR_CoolerActive",
+       "name": {
+        "en": "Base Core Amplifier v.2",
+        "fr": "Amplificateur de tour de base v2",
+        "de": "Basiskern-Verstärker V. 2",
+        "es": "Amplificador del núcleo de la base v. 2",
+        "pl": "Wzmacniacz Rdzenia Bazy v.2",
+        "pt-BR": "Amplificador do Núcleo da Base v.2",
+        "ru": "Усилитель центров базы вер.2",
+        "ja": "ベースコアアンプ v.1",
+        "ko": "기지 코어 증폭기 v.1",
+        "th": "ตัวขยายแกนฐานเวอร์ชัน 2",
+        "zh-Hans": "基地核心增幅器 v.2",
+        "zh-Hant": "基地核心增幅器 v.2"
+       },
+       "icon": "/assets/items/t_cooleractive_icon-64.png",
+       "building": "BD_CoolerActive"
+      }
+     ],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 9,
+     "reputationRequired": 179400,
+     "buildings": [
+      {
+       "id": "BD_WindPowerGenerator",
+       "name": {
+        "en": "Wind Turbine",
+        "fr": "Éolienne",
+        "de": "Windturbine",
+        "es": "Turbina eólica",
+        "pl": "Turbina Wiatrowa",
+        "pt-BR": "Turbina Eólica",
+        "ru": "Ветрогенератор",
+        "ja": "風力タービン",
+        "ko": "풍력 터빈",
+        "th": "กังหันลม",
+        "zh-Hans": "风力涡轮机",
+        "zh-Hant": "風力渦輪機"
+       },
+       "icon": "/assets/items/t_windpowergenerator_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 10,
+     "reputationRequired": 262600,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_QuartzOre",
+       "name": {
+        "en": "Quartz Ore",
+        "fr": "Minerai de quartz",
+        "de": "Quarzerz",
+        "es": "Cuarzo en bruto",
+        "pl": "Ruda Kwarcu",
+        "pt-BR": "Minério de Quartzo",
+        "ru": "Кварцевая руда",
+        "ja": "クオーツ鉱石",
+        "ko": "석영 광석",
+        "th": "แร่ควอตซ์",
+        "zh-Hans": "石英矿石",
+        "zh-Hant": "石英礦石"
+       },
+       "icon": "/assets/items/t_quartzore_icon-64.png",
+       "amount": 40
+      }
+     ],
+     "upgrades": [
+      {
+       "id": "BR_WindPowerGeneratorTier2",
+       "name": {
+        "en": "Wind Turbine v.2",
+        "fr": "Éolienne v2",
+        "de": "Windturbine V. 2",
+        "es": "Turbina eólica v. 2",
+        "pl": "Turbina Wiatrowa v.2",
+        "pt-BR": "Turbina Eólica v.2",
+        "ru": "Ветровая турбина вер.2",
+        "ja": "ウィンドタービン v.2",
+        "ko": "풍력 터빈 v.2",
+        "th": "กังหันลมเวอร์ชัน 2",
+        "zh-Hans": "风力涡轮机 v.2",
+        "zh-Hant": "風力渦輪機 v.2"
+       },
+       "icon": "/assets/items/t_windpowergeneratort2_icon-64.png",
+       "building": "BD_WindPowerGeneratorTier2"
+      }
+     ],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 11,
+     "reputationRequired": 368300,
+     "buildings": [],
+     "items": [],
+     "upgrades": [],
+     "collections": [
+      {
+       "id": "InventorySlotsCollection",
+       "name": {
+        "en": "Inventory Upgrade",
+        "fr": "Amélioration de l’inventaire",
+        "de": "Inventarverbesserung",
+        "es": "Mejora de inventario",
+        "pl": "Ulepszenie Ekwipunku",
+        "pt-BR": "Melhoria de Inventário",
+        "ru": "Улучшение инвентаря",
+        "ja": "インベントリアップグレード",
+        "ko": "소지품 공간 업그레이드",
+        "th": "การอัปเกรดช่องเก็บของ",
+        "zh-Hans": "升级背包",
+        "zh-Hant": "升級背包"
+       },
+       "icon": "/assets/items/t_inventoryslotscollection_icon-64.png"
+      }
+     ],
+     "features": [
+      "BiggerInventory"
+     ],
+     "inventorySlots": 8
+    },
+    {
+     "level": 12,
+     "reputationRequired": 499200,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_FogOfWarRadiusGemT3",
+       "name": {
+        "en": "Greater Infiltrator LEM",
+        "fr": "LEM Exploration III",
+        "de": "LEM „Großer Infiltration“",
+        "es": "LEM infiltradora superior",
+        "pl": "Silny LEM Infiltrator",
+        "pt-BR": "LEM Infiltradora Maior",
+        "ru": "ЛЭМ «Лазутчик (большой)»",
+        "ja": "上級インフィルトレーターLEM",
+        "ko": "상급 인필트레이터 LEM",
+        "th": "LEM นักแทรกซึมระดับสูง",
+        "zh-Hans": "渗透大师LEM",
+        "zh-Hant": "滲透大師 LEM"
+       },
+       "icon": "/assets/items/sr_lemmovement_l3_icon-64.png",
+       "amount": 1
+      }
+     ],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 13,
+     "reputationRequired": 658000,
+     "buildings": [
+      {
+       "id": "BD_CombustionPowerGenerator",
+       "name": {
+        "en": "Chemical Generator",
+        "fr": "Générateur chimique",
+        "de": "Chemischer Generator",
+        "es": "Generador químico",
+        "pl": "Generator Chemiczny",
+        "pt-BR": "Gerador Químico",
+        "ru": "Химический генератор",
+        "ja": "ケミカルジェネレーター",
+        "ko": "화학 발전기",
+        "th": "เครื่องกำเนิดไฟฟ้าเคมี",
+        "zh-Hans": "化学发电机",
+        "zh-Hant": "化學發電機"
+       },
+       "icon": "/assets/items/t_combustionpowergenerator-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 14,
+     "reputationRequired": 847400,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_QuartzOre",
+       "name": {
+        "en": "Quartz Ore",
+        "fr": "Minerai de quartz",
+        "de": "Quarzerz",
+        "es": "Cuarzo en bruto",
+        "pl": "Ruda Kwarcu",
+        "pt-BR": "Minério de Quartzo",
+        "ru": "Кварцевая руда",
+        "ja": "クオーツ鉱石",
+        "ko": "석영 광석",
+        "th": "แร่ควอตซ์",
+        "zh-Hans": "石英矿石",
+        "zh-Hant": "石英礦石"
+       },
+       "icon": "/assets/items/t_quartzore_icon-64.png",
+       "amount": 70
+      }
+     ],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 15,
+     "reputationRequired": 1070100,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_QuartzOre",
+       "name": {
+        "en": "Quartz Ore",
+        "fr": "Minerai de quartz",
+        "de": "Quarzerz",
+        "es": "Cuarzo en bruto",
+        "pl": "Ruda Kwarcu",
+        "pt-BR": "Minério de Quartzo",
+        "ru": "Кварцевая руда",
+        "ja": "クオーツ鉱石",
+        "ko": "석영 광석",
+        "th": "แร่ควอตซ์",
+        "zh-Hans": "石英矿石",
+        "zh-Hant": "石英礦石"
+       },
+       "icon": "/assets/items/t_quartzore_icon-64.png",
+       "amount": 100
+      }
+     ],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    }
+   ],
+   "reputationItems": [
+    {
+     "id": "I_WolframBar",
+     "name": {
+      "en": "Wolfram Bar",
+      "fr": "Lingot de tungstène",
+      "de": "Wolframbarren",
+      "es": "Barra de wolframio",
+      "pl": "Sztabka Wolframu",
+      "pt-BR": "Barra de Tungstênio",
+      "ru": "Вольфрамовый слиток",
+      "ja": "タングステンバー",
+      "ko": "울프럼 바",
+      "th": "แท่งวูลแฟรม",
+      "zh-Hans": "钨条",
+      "zh-Hant": "鎢條"
+     },
+     "icon": "/assets/items/t_wolframbar_icon-64.png",
+     "points": 1,
+     "level": 1,
+     "recipe": "CrItemRecipeData_2147479153",
+     "inExportTable": true
+    },
+    {
+     "id": "I_CalciumOre",
+     "name": {
+      "en": "Calcium Ore",
+      "fr": "Minerai de calcium",
+      "de": "Calciumerz",
+      "es": "Calcio en bruto",
+      "pl": "Ruda Wapnia",
+      "pt-BR": "Minério de Cálcio",
+      "ru": "Кальциевая руда",
+      "ja": "カルシウム鉱石",
+      "ko": "칼슘 광석",
+      "th": "แร่แคลเซียม",
+      "zh-Hans": "钙矿石",
+      "zh-Hant": "鈣礦石"
+     },
+     "icon": "/assets/items/t_calciumore_icon-64.png",
+     "points": 5,
+     "level": 2,
+     "recipe": "CrItemRecipeData_2147479144",
+     "inExportTable": true
+    },
+    {
+     "id": "I_CalciteSheets",
+     "name": {
+      "en": "Calcite Sheets",
+      "fr": "Plaques de calcite",
+      "de": "Kalzittafeln",
+      "es": "Láminas de calcita",
+      "pl": "Arkusze Kalcytu",
+      "pt-BR": "Placas de Calcita",
+      "ru": "Кальцитные листы",
+      "ja": "方解石シート",
+      "ko": "방해석 판",
+      "th": "แผ่นแคลไซต์",
+      "zh-Hans": "方解石板",
+      "zh-Hant": "方解石板"
+     },
+     "icon": "/assets/items/t_calcitesheets_icon-64.png",
+     "points": 15,
+     "level": 3,
+     "recipe": "CrItemRecipeData_2147479134",
+     "inExportTable": true
+    },
+    {
+     "id": "I_CalciumBlock",
+     "name": {
+      "en": "Calcium Block",
+      "fr": "Bloc de calcium",
+      "de": "Calciumblock",
+      "es": "Bloque de calcio",
+      "pl": "Blok Wapienny",
+      "pt-BR": "Bloco de Cálcio",
+      "ru": "Блок кальция",
+      "ja": "カルシウムブロック",
+      "ko": "칼슘 덩어리",
+      "th": "บล็อกแคลเซียม",
+      "zh-Hans": "钙块",
+      "zh-Hant": "鈣塊"
+     },
+     "icon": "/assets/items/t_calciumblock_icon-64.png",
+     "points": 4,
+     "level": 3,
+     "recipe": "CrItemRecipeData_2147479135",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Rotor",
+     "name": {
+      "en": "Rotor",
+      "fr": "Rotor",
+      "de": "Rotor",
+      "es": "Rotor",
+      "pl": "Rotor",
+      "pt-BR": "Rotor",
+      "ru": "Ротор",
+      "ja": "ローター",
+      "ko": "회전자",
+      "th": "โรเตอร์",
+      "zh-Hans": "转子",
+      "zh-Hant": "轉子"
+     },
+     "icon": "/assets/items/t_rotor_icon-64.png",
+     "points": 45,
+     "level": 4,
+     "recipe": "CrItemRecipeData_2147479130",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Glass",
+     "name": {
+      "en": "Glass",
+      "fr": "Verre",
+      "de": "Glas",
+      "es": "Cristal",
+      "pl": "Szkło",
+      "pt-BR": "Vidro",
+      "ru": "Стекло",
+      "ja": "ガラス",
+      "ko": "유리",
+      "th": "แก้ว",
+      "zh-Hans": "玻璃",
+      "zh-Hant": "玻璃"
+     },
+     "icon": "/assets/items/t_glass_icon-64.png",
+     "points": 55,
+     "level": 5,
+     "recipe": "CrItemRecipeData_2147479118",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Rotor",
+     "name": {
+      "en": "Rotor",
+      "fr": "Rotor",
+      "de": "Rotor",
+      "es": "Rotor",
+      "pl": "Rotor",
+      "pt-BR": "Rotor",
+      "ru": "Ротор",
+      "ja": "ローター",
+      "ko": "회전자",
+      "th": "โรเตอร์",
+      "zh-Hans": "转子",
+      "zh-Hant": "轉子"
+     },
+     "icon": "/assets/items/t_rotor_icon-64.png",
+     "points": 15,
+     "level": 5,
+     "recipe": "CrItemRecipeData_2147479124",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Explosive",
+     "name": {
+      "en": "Chemicals",
+      "fr": "Produits chimiques",
+      "de": "Chemikalien",
+      "es": "Productos químicos",
+      "pl": "Chemikalia",
+      "pt-BR": "Produtos Químicos",
+      "ru": "Химикаты",
+      "ja": "化学物質",
+      "ko": "화학물질",
+      "th": "สารเคมีต่างๆ",
+      "zh-Hans": "化学品",
+      "zh-Hant": "化學品"
+     },
+     "icon": "/assets/items/t_explosive_icon-64.png",
+     "points": 30,
+     "level": 6,
+     "recipe": "CrItemRecipeData_2147479117",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Nozzle",
+     "name": {
+      "en": "Nozzle",
+      "fr": "Tuyère",
+      "de": "Düse",
+      "es": "Tobera",
+      "pl": "Dysza",
+      "pt-BR": "Bocal",
+      "ru": "Сопло",
+      "ja": "ノズル",
+      "ko": "노즐",
+      "th": "หัวฉีด",
+      "zh-Hans": "喷嘴",
+      "zh-Hant": "噴嘴"
+     },
+     "icon": "/assets/items/t_nozzle_icon-64.png",
+     "points": 200,
+     "level": 6,
+     "recipe": "CrItemRecipeData_2147479116",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Battery",
+     "name": {
+      "en": "Battery",
+      "fr": "Batterie",
+      "de": "Batterie",
+      "es": "Batería",
+      "pl": "Bateria",
+      "pt-BR": "Bateria",
+      "ru": "Аккумулятор",
+      "ja": "バッテリー",
+      "ko": "배터리",
+      "th": "แบตเตอรี่",
+      "zh-Hans": "电池",
+      "zh-Hant": "電池"
+     },
+     "icon": "/assets/items/t_battery_icon-64.png",
+     "points": 110,
+     "level": 7,
+     "recipe": "CrItemRecipeData_2147479101",
+     "inExportTable": true
+    },
+    {
+     "id": "I_GoethiteOre",
+     "name": {
+      "en": "Goethite Ore",
+      "fr": "Minerai de goethite",
+      "de": "Goethiterz",
+      "es": "Goetita en bruto",
+      "pl": "Ruda Goetytu",
+      "pt-BR": "Minério de Goethita",
+      "ru": "Гетитовая руда",
+      "ja": "ゲーサイト鉱石",
+      "ko": "침철석 광석",
+      "th": "แร่เกอไทต์",
+      "zh-Hans": "针铁矿",
+      "zh-Hant": "針鐵礦"
+     },
+     "icon": "/assets/items/t_goethiteore_icon-64.png",
+     "points": 110,
+     "level": 7,
+     "recipe": "CrItemRecipeData_2147479099",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Generator",
+     "name": {
+      "en": "Generator",
+      "fr": "Générateur",
+      "de": "Generator",
+      "es": "Generador",
+      "pl": "Generator",
+      "pt-BR": "Gerador",
+      "ru": "Генератор",
+      "ja": "発電機",
+      "ko": "발전기",
+      "th": "เครื่องกำเนิด",
+      "zh-Hans": "发电机",
+      "zh-Hant": "發電機"
+     },
+     "icon": "/assets/items/t_generator_icon-64.png",
+     "points": 250,
+     "level": 8,
+     "recipe": "CrItemRecipeData_2147479090",
+     "inExportTable": true
+    },
+    {
+     "id": "I_GoethiteIngot",
+     "name": {
+      "en": "Goethite Ingot",
+      "fr": "Lingot de goethite",
+      "de": "Goethitbarren",
+      "es": "Lingote de goetita",
+      "pl": "Sztaba Goetytu",
+      "pt-BR": "Lingote de Goethita",
+      "ru": "Гетитовый слиток",
+      "ja": "ゲーサイト鋳塊",
+      "ko": "침철석 주괴",
+      "th": "ก้อนเกอไทต์",
+      "zh-Hans": "针铁矿锭",
+      "zh-Hant": "針鐵礦錠"
+     },
+     "icon": "/assets/items/t_goethiteingot_icon-64.png",
+     "points": 50,
+     "level": 8,
+     "recipe": "CrItemRecipeData_2147479092",
+     "inExportTable": true
+    },
+    {
+     "id": "I_PressureTank",
+     "name": {
+      "en": "Pressure Tank",
+      "fr": "Réservoir pressurisé",
+      "de": "Drucktank",
+      "es": "Tanque de presión",
+      "pl": "Zbiornik Ciśnieniowy",
+      "pt-BR": "Tanque Pressurizado",
+      "ru": "Напорный бак",
+      "ja": "加圧タンク",
+      "ko": "압력 탱크",
+      "th": "ถังแรงดัน",
+      "zh-Hans": "压力罐",
+      "zh-Hant": "壓力罐"
+     },
+     "icon": "/assets/items/t_pressuretank_icon-64.png",
+     "points": 450,
+     "level": 9,
+     "recipe": "CrItemRecipeData_2147479080",
+     "inExportTable": true
+    },
+    {
+     "id": "I_ReinforcedHousing",
+     "name": {
+      "en": "Reinforced Housing",
+      "fr": "Armature renforcée",
+      "de": "Verstärktes Gehäuse",
+      "es": "Carcasa reforzada",
+      "pl": "Wzmocniona Obudowa",
+      "pt-BR": "Alojamento Reforçado",
+      "ru": "Усиленный корпус",
+      "ja": "補強ハウジング",
+      "ko": "강화 하우징",
+      "th": "ที่อยู่อาศัยเสริมความแข็งแกร่ง",
+      "zh-Hans": "强化外壳",
+      "zh-Hant": "強化外殼"
+     },
+     "icon": "/assets/items/t_reinforcedhousing_icon-64.png",
+     "points": 140,
+     "level": 9,
+     "recipe": "CrItemRecipeData_2147479082",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Grenade",
+     "name": {
+      "en": "Explosive Charge",
+      "fr": "Charge explosive",
+      "de": "Explosive Ladung",
+      "es": "Carga explosiva",
+      "pl": "Ładunek wybuchowy",
+      "pt-BR": "Carga Explosiva",
+      "ru": "Взрывчатый заряд",
+      "ja": "爆発物",
+      "ko": "폭약",
+      "th": "ระเบิด",
+      "zh-Hans": "炸药",
+      "zh-Hant": "炸藥"
+     },
+     "icon": "/assets/items/t_grenade_icon-64.png",
+     "points": 190,
+     "level": 10,
+     "recipe": "CrItemRecipeData_2147479069",
+     "inExportTable": true
+    },
+    {
+     "id": "I_LaserEmitter",
+     "name": {
+      "en": "Laser Emitter",
+      "fr": "Émetteur laser",
+      "de": "Laseremitter",
+      "es": "Emisor láser",
+      "pl": "Emiter Laserowy",
+      "pt-BR": "Emissor Laser",
+      "ru": "Лазерный излучатель",
+      "ja": "レーザーエミッター",
+      "ko": "레이저 방출기",
+      "th": "เครื่องปล่อยเลเซอร์",
+      "zh-Hans": "激光发射器",
+      "zh-Hant": "雷射發射器"
+     },
+     "icon": "/assets/items/t_laseremitter_icon-64.png",
+     "points": 700,
+     "level": 10,
+     "recipe": "CrItemRecipeData_2147479078",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Aerogel",
+     "name": {
+      "en": "Aerogel",
+      "fr": "Aérogel",
+      "de": "Aerogel",
+      "es": "Aerogel",
+      "pl": "Aerożel",
+      "pt-BR": "Aerogel",
+      "ru": "Аэрогель",
+      "ja": "エアロゲル",
+      "ko": "에어로겔",
+      "th": "แอโรเจล",
+      "zh-Hans": "气凝胶",
+      "zh-Hant": "氣凝膠"
+     },
+     "icon": "/assets/items/t_aerogel_icon-64.png",
+     "points": 180,
+     "level": 11,
+     "recipe": "CrItemRecipeData_2147479059",
+     "inExportTable": true
+    },
+    {
+     "id": "I_BasicFuel",
+     "name": {
+      "en": "Basic Fuel",
+      "fr": "Carburant de base",
+      "de": "Einfacher Treibstoff",
+      "es": "Combustible básico",
+      "pl": "Podstawowe Paliwo",
+      "pt-BR": "Combustível Básico",
+      "ru": "Базовое топливо",
+      "ja": "基本燃料",
+      "ko": "기본 연료",
+      "th": "เชื้อเพลิงพื้นฐาน",
+      "zh-Hans": "基础燃料",
+      "zh-Hant": "基礎燃料"
+     },
+     "icon": "/assets/items/t_basicfuel_icon-64.png",
+     "points": 250,
+     "level": 11,
+     "recipe": "CrItemRecipeData_2147479058",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Anti-RadiationCovers",
+     "name": {
+      "en": "Anti-Radiation Covers",
+      "fr": "Caches anti-rayonnements",
+      "de": "Strahlenschutzabdeckung",
+      "es": "Coberturas antirradiación",
+      "pl": "Ekran Antyradiacyjny",
+      "pt-BR": "Protetores Antirradiação",
+      "ru": "Противорадиационное покрытие",
+      "ja": "耐放射線カバー",
+      "ko": "방사선 차폐 덮개",
+      "th": "ฝาครอบป้องกันรังสี",
+      "zh-Hans": "抗辐射罩",
+      "zh-Hant": "抗輻射罩"
+     },
+     "icon": "/assets/items/t_anti-radiationcovers_icon-64.png",
+     "points": 400,
+     "level": 12,
+     "recipe": "CrItemRecipeData_2147479048",
+     "inExportTable": true
+    },
+    {
+     "id": "I_RTSC",
+     "name": {
+      "en": "RTSC",
+      "fr": "RTSC",
+      "de": "RTSC",
+      "es": "RTSC",
+      "pl": "RTSC",
+      "pt-BR": "RTSC",
+      "ru": "РТ-сверхпроводник",
+      "ja": "RTSC",
+      "ko": "RTSC",
+      "th": "RTSC",
+      "zh-Hans": "RTSC（室温超导体）",
+      "zh-Hant": "RTSC（室溫超導體）"
+     },
+     "icon": "/assets/items/t_rtsc_icon-64.png",
+     "points": 550,
+     "level": 12,
+     "recipe": "CrItemRecipeData_2147479049",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Cyclotrone",
+     "name": {
+      "en": "Cyclotrone",
+      "fr": "Cyclotron",
+      "de": "Cyclotron",
+      "es": "Ciclotrón",
+      "pl": "Cyklotron",
+      "pt-BR": "Ciclotrone",
+      "ru": "Циклотрон",
+      "ja": "サイクロトロン",
+      "ko": "사이클로트론",
+      "th": "ไซโคลโทรน",
+      "zh-Hans": "回旋加速器",
+      "zh-Hant": "回旋加速器"
+     },
+     "icon": "/assets/items/t_cyclotrone_icon-64.png",
+     "points": 800,
+     "level": 13,
+     "recipe": "CrItemRecipeData_2147479042",
+     "inExportTable": true
+    },
+    {
+     "id": "I_RTSCGenerator",
+     "name": {
+      "en": "RTSC Generator",
+      "fr": "Générateur RTSC",
+      "de": "RTSC-Generator",
+      "es": "Generador de RTSC",
+      "pl": "Generator RTSC",
+      "pt-BR": "Gerador RTSC",
+      "ru": "Генератор на РТ-сверхпроводниках",
+      "ja": "RTSC発電機",
+      "ko": "RTSC 생성기",
+      "th": "เครื่องกำเนิด RTSC",
+      "zh-Hans": "RTSC发电机",
+      "zh-Hant": "RTSC 發電機"
+     },
+     "icon": "/assets/items/t_rtscgenerator_icon-64.png",
+     "points": 1000,
+     "level": 14,
+     "recipe": "CrItemRecipeData_2147479040",
+     "inExportTable": true
+    },
+    {
+     "id": "I_RTSCGenerator",
+     "name": {
+      "en": "RTSC Generator",
+      "fr": "Générateur RTSC",
+      "de": "RTSC-Generator",
+      "es": "Generador de RTSC",
+      "pl": "Generator RTSC",
+      "pt-BR": "Gerador RTSC",
+      "ru": "Генератор на РТ-сверхпроводниках",
+      "ja": "RTSC発電機",
+      "ko": "RTSC 생성기",
+      "th": "เครื่องกำเนิด RTSC",
+      "zh-Hans": "RTSC发电机",
+      "zh-Hant": "RTSC 發電機"
+     },
+     "icon": "/assets/items/t_rtscgenerator_icon-64.png",
+     "points": 1000,
+     "level": 15,
+     "recipe": "CrItemRecipeData_2147479035",
+     "inExportTable": true
+    }
+   ],
+   "reputationColumn": "p8",
+   "reputationItemsProof": "releve serveur : recettes creees a l'execution (entree = objet, sortie = I_MoonCorpReputation x points, Level = niveau); recoupe avec la colonne p8 de ExporterItemsDataTable"
+  },
+  {
+   "id": "GriffithsCorporation",
+   "asset": "CD_GriffithsCorp",
+   "textKey": "GriffithCorp",
+   "name": {
+    "en": "Griffits Blue Corporation",
+    "fr": "Griffits Blue Corporation",
+    "de": "Griffits Blue Corporation",
+    "es": "Griffits Blue Corporation",
+    "pl": "Griffits Blue Corporation",
+    "pt-BR": "Griffits Blue Corporation",
+    "ru": "Корпорация Griffits Blue",
+    "ja": "Griffits Blue Corporation",
+    "ko": "그리피츠 블루 코퍼레이션",
+    "th": "กริฟฟิตส์บลู คอร์ป",
+    "zh-Hans": "格里菲斯蓝集团",
+    "zh-Hant": "葛里菲茲藍系集團"
+   },
+   "description": {
+    "en": "A military corporation.",
+    "fr": "Une société militaire.",
+    "de": "Ein Militärkonzern.",
+    "es": "Una corporación militar.",
+    "pl": "Korporacja militarna.",
+    "pt-BR": "Corporação militar.",
+    "ru": "Военная корпорация.",
+    "ja": "軍事の会社。",
+    "ko": "군수 기업입니다.",
+    "th": "บริษัทด้านการทหาร",
+    "zh-Hans": "一家军事集团。",
+    "zh-Hant": "一家軍事集團。"
+   },
+   "logo": "/assets/corporations/griffiths-128.png",
+   "levels": [
+    {
+     "level": 1,
+     "reputationRequired": 0,
+     "buildings": [
+      {
+       "id": "BD_Exporter",
+       "name": {
+        "en": "Orbital Cargo Launcher",
+        "fr": "Table de lancement orbital",
+        "de": "Orbitaler Frachttransporter",
+        "es": "Lanzador orbital de mercancías",
+        "pl": "Wyrzutnia Ładunków Orbitalnych",
+        "pt-BR": "Lançador Orbital de Carga",
+        "ru": "Орбитальный грузомет",
+        "ja": "軌道貨物発射装置",
+        "ko": "궤도 화물 발사기",
+        "th": "แท่นยิงสินค้าสู่วงโคจร",
+        "zh-Hans": "轨道货运发射器",
+        "zh-Hant": "軌道貨運發射器"
+       },
+       "icon": "/assets/items/t_exporter_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [
+      {
+       "id": "BasicPlatformsBuildingCollection",
+       "name": {
+        "en": "Basic Platforms",
+        "fr": "Plateformes de base",
+        "de": "Einfache Plattformen",
+        "es": "Plataformas básicas",
+        "pl": "Platforma podstawowa",
+        "pt-BR": "Plataformas Básicas",
+        "ru": "Базовые платформы",
+        "ja": "ベーシックプラットフォーム",
+        "ko": "기본 플랫폼",
+        "th": "แพลตฟอร์มพื้นฐาน",
+        "zh-Hans": "基础平台",
+        "zh-Hant": "基礎平臺"
+       },
+       "icon": "/assets/items/t_platformsbuildingcollection_icon-64.png"
+      },
+      {
+       "id": "AdvancedPlatformsBuildingCollection",
+       "name": {
+        "en": "Advanced Platforms",
+        "fr": "Plateformes avancées",
+        "de": "Fortschrittliche Plattformen",
+        "es": "Plataformas avanzadas",
+        "pl": "Zaawansowane Platformy",
+        "pt-BR": "Plataformas Avançadas",
+        "ru": "Улучшенные платформы",
+        "ja": "アドバンスプラットフォーム",
+        "ko": "고급 플랫폼",
+        "th": "แพลตฟอร์มขั้นสูง",
+        "zh-Hans": "高级平台",
+        "zh-Hant": "高級平臺"
+       },
+       "icon": "/assets/items/t_platformsbuildingcollection_icon-64.png"
+      },
+      {
+       "id": "PlatformModulesBuildingCollection",
+       "name": {
+        "en": "Platform Modules",
+        "fr": "Modules de plateforme",
+        "de": "Plattform-Module",
+        "es": "Módulos de plataforma",
+        "pl": "Moduły Platformowe",
+        "pt-BR": "Módulos de Plataforma",
+        "ru": "Модули платформ",
+        "ja": "プラットフォームモジュール",
+        "ko": "플랫폼 모듈",
+        "th": "โมดูลแพลตฟอร์ม",
+        "zh-Hans": "平台模块",
+        "zh-Hant": "平臺模組"
+       },
+       "icon": "/assets/items/t_platformmodulesbuildingcollection_icon-64.png"
+      }
+     ],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 2,
+     "reputationRequired": 200,
+     "buildings": [
+      {
+       "id": "BD_Armory",
+       "name": {
+        "en": "Equipment Upgrade Station",
+        "fr": "Poste d’amélioration d’équipement",
+        "de": "Verbesserungsstation für Ausrüstung",
+        "es": "Puesto de mejora de equipamiento",
+        "pl": "Stacja Ulepszania Wyposażenia",
+        "pt-BR": "Estação de Melhoria de Equipamentos",
+        "ru": "Станция улучшения оружия",
+        "ja": "装備アップグレードステーション",
+        "ko": "장비 업그레이드 스테이션",
+        "th": "สถานีอัปเกรดอุปกรณ์",
+        "zh-Hans": "装备升级站",
+        "zh-Hant": "裝備升級站"
+       },
+       "icon": "/assets/items/t_armory_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 3,
+     "reputationRequired": 1500,
+     "buildings": [],
+     "items": [],
+     "upgrades": [
+      {
+       "id": "BR_ExporterTier2",
+       "name": {
+        "en": "Orbital Cargo Launcher v.2",
+        "fr": "Table de lancement orbital v2",
+        "de": "Orbitaler Frachttransporter V. 2",
+        "es": "Lanzador orbital de mercancías v. 2",
+        "pl": "Wyrzutnia Ładunków Orbitalnych v.2",
+        "pt-BR": "Lançador Orbital de Carga v.2",
+        "ru": "Орбитальный грузомет вер.2",
+        "ja": "軌道貨物発射装置v.2",
+        "ko": "궤도 화물 발사기 v.2",
+        "th": "แท่นยิงสินค้าสู่วงโคจรรุ่นที่ 2",
+        "zh-Hans": "轨道货运发射器 v.2",
+        "zh-Hant": "軌道貨運發射器 v.2"
+       },
+       "icon": "/assets/items/t_exportertier2_icon-64.png",
+       "building": "BD_ExporterTier2"
+      }
+     ],
+     "collections": [
+      {
+       "id": "DashCollection",
+       "name": {
+        "en": "Dash",
+        "fr": "Ruée",
+        "de": "Sprinten",
+        "es": "Embate",
+        "pl": "Zryw",
+        "pt-BR": "Arrancada",
+        "ru": "Рывок",
+        "ja": "ダッシュ",
+        "ko": "돌진",
+        "th": "พุ่ง",
+        "zh-Hans": "冲刺",
+        "zh-Hant": "衝刺"
+       },
+       "icon": "/assets/items/t_hud_dashunlock_icon-64.png"
+      }
+     ],
+     "features": [
+      "Dash"
+     ],
+     "inventorySlots": 0
+    },
+    {
+     "level": 4,
+     "reputationRequired": 6400,
+     "buildings": [],
+     "items": [],
+     "upgrades": [],
+     "collections": [
+      {
+       "id": "GrenadeCollection",
+       "name": {
+        "en": "Grenade",
+        "fr": "Grenade",
+        "de": "Granate",
+        "es": "Granada",
+        "pl": "Granat",
+        "pt-BR": "Granada",
+        "ru": "Граната",
+        "ja": "グレネード",
+        "ko": "수류탄",
+        "th": "ระเบิด",
+        "zh-Hans": "手榴弹",
+        "zh-Hant": "手榴彈"
+       },
+       "icon": "/assets/items/t_grendecollection_icon-64.png"
+      }
+     ],
+     "features": [
+      "Grenade"
+     ],
+     "inventorySlots": 0
+    },
+    {
+     "level": 5,
+     "reputationRequired": 17600,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_ArmoryToken",
+       "name": {
+        "en": "War Bonds",
+        "fr": "Créances de guerre",
+        "de": "Kriegsanleihen",
+        "es": "Bonos de guerra",
+        "pl": "Obligacje Wojenne",
+        "pt-BR": "Títulos de Guerra",
+        "ru": "Военные облигации",
+        "ja": "戦時債権",
+        "ko": "전쟁 채권",
+        "th": "พันธบัตรสงคราม",
+        "zh-Hans": "战争债券",
+        "zh-Hant": "戰爭債券"
+       },
+       "icon": "/assets/items/t_griffithscorpwhite_icon-64.png",
+       "amount": 60
+      }
+     ],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 6,
+     "reputationRequired": 37800,
+     "buildings": [
+      {
+       "id": "BD_TurretTier1",
+       "name": {
+        "en": "Defense Turret",
+        "fr": "Tourelle de défense",
+        "de": "Verteidigungsgeschütz",
+        "es": "Torreta defensiva",
+        "pl": "Wieżyczka Obronna",
+        "pt-BR": "Torreta Defensiva",
+        "ru": "Защитная турель",
+        "ja": "ディフェンスタレット",
+        "ko": "방어 포탑",
+        "th": "ป้อมปืนป้องกัน",
+        "zh-Hans": "防御炮塔",
+        "zh-Hant": "防禦砲塔"
+       },
+       "icon": "/assets/items/t_turrettier1_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 7,
+     "reputationRequired": 69700,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_ArmoryToken",
+       "name": {
+        "en": "War Bonds",
+        "fr": "Créances de guerre",
+        "de": "Kriegsanleihen",
+        "es": "Bonos de guerra",
+        "pl": "Obligacje Wojenne",
+        "pt-BR": "Títulos de Guerra",
+        "ru": "Военные облигации",
+        "ja": "戦時債権",
+        "ko": "전쟁 채권",
+        "th": "พันธบัตรสงคราม",
+        "zh-Hans": "战争债券",
+        "zh-Hant": "戰爭債券"
+       },
+       "icon": "/assets/items/t_griffithscorpwhite_icon-64.png",
+       "amount": 80
+      }
+     ],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 8,
+     "reputationRequired": 116000,
+     "buildings": [],
+     "items": [],
+     "upgrades": [],
+     "collections": [
+      {
+       "id": "InventorySlotsCollection",
+       "name": {
+        "en": "Inventory Upgrade",
+        "fr": "Amélioration de l’inventaire",
+        "de": "Inventarverbesserung",
+        "es": "Mejora de inventario",
+        "pl": "Ulepszenie Ekwipunku",
+        "pt-BR": "Melhoria de Inventário",
+        "ru": "Улучшение инвентаря",
+        "ja": "インベントリアップグレード",
+        "ko": "소지품 공간 업그레이드",
+        "th": "การอัปเกรดช่องเก็บของ",
+        "zh-Hans": "升级背包",
+        "zh-Hant": "升級背包"
+       },
+       "icon": "/assets/items/t_inventoryslotscollection_icon-64.png"
+      }
+     ],
+     "features": [
+      "BiggerInventory"
+     ],
+     "inventorySlots": 8
+    },
+    {
+     "level": 9,
+     "reputationRequired": 179400,
+     "buildings": [
+      {
+       "id": "BD_TurretTier2",
+       "name": {
+        "en": "Defense Tower",
+        "fr": "Tour de défense",
+        "de": "Verteidigungsturm",
+        "es": "Torre defensiva",
+        "pl": "Wieża Obronna",
+        "pt-BR": "Torre Defensiva",
+        "ru": "Защитная башня",
+        "ja": "ディフェンスタワー",
+        "ko": "방어 탑",
+        "th": "หอคอยป้องกัน",
+        "zh-Hans": "防御塔",
+        "zh-Hant": "防禦塔"
+       },
+       "icon": "/assets/items/t_turrettier2_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 10,
+     "reputationRequired": 262600,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_ArmoryToken",
+       "name": {
+        "en": "War Bonds",
+        "fr": "Créances de guerre",
+        "de": "Kriegsanleihen",
+        "es": "Bonos de guerra",
+        "pl": "Obligacje Wojenne",
+        "pt-BR": "Títulos de Guerra",
+        "ru": "Военные облигации",
+        "ja": "戦時債権",
+        "ko": "전쟁 채권",
+        "th": "พันธบัตรสงคราม",
+        "zh-Hans": "战争债券",
+        "zh-Hant": "戰爭債券"
+       },
+       "icon": "/assets/items/t_griffithscorpwhite_icon-64.png",
+       "amount": 100
+      }
+     ],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 11,
+     "reputationRequired": 368300,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_QuartzOre",
+       "name": {
+        "en": "Quartz Ore",
+        "fr": "Minerai de quartz",
+        "de": "Quarzerz",
+        "es": "Cuarzo en bruto",
+        "pl": "Ruda Kwarcu",
+        "pt-BR": "Minério de Quartzo",
+        "ru": "Кварцевая руда",
+        "ja": "クオーツ鉱石",
+        "ko": "석영 광석",
+        "th": "แร่ควอตซ์",
+        "zh-Hans": "石英矿石",
+        "zh-Hant": "石英礦石"
+       },
+       "icon": "/assets/items/t_quartzore_icon-64.png",
+       "amount": 50
+      }
+     ],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 12,
+     "reputationRequired": 499200,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_MaxShieldGemT3",
+       "name": {
+        "en": "Greater Shieldgiver LEM",
+        "fr": "LEM Défense III",
+        "de": "LEM „Großer Schildgenerator“",
+        "es": "LEM escudera superior",
+        "pl": "Silny LEM Ochroniarz",
+        "pt-BR": "LEM Protetora Maior",
+        "ru": "ЛЭМ «Резервные щиты (большой)»",
+        "ja": "上級シールドギバーLEM",
+        "ko": "상급 쉴드기버 LEM",
+        "th": "LEM ผู้มอบโล่ระดับสูง",
+        "zh-Hans": "护盾大师LEM",
+        "zh-Hant": "護盾大師 LEM"
+       },
+       "icon": "/assets/items/sr_lemcombat_l3_icon-64.png",
+       "amount": 1
+      },
+      {
+       "id": "I_MaxHealthCombatGemT3",
+       "name": {
+        "en": "Greater Lifegiver LEM",
+        "fr": "LEM Survivant III",
+        "de": "LEM „Große Lebensspende“",
+        "es": "LEM salvavidas superior",
+        "pl": "Silny LEM Ratownik",
+        "pt-BR": "LEM Vital Maior",
+        "ru": "ЛЭМ «Резерв здоровья (большой)»",
+        "ja": "上級ライフギバーLEM",
+        "ko": "상급 라이프기버 LEM",
+        "th": "LEM ผู้มอบชีวิตระดับสูง",
+        "zh-Hans": "生机大师LEM",
+        "zh-Hant": "生機大師 LEM"
+       },
+       "icon": "/assets/items/sr_lemcombat_l3_icon-64.png",
+       "amount": 1
+      }
+     ],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 13,
+     "reputationRequired": 658000,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_QuartzOre",
+       "name": {
+        "en": "Quartz Ore",
+        "fr": "Minerai de quartz",
+        "de": "Quarzerz",
+        "es": "Cuarzo en bruto",
+        "pl": "Ruda Kwarcu",
+        "pt-BR": "Minério de Quartzo",
+        "ru": "Кварцевая руда",
+        "ja": "クオーツ鉱石",
+        "ko": "석영 광석",
+        "th": "แร่ควอตซ์",
+        "zh-Hans": "石英矿石",
+        "zh-Hant": "石英礦石"
+       },
+       "icon": "/assets/items/t_quartzore_icon-64.png",
+       "amount": 70
+      }
+     ],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 14,
+     "reputationRequired": 847400,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_QuartzOre",
+       "name": {
+        "en": "Quartz Ore",
+        "fr": "Minerai de quartz",
+        "de": "Quarzerz",
+        "es": "Cuarzo en bruto",
+        "pl": "Ruda Kwarcu",
+        "pt-BR": "Minério de Quartzo",
+        "ru": "Кварцевая руда",
+        "ja": "クオーツ鉱石",
+        "ko": "석영 광석",
+        "th": "แร่ควอตซ์",
+        "zh-Hans": "石英矿石",
+        "zh-Hant": "石英礦石"
+       },
+       "icon": "/assets/items/t_quartzore_icon-64.png",
+       "amount": 100
+      }
+     ],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    }
+   ],
+   "reputationItems": [
+    {
+     "id": "I_TitaniumBar",
+     "name": {
+      "en": "Titanium Bar",
+      "fr": "Lingot de titane",
+      "de": "Titanbarren",
+      "es": "Barra de titanio",
+      "pl": "Sztabka Tytanu",
+      "pt-BR": "Barra de Titânio",
+      "ru": "Титановый слиток",
+      "ja": "チタンバー",
+      "ko": "티타늄 바",
+      "th": "แท่งไททาเนียม",
+      "zh-Hans": "钛条",
+      "zh-Hant": "鈦條"
+     },
+     "icon": "/assets/items/t_titaniumbar_icon-64.png",
+     "points": 1,
+     "level": 1,
+     "recipe": "CrItemRecipeData_2147479156",
+     "inExportTable": true
+    },
+    {
+     "id": "I_TitaniumRod",
+     "name": {
+      "en": "Titanium Rod",
+      "fr": "Tige en titane",
+      "de": "Titanstab",
+      "es": "Vara de titanio",
+      "pl": "Pręt Tytanowy",
+      "pt-BR": "Bastão de Titânio",
+      "ru": "Титановый стержень",
+      "ja": "チタンロッド",
+      "ko": "티타늄 막대",
+      "th": "ท่อนไททาเนียม",
+      "zh-Hans": "钛棒",
+      "zh-Hant": "鈦棒"
+     },
+     "icon": "/assets/items/t_titaniumrod_icon-64.png",
+     "points": 5,
+     "level": 2,
+     "recipe": "CrItemRecipeData_2147479148",
+     "inExportTable": true
+    },
+    {
+     "id": "I_WolframWire",
+     "name": {
+      "en": "Wolfram Wire",
+      "fr": "Fil de tungstène",
+      "de": "Wolframdraht",
+      "es": "Hilo de wolframio",
+      "pl": "Drut Wolframowy",
+      "pt-BR": "Fio de Tungstênio",
+      "ru": "Вольфрамовая проволока",
+      "ja": "タングステンワイヤー",
+      "ko": "울프럼 와이어",
+      "th": "เส้นลวดวูลแฟรม",
+      "zh-Hans": "钨丝",
+      "zh-Hant": "鎢絲"
+     },
+     "icon": "/assets/items/t_wolframwire_icon-64.png",
+     "points": 5,
+     "level": 2,
+     "recipe": "CrItemRecipeData_2147479145",
+     "inExportTable": true
+    },
+    {
+     "id": "I_TitaniumSheet",
+     "name": {
+      "en": "Titanium Sheet",
+      "fr": "Feuille en titane",
+      "de": "Titanblech",
+      "es": "Lámina de titanio",
+      "pl": "Arkusz Tytanu",
+      "pt-BR": "Placa de Titânio",
+      "ru": "Титановый лист",
+      "ja": "チタンシート",
+      "ko": "티타늄 판",
+      "th": "แผ่นไททาเนียม",
+      "zh-Hans": "钛板",
+      "zh-Hant": "鈦板"
+     },
+     "icon": "/assets/items/t_titaniumsheet_icon-64.png",
+     "points": 15,
+     "level": 3,
+     "recipe": "CrItemRecipeData_2147479137",
+     "inExportTable": true
+    },
+    {
+     "id": "I_WolframPlate",
+     "name": {
+      "en": "Wolfram Plate",
+      "fr": "Plaque en tungstène",
+      "de": "Wolframplatte",
+      "es": "Placa de wolframio",
+      "pl": "Płyta Wolframowa",
+      "pt-BR": "Placa de Tungstênio",
+      "ru": "Вольфрамовая пластина",
+      "ja": "タングステンプレート",
+      "ko": "울프럼 판",
+      "th": "แผ่นโลหะวูลแฟรม",
+      "zh-Hans": "钨板",
+      "zh-Hant": "鎢板"
+     },
+     "icon": "/assets/items/t_wolframplate_icon-64.png",
+     "points": 15,
+     "level": 3,
+     "recipe": "CrItemRecipeData_2147479140",
+     "inExportTable": true
+    },
+    {
+     "id": "I_TitaniumHousing",
+     "name": {
+      "en": "Titanium Housing",
+      "fr": "Armature en titane",
+      "de": "Titangehäuse",
+      "es": "Carcasa de titanio",
+      "pl": "Płaszcz Tytanowy",
+      "pt-BR": "Compartimento de Titânio",
+      "ru": "Титановая оболочка",
+      "ja": "チタンハウジング",
+      "ko": "티타늄 하우징",
+      "th": "ที่อยู่อาศัยไททาเนียม",
+      "zh-Hans": "钛金属外壳",
+      "zh-Hant": "鈦金屬外殼"
+     },
+     "icon": "/assets/items/t_titaniumhousing_icon-64.png",
+     "points": 35,
+     "level": 4,
+     "recipe": "CrItemRecipeData_2147479131",
+     "inExportTable": true
+    },
+    {
+     "id": "I_TitaniumSheet",
+     "name": {
+      "en": "Titanium Sheet",
+      "fr": "Feuille en titane",
+      "de": "Titanblech",
+      "es": "Lámina de titanio",
+      "pl": "Arkusz Tytanu",
+      "pt-BR": "Placa de Titânio",
+      "ru": "Титановый лист",
+      "ja": "チタンシート",
+      "ko": "티타늄 판",
+      "th": "แผ่นไททาเนียม",
+      "zh-Hans": "钛板",
+      "zh-Hant": "鈦板"
+     },
+     "icon": "/assets/items/t_titaniumsheet_icon-64.png",
+     "points": 12,
+     "level": 4,
+     "recipe": "CrItemRecipeData_2147479127",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Gyroscope",
+     "name": {
+      "en": "Stabilizer",
+      "fr": "Stabilisateur",
+      "de": "Stabilisator",
+      "es": "Estabilizador",
+      "pl": "Stabilizator",
+      "pt-BR": "Estabilizador",
+      "ru": "Стабилизатор",
+      "ja": "スタビライザー",
+      "ko": "안정기",
+      "th": "ตัวปรับความเสถียร",
+      "zh-Hans": "稳定器",
+      "zh-Hant": "穩定劑"
+     },
+     "icon": "/assets/items/t_gyroscope_icon-64.png",
+     "points": 60,
+     "level": 5,
+     "recipe": "CrItemRecipeData_2147479120",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Coil",
+     "name": {
+      "en": "Inductor",
+      "fr": "Inducteur",
+      "de": "Induktor",
+      "es": "Inductor",
+      "pl": "Cewka",
+      "pt-BR": "Indutor",
+      "ru": "Индуктор",
+      "ja": "インダクター",
+      "ko": "유도자",
+      "th": "ตัวเหนี่ยวนำ",
+      "zh-Hans": "电感器",
+      "zh-Hant": "電感器"
+     },
+     "icon": "/assets/items/t_coil_icon-64.png",
+     "points": 70,
+     "level": 6,
+     "recipe": "CrItemRecipeData_2147479110",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Gyroscope",
+     "name": {
+      "en": "Stabilizer",
+      "fr": "Stabilisateur",
+      "de": "Stabilisator",
+      "es": "Estabilizador",
+      "pl": "Stabilizator",
+      "pt-BR": "Estabilizador",
+      "ru": "Стабилизатор",
+      "ja": "スタビライザー",
+      "ko": "안정기",
+      "th": "ตัวปรับความเสถียร",
+      "zh-Hans": "稳定器",
+      "zh-Hant": "穩定劑"
+     },
+     "icon": "/assets/items/t_gyroscope_icon-64.png",
+     "points": 45,
+     "level": 6,
+     "recipe": "CrItemRecipeData_2147479108",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Electronics",
+     "name": {
+      "en": "Electronics",
+      "fr": "Pièces électroniques",
+      "de": "Elektronik",
+      "es": "Electrónica",
+      "pl": "Elektronika",
+      "pt-BR": "Componentes",
+      "ru": "Электроника",
+      "ja": "電子部品",
+      "ko": "전자 기기",
+      "th": "อุปกรณ์ไฟฟ้า",
+      "zh-Hans": "电子元件",
+      "zh-Hant": "電子元件"
+     },
+     "icon": "/assets/items/t_basicelectronics_icon-64.png",
+     "points": 70,
+     "level": 7,
+     "recipe": "CrItemRecipeData_2147479105",
+     "inExportTable": true
+    },
+    {
+     "id": "I_GoethiteOre",
+     "name": {
+      "en": "Goethite Ore",
+      "fr": "Minerai de goethite",
+      "de": "Goethiterz",
+      "es": "Goetita en bruto",
+      "pl": "Ruda Goetytu",
+      "pt-BR": "Minério de Goethita",
+      "ru": "Гетитовая руда",
+      "ja": "ゲーサイト鉱石",
+      "ko": "침철석 광석",
+      "th": "แร่เกอไทต์",
+      "zh-Hans": "针铁矿",
+      "zh-Hant": "針鐵礦"
+     },
+     "icon": "/assets/items/t_goethiteore_icon-64.png",
+     "points": 110,
+     "level": 7,
+     "recipe": "CrItemRecipeData_2147479100",
+     "inExportTable": true
+    },
+    {
+     "id": "I_UberWolfram",
+     "name": {
+      "en": "Wolfram Steel Ingot",
+      "fr": "Lingot d’acier au tungstène",
+      "de": "Wolframstahlbarren",
+      "es": "Lingote de acero-wolframio",
+      "pl": "Sztaba Stali Wolframowej",
+      "pt-BR": "Lingote de Aço de Tungstênio",
+      "ru": "Вольфрамовая сталь",
+      "ja": "タングステン鋼鋳塊",
+      "ko": "울프럼 강철 주괴",
+      "th": "ก้อนเหล็กวูลแฟรม",
+      "zh-Hans": "钨钢锭",
+      "zh-Hant": "鎢鋼錠"
+     },
+     "icon": "/assets/items/t_uberwolfram_icon-64.png",
+     "points": 60,
+     "level": 8,
+     "recipe": "CrItemRecipeData_2147479091",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Valve",
+     "name": {
+      "en": "Valve",
+      "fr": "Soupape",
+      "de": "Ventil",
+      "es": "Válvula",
+      "pl": "Zawór",
+      "pt-BR": "Válvula",
+      "ru": "Клапан",
+      "ja": "バルブ",
+      "ko": "밸브",
+      "th": "วาล์ว",
+      "zh-Hans": "阀门",
+      "zh-Hant": "閥門"
+     },
+     "icon": "/assets/items/t_valve_icon-64.png",
+     "points": 200,
+     "level": 8,
+     "recipe": "CrItemRecipeData_2147479097",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Accumulator",
+     "name": {
+      "en": "Accumulator",
+      "fr": "Accumulateur",
+      "de": "Akkumulator",
+      "es": "Acumulador",
+      "pl": "Akumulator",
+      "pt-BR": "Acumulador",
+      "ru": "Аккумулятор",
+      "ja": "蓄圧機",
+      "ko": "축전지",
+      "th": "เครื่องสะสม",
+      "zh-Hans": "蓄电池",
+      "zh-Hant": "蓄電池"
+     },
+     "icon": "/assets/items/t_accumulator_icon-64.png",
+     "points": 220,
+     "level": 9,
+     "recipe": "CrItemRecipeData_2147479081",
+     "inExportTable": true
+    },
+    {
+     "id": "I_ReinforcedHousing",
+     "name": {
+      "en": "Reinforced Housing",
+      "fr": "Armature renforcée",
+      "de": "Verstärktes Gehäuse",
+      "es": "Carcasa reforzada",
+      "pl": "Wzmocniona Obudowa",
+      "pt-BR": "Alojamento Reforçado",
+      "ru": "Усиленный корпус",
+      "ja": "補強ハウジング",
+      "ko": "강화 하우징",
+      "th": "ที่อยู่อาศัยเสริมความแข็งแกร่ง",
+      "zh-Hans": "强化外壳",
+      "zh-Hant": "強化外殼"
+     },
+     "icon": "/assets/items/t_reinforcedhousing_icon-64.png",
+     "points": 130,
+     "level": 9,
+     "recipe": "CrItemRecipeData_2147479083",
+     "inExportTable": true
+    },
+    {
+     "id": "I_IonInjector",
+     "name": {
+      "en": "Ion Injector",
+      "fr": "Injecteur ionique",
+      "de": "Ioneninjektor",
+      "es": "Inyector de iones",
+      "pl": "Dozownik Jonów",
+      "pt-BR": "Injetor Iônico",
+      "ru": "Ионный инжектор",
+      "ja": "イオンインジェクター",
+      "ko": "이온 주입기",
+      "th": "เครื่องฉีดไอออน",
+      "zh-Hans": "离子注入器",
+      "zh-Hant": "離子注入器"
+     },
+     "icon": "/assets/items/t_ioninjector_icon-64.png",
+     "points": 550,
+     "level": 10,
+     "recipe": "CrItemRecipeData_2147479076",
+     "inExportTable": true
+    },
+    {
+     "id": "I_OnboardInstruments",
+     "name": {
+      "en": "Onboard Instruments",
+      "fr": "Instruments de bord",
+      "de": "Bordinstrumente",
+      "es": "Instrumentos de a bordo",
+      "pl": "Instrumenty Pokładowe",
+      "pt-BR": "Instrumentos de Bordo",
+      "ru": "Бортовые инструменты",
+      "ja": "搭載機器",
+      "ko": "탑재 장비",
+      "th": "เครื่องมือบนยาน",
+      "zh-Hans": "船载仪器",
+      "zh-Hant": "船載儀器"
+     },
+     "icon": "/assets/items/t_onboardinstruments_icon-64.png",
+     "points": 150,
+     "level": 10,
+     "recipe": "CrItemRecipeData_2147479070",
+     "inExportTable": true
+    },
+    {
+     "id": "I_CarbonSonar",
+     "name": {
+      "en": "Carbon Sonar",
+      "fr": "Radar à carbone",
+      "de": "Kohlenstoffsonar",
+      "es": "Sónar de carbono",
+      "pl": "Sonar Węglowy",
+      "pt-BR": "Sonar de Carbono",
+      "ru": "Углеродный сонар",
+      "ja": "炭素探知機",
+      "ko": "탄소 소나",
+      "th": "โซนาร์คาร์บอน",
+      "zh-Hans": "碳声呐",
+      "zh-Hant": "碳聲納"
+     },
+     "icon": "/assets/items/t_carbonsonar_icon-64.png",
+     "points": 550,
+     "level": 11,
+     "recipe": "CrItemRecipeData_2147479061",
+     "inExportTable": true
+    },
+    {
+     "id": "I_IonStabilizer",
+     "name": {
+      "en": "Ion Stabilizer",
+      "fr": "Stabilisateur ionique",
+      "de": "Ionenstabilisator",
+      "es": "Estabilizador de iones",
+      "pl": "Stabilizator Jonów",
+      "pt-BR": "Estabilizador Iônico",
+      "ru": "Ионный стабилизатор",
+      "ja": "イオンスタビライザー",
+      "ko": "이온 안정기",
+      "th": "ตัวปรับความเสถียรไอออน",
+      "zh-Hans": "离子稳定器",
+      "zh-Hant": "離子穩定器"
+     },
+     "icon": "/assets/items/t_ionstabilizer_icon-64.png",
+     "points": 250,
+     "level": 11,
+     "recipe": "CrItemRecipeData_2147479060",
+     "inExportTable": true
+    },
+    {
+     "id": "I_QuantumTranqualizer",
+     "name": {
+      "en": "Quantum Tranquilizer",
+      "fr": "Tranquillisant quantique",
+      "de": "Quanten-Ruhigsteller",
+      "es": "Tranquilizador cuántico",
+      "pl": "Kwantowy Stabilizator",
+      "pt-BR": "Tranquilizador Quântico",
+      "ru": "Квантовый транквилизатор",
+      "ja": "量子鎮静剤",
+      "ko": "양자 진정기",
+      "th": "ยาระงับประสาทควอนตัม",
+      "zh-Hans": "量子镇定剂",
+      "zh-Hant": "量子鎮定劑"
+     },
+     "icon": "/assets/items/t_quantumtranqualizer_icon-64.png",
+     "points": 400,
+     "level": 12,
+     "recipe": "CrItemRecipeData_2147479050",
+     "inExportTable": true
+    },
+    {
+     "id": "I_TrackingDevice",
+     "name": {
+      "en": "Tracking Device",
+      "fr": "Appareil de pistage",
+      "de": "Ortungsgerät",
+      "es": "Dispositivo rastreador",
+      "pl": "Lokalizator",
+      "pt-BR": "Dispositivo de Rastreamento",
+      "ru": "Устройство слежения",
+      "ja": "トラッキング装置",
+      "ko": "추적기",
+      "th": "อุปกรณ์ติดตาม",
+      "zh-Hans": "追踪装置",
+      "zh-Hant": "追蹤裝置"
+     },
+     "icon": "/assets/items/t_trackingdevice_icon-64.png",
+     "points": 800,
+     "level": 12,
+     "recipe": "CrItemRecipeData_2147479051",
+     "inExportTable": true
+    },
+    {
+     "id": "I_IonBomb",
+     "name": {
+      "en": "Ion Bomb",
+      "fr": "Bombe ionique",
+      "de": "Ionenbombe",
+      "es": "Bomba de iones",
+      "pl": "Bomba Jonowa",
+      "pt-BR": "Bomba Iônica",
+      "ru": "Ионная бомба",
+      "ja": "イオン爆弾",
+      "ko": "이온 폭탄",
+      "th": "ระเบิดไอออน",
+      "zh-Hans": "离子炸弹",
+      "zh-Hant": "離子炸彈"
+     },
+     "icon": "/assets/items/t_ionbomb_icon-64.png",
+     "points": 1000,
+     "level": 13,
+     "recipe": "CrItemRecipeData_2147479043",
+     "inExportTable": true
+    },
+    {
+     "id": "I_IonBomb",
+     "name": {
+      "en": "Ion Bomb",
+      "fr": "Bombe ionique",
+      "de": "Ionenbombe",
+      "es": "Bomba de iones",
+      "pl": "Bomba Jonowa",
+      "pt-BR": "Bomba Iônica",
+      "ru": "Ионная бомба",
+      "ja": "イオン爆弾",
+      "ko": "이온 폭탄",
+      "th": "ระเบิดไอออน",
+      "zh-Hans": "离子炸弹",
+      "zh-Hant": "離子炸彈"
+     },
+     "icon": "/assets/items/t_ionbomb_icon-64.png",
+     "points": 1000,
+     "level": 14,
+     "recipe": "CrItemRecipeData_2147479038",
+     "inExportTable": true
+    }
+   ],
+   "reputationColumn": "p7",
+   "reputationItemsProof": "releve serveur : recettes creees a l'execution (entree = objet, sortie = I_GriffithsCorpReputation x points, Level = niveau); recoupe avec la colonne p7 de ExporterItemsDataTable"
+  },
+  {
+   "id": "SelenianCorporation",
+   "asset": "CD_SelenianCorp",
+   "textKey": "SelCorp",
+   "name": {
+    "en": "Selenian Corporation",
+    "fr": "Selenian Corporation",
+    "de": "Selenian Corporation",
+    "es": "Selenian Corporation",
+    "pl": "Selenian Corporation",
+    "pt-BR": "Selenian Corporation",
+    "ru": "Корпорация Selenian",
+    "ja": "Selenian Corporation",
+    "ko": "셀레니안 코퍼레이션",
+    "th": "เซลีเนียน คอร์ป",
+    "zh-Hans": "嫦娥集团",
+    "zh-Hant": "月神集團"
+   },
+   "description": {
+    "en": "A space mining corporation.",
+    "fr": "Une société spécialisée dans l’exploitation minière spatiale.",
+    "de": "Ein Bergbauunternehmen mit Schwerpunkt im Weltall.",
+    "es": "Una corporación de minería espacial.",
+    "pl": "Korporacja kosmiczno-górnicza.",
+    "pt-BR": "Corporação de mineração espacial.",
+    "ru": "Корпорация, занимающаяся добычей ресурсов в космосе.",
+    "ja": "宇宙抽出の会社。",
+    "ko": "우주 채굴 기업입니다.",
+    "th": "บริษัทด้านการทำเหมืองอวกาศ",
+    "zh-Hans": "一家太空采矿集团。",
+    "zh-Hant": "一家太空採礦集團。"
+   },
+   "logo": "/assets/corporations/selenian-128.png",
+   "levels": [
+    {
+     "level": 1,
+     "reputationRequired": 0,
+     "buildings": [
+      {
+       "id": "BD_ItemPrinter",
+       "name": {
+        "en": "Basic Item Printer",
+        "fr": "Imprimante d’objets de base",
+        "de": "Einfacher Objektdrucker",
+        "es": "Impresora de objetos básicos",
+        "pl": "Podstawowa Drukarka",
+        "pt-BR": "Impressora de Itens Básicos",
+        "ru": "Принтер для базовых элементов",
+        "ja": "基本アイテムプリンター",
+        "ko": "기본 아이템 인쇄기",
+        "th": "เครื่องพิมพ์ไอเท็มพื้นฐาน",
+        "zh-Hans": "基础物品打印机",
+        "zh-Hant": "基礎物品列印機"
+       },
+       "icon": "/assets/items/t_itemprinter_icon-64.png"
+      },
+      {
+       "id": "BD_MechanicalDrill",
+       "name": {
+        "en": "Ore Excavator",
+        "fr": "Extracteur de minerai",
+        "de": "Erzschürfer",
+        "es": "Extractora de minerales",
+        "pl": "Wydrążacz Złóż",
+        "pt-BR": "Escavador de Minério",
+        "ru": "Рудный извлекатель",
+        "ja": "鉱石掘削機",
+        "ko": "광석 굴착기",
+        "th": "เครื่องขุดแร่",
+        "zh-Hans": "采矿挖掘机",
+        "zh-Hant": "採礦挖掘機"
+       },
+       "icon": "/assets/items/t_mechanicaldrill_icon-64.png"
+      },
+      {
+       "id": "BD_Smelter",
+       "name": {
+        "en": "Smelter",
+        "fr": "Fonderie",
+        "de": "Schmelzofen",
+        "es": "Fundición",
+        "pl": "Huta",
+        "pt-BR": "Fundição",
+        "ru": "Плавильня",
+        "ja": "精錬所",
+        "ko": "제련소",
+        "th": "เตาถลุง",
+        "zh-Hans": "冶炼厂",
+        "zh-Hant": "冶煉廠"
+       },
+       "icon": "/assets/items/t_smelter_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [
+      {
+       "id": "BasicBaseBuildingsBuildingCollection",
+       "name": {
+        "en": "Base Basics",
+        "fr": "Bâtiments essentiels pour la base",
+        "de": "Basisgrundlagen",
+        "es": "Fundamentos de la base",
+        "pl": "Podstawy bazy",
+        "pt-BR": "Fundamentos da Base",
+        "ru": "Основы базы",
+        "ja": "ベースの基礎",
+        "ko": "기지 기본 건축물",
+        "th": "สิ่งก่อสร้างพื้นฐาน",
+        "zh-Hans": "基地基础建筑",
+        "zh-Hant": "基地基礎建築"
+       },
+       "icon": "/assets/items/t_basecorehabitatcollection_icon-64.png"
+      }
+     ],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 2,
+     "reputationRequired": 200,
+     "buildings": [
+      {
+       "id": "BD_Crafter",
+       "name": {
+        "en": "Fabricator",
+        "fr": "Façonneur",
+        "de": "Fabrikator",
+        "es": "Fabricador",
+        "pl": "Fabrykator",
+        "pt-BR": "Fábricadora",
+        "ru": "Фабрикатор",
+        "ja": "ファブリケーター",
+        "ko": "제조기",
+        "th": "เครื่องประดิษฐ์",
+        "zh-Hans": "制造厂",
+        "zh-Hant": "製造廠"
+       },
+       "icon": "/assets/items/t_crafter_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [
+      {
+       "id": "BR_HabitatBig",
+       "name": {
+        "en": "Large Habitat",
+        "fr": "Habitat étendu",
+        "de": "Großer Wohnkomplex",
+        "es": "Hábitat grande",
+        "pl": "Duży Habitat",
+        "pt-BR": "Habitat Grande",
+        "ru": "Большой жилой модуль",
+        "ja": "大型居住地",
+        "ko": "대형 주거지",
+        "th": "ที่พักขนาดใหญ่",
+        "zh-Hans": "大型居住舱",
+        "zh-Hant": "大型居住艙"
+       },
+       "icon": "/assets/items/t_habitatbig_icon-64.png",
+       "building": "BD_HabitatBig"
+      }
+     ],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 3,
+     "reputationRequired": 1500,
+     "buildings": [],
+     "items": [],
+     "upgrades": [],
+     "collections": [
+      {
+       "id": "InventorySlotsCollection",
+       "name": {
+        "en": "Inventory Upgrade",
+        "fr": "Amélioration de l’inventaire",
+        "de": "Inventarverbesserung",
+        "es": "Mejora de inventario",
+        "pl": "Ulepszenie Ekwipunku",
+        "pt-BR": "Melhoria de Inventário",
+        "ru": "Улучшение инвентаря",
+        "ja": "インベントリアップグレード",
+        "ko": "소지품 공간 업그레이드",
+        "th": "การอัปเกรดช่องเก็บของ",
+        "zh-Hans": "升级背包",
+        "zh-Hant": "升級背包"
+       },
+       "icon": "/assets/items/t_inventoryslotscollection_icon-64.png"
+      }
+     ],
+     "features": [
+      "BiggerInventory"
+     ],
+     "inventorySlots": 8
+    },
+    {
+     "level": 4,
+     "reputationRequired": 6400,
+     "buildings": [
+      {
+       "id": "BD_Furnace",
+       "name": {
+        "en": "Furnace",
+        "fr": "Fourneau",
+        "de": "Schmelzhütte",
+        "es": "Horno",
+        "pl": "Piec",
+        "pt-BR": "Fornalha",
+        "ru": "Печь",
+        "ja": "ファーネス",
+        "ko": "용광로",
+        "th": "เตาหลอม",
+        "zh-Hans": "熔炉",
+        "zh-Hant": "熔爐"
+       },
+       "icon": "/assets/items/t_furnace_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [
+      {
+       "id": "BR_CrafterTier2",
+       "name": {
+        "en": "Fabricator v.2",
+        "fr": "Façonneur v2",
+        "de": "Fabrikator V. 2",
+        "es": "Fabricador v. 2",
+        "pl": "Fabrykator v.2",
+        "pt-BR": "Fabricadora v.2",
+        "ru": "Фабрикатор вер.2",
+        "ja": "ファブリケーターv.2",
+        "ko": "제조기 v.2",
+        "th": "เครื่องประดิษฐ์รุ่นที่ 2",
+        "zh-Hans": "制造厂 v.2",
+        "zh-Hant": "製造廠 v.2"
+       },
+       "icon": "/assets/items/t_craftert2_icon-64.png",
+       "building": "BD_CrafterTier2"
+      }
+     ],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 5,
+     "reputationRequired": 17600,
+     "buildings": [
+      {
+       "id": "BD_Recycler",
+       "name": {
+        "en": "Recycler",
+        "fr": "Recycleur",
+        "de": "Recycler",
+        "es": "Reciclador",
+        "pl": "Recykler",
+        "pt-BR": "Reciclador",
+        "ru": "Переработчик",
+        "ja": "リサイクラー",
+        "ko": "재활용 처리기",
+        "th": "เครื่องรีไซเคิล",
+        "zh-Hans": "回收站",
+        "zh-Hant": "回收站"
+       },
+       "icon": "/assets/items/t_recycler_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 6,
+     "reputationRequired": 37800,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_MiningDamageGemT3",
+       "name": {
+        "en": "Greater Miner LEM",
+        "fr": "LEM Extraction III",
+        "de": "LEM „Großer Kumpel“",
+        "es": "LEM minera superior",
+        "pl": "Silny LEM Górnik",
+        "pt-BR": "LEM Mineradora Maior",
+        "ru": "ЛЭМ «Шахтер (большой)»",
+        "ja": "上級マイナーLEM",
+        "ko": "상급 마이너 LEM",
+        "th": "LEM นักขุดแร่ระดับสูง",
+        "zh-Hans": "采矿大师LEM",
+        "zh-Hant": "採礦大師 LEM"
+       },
+       "icon": "/assets/items/sr_lemsurvival_l3_icon-64.png",
+       "amount": 1
+      }
+     ],
+     "upgrades": [
+      {
+       "id": "BR_FurnanceTier2",
+       "name": {
+        "en": "Furnace v.2",
+        "fr": "Fourneau v2",
+        "de": "Schmelzhütte V. 2",
+        "es": "Horno v. 2",
+        "pl": "Piec v.2",
+        "pt-BR": "Fornalha v.2",
+        "ru": "Печь вер.2",
+        "ja": "ファーネスv.2",
+        "ko": "용광로 v.2",
+        "th": "เตาหลอมรุ่นที่ 2",
+        "zh-Hans": "熔炉 v.2",
+        "zh-Hant": "熔爐 v.2"
+       },
+       "icon": "/assets/items/t_furnacetier2_icon-64.png",
+       "building": "BD_FurnaceTier2"
+      }
+     ],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 7,
+     "reputationRequired": 69700,
+     "buildings": [
+      {
+       "id": "BD_Hammer",
+       "name": {
+        "en": "Mega Press",
+        "fr": "Méga-presse",
+        "de": "Megapresse",
+        "es": "Megaprensa",
+        "pl": "Mega Prasa",
+        "pt-BR": "Megaprensa",
+        "ru": "Мегапресс",
+        "ja": "メガプレス",
+        "ko": "초대형 압착기",
+        "th": "เครื่องบีบอัดเมก้าเพรส",
+        "zh-Hans": "大型冲压机",
+        "zh-Hant": "大型沖壓機"
+       },
+       "icon": "/assets/items/t_hammer_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 8,
+     "reputationRequired": 116000,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_QuartzOre",
+       "name": {
+        "en": "Quartz Ore",
+        "fr": "Minerai de quartz",
+        "de": "Quarzerz",
+        "es": "Cuarzo en bruto",
+        "pl": "Ruda Kwarcu",
+        "pt-BR": "Minério de Quartzo",
+        "ru": "Кварцевая руда",
+        "ja": "クオーツ鉱石",
+        "ko": "석영 광석",
+        "th": "แร่ควอตซ์",
+        "zh-Hans": "石英矿石",
+        "zh-Hant": "石英礦石"
+       },
+       "icon": "/assets/items/t_quartzore_icon-64.png",
+       "amount": 30
+      }
+     ],
+     "upgrades": [
+      {
+       "id": "BR_MechanicalDrillTier2",
+       "name": {
+        "en": "Ore Excavator v.2",
+        "fr": "Extracteur de minerai v2",
+        "de": "Erzschürfer V. 2",
+        "es": "Extractora de minerales v. 2",
+        "pl": "Wydrążacz Złóż v.2",
+        "pt-BR": "Escavador de Minério v.2",
+        "ru": "Рудный извлекатель вер.2",
+        "ja": "鉱石掘削機v.2",
+        "ko": "광석 굴착기 v.2",
+        "th": "เครื่องขุดแร่รุ่นที่ 2",
+        "zh-Hans": "采矿挖掘机 v.2",
+        "zh-Hant": "採礦挖掘機 v.2"
+       },
+       "icon": "/assets/items/t_mechanicaldrillt2_icon-64.png",
+       "building": "BD_MechanicalDrillTier2"
+      }
+     ],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 9,
+     "reputationRequired": 179400,
+     "buildings": [
+      {
+       "id": "BD_LaserDrill",
+       "name": {
+        "en": "Laser Drill",
+        "fr": "Foreuse laser",
+        "de": "Laserbohrer",
+        "es": "Taladro láser",
+        "pl": "Laserowe Wiertło",
+        "pt-BR": "Broca à Laser",
+        "ru": "Лазерный бур",
+        "ja": "レーザードリル",
+        "ko": "레이저 드릴",
+        "th": "เครื่องเจาะเลเซอร์",
+        "zh-Hans": "激光钻机",
+        "zh-Hant": "雷射鑽機"
+       },
+       "icon": "/assets/items/t_laserdrill_icon-64.png"
+      },
+      {
+       "id": "BD_Forge",
+       "name": {
+        "en": "Pyro Forge",
+        "fr": "Forge calorifique",
+        "de": "Pyroschmiede",
+        "es": "Piroforja",
+        "pl": "Piro Kuźnia",
+        "pt-BR": "Piroforja",
+        "ru": "Пирокузня",
+        "ja": "パイロフォージ",
+        "ko": "고열 괴철로",
+        "th": "เตาหลอมเพลิง",
+        "zh-Hans": "锻造炉",
+        "zh-Hant": "鍛造爐"
+       },
+       "icon": "/assets/items/t_forge_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 10,
+     "reputationRequired": 262600,
+     "buildings": [
+      {
+       "id": "BD_Assembler",
+       "name": {
+        "en": "Assembler",
+        "fr": "Assembleur",
+        "de": "Montierer",
+        "es": "Ensamblador",
+        "pl": "Montownia",
+        "pt-BR": "Montador",
+        "ru": "Сборщик",
+        "ja": "アセンブラー",
+        "ko": "조립기",
+        "th": "เครื่องประกอบ",
+        "zh-Hans": "装配厂",
+        "zh-Hant": "裝配廠"
+       },
+       "icon": "/assets/items/t_assembler_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 11,
+     "reputationRequired": 368300,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_MaxStaminaGemT3",
+       "name": {
+        "en": "Greater Endurancegiver LEM",
+        "fr": "LEM Vigueur III",
+        "de": "LEM „Große Pferdelunge“",
+        "es": "LEM de resistencia superior",
+        "pl": "Silny LEM Trener",
+        "pt-BR": "LEM Estimulante Maior",
+        "ru": "ЛЭМ «Резерв выносливости (большой)»",
+        "ja": "上級エンデュランスギバーLEM",
+        "ko": "상급 인듀어런스기버 LEM",
+        "th": "LEM ผู้มอบความทรหดระดับสูง",
+        "zh-Hans": "耐力大师LEM",
+        "zh-Hant": "耐力大師 LEM"
+       },
+       "icon": "/assets/items/sr_lemmovement_l3_icon-64.png",
+       "amount": 1
+      },
+      {
+       "id": "I_MaxHealthSurvivalGemT3",
+       "name": {
+        "en": "Greater Lifegiver LEM",
+        "fr": "LEM Survivant III",
+        "de": "LEM „Große Lebensspende“",
+        "es": "LEM salvavidas superior",
+        "pl": "Silny LEM Ratownik",
+        "pt-BR": "LEM Vital Maior",
+        "ru": "ЛЭМ «Резерв здоровья (большой)»",
+        "ja": "上級ライフギバーLEM",
+        "ko": "상급 라이프기버 LEM",
+        "th": "LEM ผู้มอบชีวิตระดับสูง",
+        "zh-Hans": "生机大师LEM",
+        "zh-Hant": "生機大師 LEM"
+       },
+       "icon": "/assets/items/sr_lemsurvival_l3_icon-64.png",
+       "amount": 1
+      }
+     ],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 12,
+     "reputationRequired": 499200,
+     "buildings": [
+      {
+       "id": "BD_Factory",
+       "name": {
+        "en": "Constructorizer",
+        "fr": "Constructeur",
+        "de": "Konstruktisator",
+        "es": "Constructorizador",
+        "pl": "Konstruktor",
+        "pt-BR": "Construtorizador",
+        "ru": "Конструктор",
+        "ja": "コンストラクタライザー",
+        "ko": "생성기",
+        "th": "เครื่องประกอบสร้าง",
+        "zh-Hans": "加工厂",
+        "zh-Hant": "加工廠"
+       },
+       "icon": "/assets/items/t_factory_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [
+      {
+       "id": "BR_FactoryTier2",
+       "name": {
+        "en": "Constructorizer v.2",
+        "fr": "Constructeur v2",
+        "de": "Konstruktisator V. 2",
+        "es": "Constructorizador v. 2",
+        "pl": "Konstruktor v.2",
+        "pt-BR": "Construtorizador v.2",
+        "ru": "Конструктор вер.2",
+        "ja": "コンストラクタライザーv.2",
+        "ko": "생성기 v.2",
+        "th": "เครื่องประกอบสร้างรุ่นที่ 2",
+        "zh-Hans": "加工厂 v.2",
+        "zh-Hant": "加工廠 v.2"
+       },
+       "icon": "/assets/items/t_factorytier2_icon-64.png",
+       "building": "BD_FactoryTier2"
+      }
+     ],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 13,
+     "reputationRequired": 658000,
+     "buildings": [
+      {
+       "id": "BD_MilitaryAssembler",
+       "name": {
+        "en": "Facturer",
+        "fr": "Usine",
+        "de": "Fakturator",
+        "es": "Manufacturador",
+        "pl": "Wytwarzacz",
+        "pt-BR": "Fabricatriz",
+        "ru": "Изготовитель",
+        "ja": "ファクチュラー",
+        "ko": "탄약 제조기",
+        "th": "เครื่องผลิตกระสุน",
+        "zh-Hans": "弹药加工厂",
+        "zh-Hant": "彈藥加工廠"
+       },
+       "icon": "/assets/items/t_militaryassembler_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 14,
+     "reputationRequired": 847400,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_QuartzOre",
+       "name": {
+        "en": "Quartz Ore",
+        "fr": "Minerai de quartz",
+        "de": "Quarzerz",
+        "es": "Cuarzo en bruto",
+        "pl": "Ruda Kwarcu",
+        "pt-BR": "Minério de Quartzo",
+        "ru": "Кварцевая руда",
+        "ja": "クオーツ鉱石",
+        "ko": "석영 광석",
+        "th": "แร่ควอตซ์",
+        "zh-Hans": "石英矿石",
+        "zh-Hant": "石英礦石"
+       },
+       "icon": "/assets/items/t_quartzore_icon-64.png",
+       "amount": 70
+      }
+     ],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 15,
+     "reputationRequired": 1070100,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_QuartzOre",
+       "name": {
+        "en": "Quartz Ore",
+        "fr": "Minerai de quartz",
+        "de": "Quarzerz",
+        "es": "Cuarzo en bruto",
+        "pl": "Ruda Kwarcu",
+        "pt-BR": "Minério de Quartzo",
+        "ru": "Кварцевая руда",
+        "ja": "クオーツ鉱石",
+        "ko": "석영 광석",
+        "th": "แร่ควอตซ์",
+        "zh-Hans": "石英矿石",
+        "zh-Hant": "石英礦石"
+       },
+       "icon": "/assets/items/t_quartzore_icon-64.png",
+       "amount": 100
+      }
+     ],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    }
+   ],
+   "reputationItems": [
+    {
+     "id": "I_TitaniumBar",
+     "name": {
+      "en": "Titanium Bar",
+      "fr": "Lingot de titane",
+      "de": "Titanbarren",
+      "es": "Barra de titanio",
+      "pl": "Sztabka Tytanu",
+      "pt-BR": "Barra de Titânio",
+      "ru": "Титановый слиток",
+      "ja": "チタンバー",
+      "ko": "티타늄 바",
+      "th": "แท่งไททาเนียม",
+      "zh-Hans": "钛条",
+      "zh-Hant": "鈦條"
+     },
+     "icon": "/assets/items/t_titaniumbar_icon-64.png",
+     "points": 1,
+     "level": 1,
+     "recipe": "CrItemRecipeData_2147479157",
+     "inExportTable": true
+    },
+    {
+     "id": "I_TitaniumBar",
+     "name": {
+      "en": "Titanium Bar",
+      "fr": "Lingot de titane",
+      "de": "Titanbarren",
+      "es": "Barra de titanio",
+      "pl": "Sztabka Tytanu",
+      "pt-BR": "Barra de Titânio",
+      "ru": "Титановый слиток",
+      "ja": "チタンバー",
+      "ko": "티타늄 바",
+      "th": "แท่งไททาเนียม",
+      "zh-Hans": "钛条",
+      "zh-Hant": "鈦條"
+     },
+     "icon": "/assets/items/t_titaniumbar_icon-64.png",
+     "points": 1,
+     "level": 2,
+     "recipe": "CrItemRecipeData_2147479152",
+     "inExportTable": true
+    },
+    {
+     "id": "I_TitaniumRod",
+     "name": {
+      "en": "Titanium Rod",
+      "fr": "Tige en titane",
+      "de": "Titanstab",
+      "es": "Vara de titanio",
+      "pl": "Pręt Tytanowy",
+      "pt-BR": "Bastão de Titânio",
+      "ru": "Титановый стержень",
+      "ja": "チタンロッド",
+      "ko": "티타늄 막대",
+      "th": "ท่อนไททาเนียม",
+      "zh-Hans": "钛棒",
+      "zh-Hant": "鈦棒"
+     },
+     "icon": "/assets/items/t_titaniumrod_icon-64.png",
+     "points": 5,
+     "level": 2,
+     "recipe": "CrItemRecipeData_2147479149",
+     "inExportTable": true
+    },
+    {
+     "id": "I_TitaniumRod",
+     "name": {
+      "en": "Titanium Rod",
+      "fr": "Tige en titane",
+      "de": "Titanstab",
+      "es": "Vara de titanio",
+      "pl": "Pręt Tytanowy",
+      "pt-BR": "Bastão de Titânio",
+      "ru": "Титановый стержень",
+      "ja": "チタンロッド",
+      "ko": "티타늄 막대",
+      "th": "ท่อนไททาเนียม",
+      "zh-Hans": "钛棒",
+      "zh-Hant": "鈦棒"
+     },
+     "icon": "/assets/items/t_titaniumrod_icon-64.png",
+     "points": 4,
+     "level": 3,
+     "recipe": "CrItemRecipeData_2147479143",
+     "inExportTable": true
+    },
+    {
+     "id": "I_TitaniumSheet",
+     "name": {
+      "en": "Titanium Sheet",
+      "fr": "Feuille en titane",
+      "de": "Titanblech",
+      "es": "Lámina de titanio",
+      "pl": "Arkusz Tytanu",
+      "pt-BR": "Placa de Titânio",
+      "ru": "Титановый лист",
+      "ja": "チタンシート",
+      "ko": "티타늄 판",
+      "th": "แผ่นไททาเนียม",
+      "zh-Hans": "钛板",
+      "zh-Hant": "鈦板"
+     },
+     "icon": "/assets/items/t_titaniumsheet_icon-64.png",
+     "points": 15,
+     "level": 3,
+     "recipe": "CrItemRecipeData_2147479139",
+     "inExportTable": true
+    },
+    {
+     "id": "I_TitaniumBeam",
+     "name": {
+      "en": "Titanium Beam",
+      "fr": "Support en titane",
+      "de": "Titanträger",
+      "es": "Viga de titanio",
+      "pl": "Belka Tytanowa",
+      "pt-BR": "Viga de Titânio",
+      "ru": "Титановая балка",
+      "ja": "チタンビーム",
+      "ko": "티타늄 빔",
+      "th": "คานไททาเนียม",
+      "zh-Hans": "钛梁",
+      "zh-Hant": "鈦樑"
+     },
+     "icon": "/assets/items/t_titaniumbeam_icon-64.png",
+     "points": 25,
+     "level": 4,
+     "recipe": "CrItemRecipeData_2147479129",
+     "inExportTable": true
+    },
+    {
+     "id": "I_TitaniumSheet",
+     "name": {
+      "en": "Titanium Sheet",
+      "fr": "Feuille en titane",
+      "de": "Titanblech",
+      "es": "Lámina de titanio",
+      "pl": "Arkusz Tytanu",
+      "pt-BR": "Placa de Titânio",
+      "ru": "Титановый лист",
+      "ja": "チタンシート",
+      "ko": "티타늄 판",
+      "th": "แผ่นไททาเนียม",
+      "zh-Hans": "钛板",
+      "zh-Hant": "鈦板"
+     },
+     "icon": "/assets/items/t_titaniumsheet_icon-64.png",
+     "points": 12,
+     "level": 4,
+     "recipe": "CrItemRecipeData_2147479128",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Ceramics",
+     "name": {
+      "en": "Ceramics",
+      "fr": "Céramiques",
+      "de": "Keramik",
+      "es": "Cerámica",
+      "pl": "Ceramika",
+      "pt-BR": "Cerâmica",
+      "ru": "Керамика",
+      "ja": "セラミック",
+      "ko": "세라믹",
+      "th": "เซรามิก",
+      "zh-Hans": "陶瓷",
+      "zh-Hant": "陶瓷"
+     },
+     "icon": "/assets/items/t_ceramics_icon-64.png",
+     "points": 45,
+     "level": 5,
+     "recipe": "CrItemRecipeData_2147479121",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Tube",
+     "name": {
+      "en": "Tube",
+      "fr": "Tube",
+      "de": "Rohr",
+      "es": "Tubo",
+      "pl": "Rura",
+      "pt-BR": "Tubo",
+      "ru": "Трубка",
+      "ja": "チューブ",
+      "ko": "튜브",
+      "th": "หลอด",
+      "zh-Hans": "管材",
+      "zh-Hant": "管材"
+     },
+     "icon": "/assets/items/t_tube_icon-64.png",
+     "points": 15,
+     "level": 5,
+     "recipe": "CrItemRecipeData_2147479123",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Glass",
+     "name": {
+      "en": "Glass",
+      "fr": "Verre",
+      "de": "Glas",
+      "es": "Cristal",
+      "pl": "Szkło",
+      "pt-BR": "Vidro",
+      "ru": "Стекло",
+      "ja": "ガラス",
+      "ko": "유리",
+      "th": "แก้ว",
+      "zh-Hans": "玻璃",
+      "zh-Hant": "玻璃"
+     },
+     "icon": "/assets/items/t_glass_icon-64.png",
+     "points": 35,
+     "level": 6,
+     "recipe": "CrItemRecipeData_2147479113",
+     "inExportTable": true
+    },
+    {
+     "id": "I_SilicaSand",
+     "name": {
+      "en": "Synthetic Silicon",
+      "fr": "Silicone synthétique",
+      "de": "Synthetisches Silikon",
+      "es": "Silicio sintético",
+      "pl": "Syntetyczny Krzem",
+      "pt-BR": "Silício Sintético",
+      "ru": "Синтетический кремний",
+      "ja": "合成シリコン",
+      "ko": "합성 실리콘",
+      "th": "ซิลิคอนสังเคราะห์",
+      "zh-Hans": "合成硅",
+      "zh-Hant": "合成矽"
+     },
+     "icon": "/assets/items/t_silicasand_icon-64.png",
+     "points": 50,
+     "level": 6,
+     "recipe": "CrItemRecipeData_2147479112",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Electronics",
+     "name": {
+      "en": "Electronics",
+      "fr": "Pièces électroniques",
+      "de": "Elektronik",
+      "es": "Electrónica",
+      "pl": "Elektronika",
+      "pt-BR": "Componentes",
+      "ru": "Электроника",
+      "ja": "電子部品",
+      "ko": "전자 기기",
+      "th": "อุปกรณ์ไฟฟ้า",
+      "zh-Hans": "电子元件",
+      "zh-Hant": "電子元件"
+     },
+     "icon": "/assets/items/t_basicelectronics_icon-64.png",
+     "points": 80,
+     "level": 7,
+     "recipe": "CrItemRecipeData_2147479106",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Impeller",
+     "name": {
+      "en": "Impeller",
+      "fr": "Impulseur",
+      "de": "Antreiber",
+      "es": "Impulsor",
+      "pl": "Wirnik",
+      "pt-BR": "Impulsor",
+      "ru": "Рабочий диск",
+      "ja": "インペラー",
+      "ko": "임펠러",
+      "th": "ใบพัด",
+      "zh-Hans": "叶轮",
+      "zh-Hant": "葉輪"
+     },
+     "icon": "/assets/items/t_impeller_icon-64.png",
+     "points": 100,
+     "level": 7,
+     "recipe": "CrItemRecipeData_2147479102",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Turbine",
+     "name": {
+      "en": "Turbine",
+      "fr": "Turbine",
+      "de": "Turbine",
+      "es": "Turbina",
+      "pl": "Turbina",
+      "pt-BR": "Turbina",
+      "ru": "Турбина",
+      "ja": "タービン",
+      "ko": "터빈",
+      "th": "กังหัน",
+      "zh-Hans": "涡轮机",
+      "zh-Hant": "渦輪機"
+     },
+     "icon": "/assets/items/t_turbine_icon-64.png",
+     "points": 300,
+     "level": 8,
+     "recipe": "CrItemRecipeData_2147479098",
+     "inExportTable": true
+    },
+    {
+     "id": "I_GoethitePowder",
+     "name": {
+      "en": "Goethite Powder",
+      "fr": "Poudre de goethite",
+      "de": "Goethitpulver",
+      "es": "Goetita en polvo",
+      "pl": "Sproszkowany Goetyt",
+      "pt-BR": "Pó de Goethita",
+      "ru": "Гетитовый порошок",
+      "ja": "ゲーサイト粉末",
+      "ko": "침철석 분말",
+      "th": "ผงเกอไทต์",
+      "zh-Hans": "针铁矿粉",
+      "zh-Hant": "針鐵礦粉"
+     },
+     "icon": "/assets/items/t_goethitepowder_icon-64.png",
+     "points": 100,
+     "level": 9,
+     "recipe": "CrItemRecipeData_2147479086",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Pump",
+     "name": {
+      "en": "Pump",
+      "fr": "Pompe",
+      "de": "Pumpe",
+      "es": "Bomba",
+      "pl": "Pompa",
+      "pt-BR": "Bomba",
+      "ru": "Насос",
+      "ja": "ポンプ",
+      "ko": "펌프",
+      "th": "ปั๊ม",
+      "zh-Hans": "泵",
+      "zh-Hant": "幫浦"
+     },
+     "icon": "/assets/items/t_pump_icon-64.png",
+     "points": 400,
+     "level": 9,
+     "recipe": "CrItemRecipeData_2147479089",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Epoxy",
+     "name": {
+      "en": "Epoxy",
+      "fr": "Époxyde",
+      "de": "Epoxid",
+      "es": "Epoxi",
+      "pl": "Żywica Epoksydowa",
+      "pt-BR": "Epóxi",
+      "ru": "Эпоксидная смола",
+      "ja": "エポキシ",
+      "ko": "에폭시",
+      "th": "อีพ็อกซี่",
+      "zh-Hans": "环氧树脂",
+      "zh-Hant": "環氧樹脂"
+     },
+     "icon": "/assets/items/t_epoxy_v2_icon-64.png",
+     "points": 180,
+     "level": 10,
+     "recipe": "CrItemRecipeData_2147479074",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Scanner",
+     "name": {
+      "en": "Scanner",
+      "fr": "Scanneur",
+      "de": "Scanner",
+      "es": "Escáner",
+      "pl": "Skaner",
+      "pt-BR": "Escâner",
+      "ru": "Сканер",
+      "ja": "スキャナー",
+      "ko": "스캐너",
+      "th": "เครื่องสแกนเนอร์",
+      "zh-Hans": "扫描仪",
+      "zh-Hant": "掃描儀"
+     },
+     "icon": "/assets/items/t_scanner_icon-64.png",
+     "points": 500,
+     "level": 10,
+     "recipe": "CrItemRecipeData_2147479077",
+     "inExportTable": true
+    },
+    {
+     "id": "I_PseudorubberInsulator",
+     "name": {
+      "en": "Pseudorubber Insulator",
+      "fr": "Isolant à pseudocaoutchouc",
+      "de": "Pseudogummi-Isolator",
+      "es": "Aislante de pseudogoma",
+      "pl": "Izolator z Pseudogumy",
+      "pt-BR": "Isolador de Pseudoborracha",
+      "ru": "Изолятор из псевдорезины",
+      "ja": "擬似ゴム絶縁体",
+      "ko": "모조 고무 절연체",
+      "th": "ฉนวนยางเทียม",
+      "zh-Hans": "拟橡胶绝缘体",
+      "zh-Hant": "擬橡膠絕緣體"
+     },
+     "icon": "/assets/items/t_pseudorubberinsulator_icon-64.png",
+     "points": 300,
+     "level": 11,
+     "recipe": "CrItemRecipeData_2147479067",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Uberfilament",
+     "name": {
+      "en": "Uberfilament",
+      "fr": "Super-filament",
+      "de": "Hyperfilament",
+      "es": "Superfilamento",
+      "pl": "Uberfilament",
+      "pt-BR": "Uberfilamento",
+      "ru": "Суперволокно",
+      "ja": "ウーバーフィラメント",
+      "ko": "우버필라멘트",
+      "th": "อูเบอร์ฟิลาเมนต์",
+      "zh-Hans": "超级纤维",
+      "zh-Hant": "超級纖維"
+     },
+     "icon": "/assets/items/t_uberfilament_icon-64.png",
+     "points": 210,
+     "level": 11,
+     "recipe": "CrItemRecipeData_2147479068",
+     "inExportTable": true
+    },
+    {
+     "id": "I_PlasticDust",
+     "name": {
+      "en": "Plastic Dust",
+      "fr": "Poussière plastique",
+      "de": "Plastikstaub",
+      "es": "Polvo plástico",
+      "pl": "Pył Plastikowy",
+      "pt-BR": "Plástico em Pó",
+      "ru": "Пластиковая пыль",
+      "ja": "プラスチックダスト",
+      "ko": "플라스틱 가루",
+      "th": "ผงพลาสติก",
+      "zh-Hans": "塑料粉尘",
+      "zh-Hant": "塑膠粉塵"
+     },
+     "icon": "/assets/items/t_plasticdust_icon-64.png",
+     "points": 200,
+     "level": 12,
+     "recipe": "CrItemRecipeData_2147479057",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Scafolding",
+     "name": {
+      "en": "Scaffolding",
+      "fr": "Échafaudage",
+      "de": "Gerüst",
+      "es": "Andamiaje",
+      "pl": "Rusztowanie",
+      "pt-BR": "Andaimes",
+      "ru": "Строительные леса",
+      "ja": "足場",
+      "ko": "비계",
+      "th": "นั่งร้าน",
+      "zh-Hans": "脚手架",
+      "zh-Hant": "腳手架"
+     },
+     "icon": "/assets/items/t_scafolding_icon-64.png",
+     "points": 700,
+     "level": 12,
+     "recipe": "CrItemRecipeData_2147479056",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Airlock",
+     "name": {
+      "en": "Airlock",
+      "fr": "Sas",
+      "de": "Luftschleuse",
+      "es": "Esclusa de aire",
+      "pl": "Śluza",
+      "pt-BR": "Porta Eclusa",
+      "ru": "Шлюз",
+      "ja": "エアロック",
+      "ko": "에어록",
+      "th": "ห้องปรับความดันอากาศ",
+      "zh-Hans": "气闸舱",
+      "zh-Hant": "氣閘艙"
+     },
+     "icon": "/assets/items/t_airlock_icon-64.png",
+     "points": 600,
+     "level": 13,
+     "recipe": "CrItemRecipeData_2147479047",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Converter",
+     "name": {
+      "en": "Converter",
+      "fr": "Convertisseur",
+      "de": "Konverter",
+      "es": "Conversor",
+      "pl": "Przetwornik",
+      "pt-BR": "Conversor",
+      "ru": "Конвертер",
+      "ja": "変換機",
+      "ko": "변환기",
+      "th": "คอนเวอร์เตอร์",
+      "zh-Hans": "转换器",
+      "zh-Hant": "轉換器"
+     },
+     "icon": "/assets/items/t_converter_icon-64.png",
+     "points": 800,
+     "level": 13,
+     "recipe": "CrItemRecipeData_2147479046",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Dome",
+     "name": {
+      "en": "Dome",
+      "fr": "Dôme",
+      "de": "Kuppel",
+      "es": "Cúpula",
+      "pl": "Kopuła",
+      "pt-BR": "Domo",
+      "ru": "Купол",
+      "ja": "ドーム",
+      "ko": "돔",
+      "th": "โดม",
+      "zh-Hans": "穹顶",
+      "zh-Hant": "穹頂"
+     },
+     "icon": "/assets/items/t_dome_icon-64.png",
+     "points": 1000,
+     "level": 14,
+     "recipe": "CrItemRecipeData_2147479041",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Dome",
+     "name": {
+      "en": "Dome",
+      "fr": "Dôme",
+      "de": "Kuppel",
+      "es": "Cúpula",
+      "pl": "Kopuła",
+      "pt-BR": "Domo",
+      "ru": "Купол",
+      "ja": "ドーム",
+      "ko": "돔",
+      "th": "โดม",
+      "zh-Hans": "穹顶",
+      "zh-Hant": "穹頂"
+     },
+     "icon": "/assets/items/t_dome_icon-64.png",
+     "points": 1000,
+     "level": 15,
+     "recipe": "CrItemRecipeData_2147479036",
+     "inExportTable": true
+    }
+   ],
+   "reputationColumn": "p4",
+   "reputationItemsProof": "releve serveur : recettes creees a l'execution (entree = objet, sortie = I_SelenianCorpReputation x points, Level = niveau); recoupe avec la colonne p4 de ExporterItemsDataTable"
+  },
+  {
+   "id": "FutureCorporation",
+   "asset": "CD_FutureCorp",
+   "textKey": "FHSCorp",
+   "name": {
+    "en": "Future Health Solutions",
+    "fr": "Future Health Solutions",
+    "de": "Future Health Solutions",
+    "es": "Future Health Solutions",
+    "pl": "Future Health Solutions",
+    "pt-BR": "Future Health Solutions",
+    "ru": "Future Health Solutions",
+    "ja": "Future Health Solutions",
+    "ko": "퓨처 헬스 솔루션",
+    "th": "ฟิวเจอร์เฮลท์ โซลูชัน",
+    "zh-Hans": "未来康健",
+    "zh-Hant": "遠健生技"
+   },
+   "description": {
+    "en": "A pharmaceutical and medical corporation.",
+    "fr": "Une société de l’industrie pharmaceutique et médicale.",
+    "de": "Ein Unternehmen im Bereich Pharmazie und Medizin.",
+    "es": "Una corporación médica y farmacéutica.",
+    "pl": "Korporacja medyczno-farmakologiczna.",
+    "pt-BR": "Corporação médica e farmacêutica.",
+    "ru": "Фармацевтическая и медицинская компания.",
+    "ja": "製薬および医療の会社。",
+    "ko": "제약 및 의료 기업입니다.",
+    "th": "บริษัทด้านเภสัชกรรมและการแพทย์",
+    "zh-Hans": "一家制药与医疗公司。",
+    "zh-Hant": "一家製藥與醫療公司。"
+   },
+   "logo": "/assets/corporations/fhs-128.png",
+   "levels": [
+    {
+     "level": 1,
+     "reputationRequired": 0,
+     "buildings": [],
+     "items": [],
+     "upgrades": [],
+     "collections": [
+      {
+       "id": "HabitatBasicModulesBuildingCollection",
+       "name": {
+        "en": "Basic Habitat Modules",
+        "fr": "Modules d’habitat de base",
+        "de": "Einfache Wohnkomplexmodule",
+        "es": "Módulos de hábitat básicos",
+        "pl": "Podstawowe Moduły Habitatów",
+        "pt-BR": "Módulos Básicos de Habitat",
+        "ru": "Базовые жилые модули",
+        "ja": "ベーシック居住地モジュール",
+        "ko": "기본 주거지 모듈",
+        "th": "โมดูลที่พักพื้นฐาน",
+        "zh-Hans": "基础居住舱模块",
+        "zh-Hant": "基礎居住艙模組"
+       },
+       "icon": "/assets/items/t_habitatmodulesbuildingcollection_icon-64.png"
+      },
+      {
+       "id": "HabitatAdvancedModulesBuildingCollection",
+       "name": {
+        "en": "Advanced Habitat Modules",
+        "fr": "Modules d’habitat avancés",
+        "de": "Fortschrittliche Wohnkomplexmodule",
+        "es": "Módulos de hábitat avanzados",
+        "pl": "Zaawansowane moduły Habitatu",
+        "pt-BR": "Módulos Avançados de Habitat",
+        "ru": "Продвинутые жилые модули",
+        "ja": "アドバンス居住地モジュール",
+        "ko": "고급 주거지 모듈",
+        "th": "โมดูลที่พักขั้นสูง",
+        "zh-Hans": "高级居住舱模块",
+        "zh-Hant": "高級居住艙模組"
+       },
+       "icon": "/assets/items/t_habitatmodulesbuildingcollection_icon-64.png"
+      }
+     ],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 2,
+     "reputationRequired": 200,
+     "buildings": [
+      {
+       "id": "BD_CloningBed",
+       "name": {
+        "en": "Regeneration Chamber",
+        "fr": "Caisson de régénération",
+        "de": "Regenerationskammer",
+        "es": "Cámara de regeneración",
+        "pl": "Komora Regeneracyjna",
+        "pt-BR": "Câmara de Regeneração",
+        "ru": "Камера регенерации",
+        "ja": "再生室",
+        "ko": "재생실",
+        "th": "แคปซูลชุบชีวิต",
+        "zh-Hans": "再生舱",
+        "zh-Hant": "再生艙"
+       },
+       "icon": "/assets/items/t_cloningbed_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 3,
+     "reputationRequired": 1500,
+     "buildings": [],
+     "items": [],
+     "upgrades": [],
+     "collections": [
+      {
+       "id": "MedToolCollection",
+       "name": {
+        "en": "Medtool",
+        "fr": "Médifast",
+        "de": "Mediwerkzeug",
+        "es": "Mediequipo",
+        "pl": "Medtool",
+        "pt-BR": "Kit Médico",
+        "ru": "Мединструмент",
+        "ja": "回復器",
+        "ko": "메드툴",
+        "th": "อุปกรณ์แพทย์",
+        "zh-Hans": "医疗工具",
+        "zh-Hant": "醫療工具"
+       },
+       "icon": "/assets/items/t_medtoolcollection_icon-64.png"
+      }
+     ],
+     "features": [
+      "MedTool"
+     ],
+     "inventorySlots": 0
+    },
+    {
+     "level": 4,
+     "reputationRequired": 6400,
+     "buildings": [
+      {
+       "id": "BD_SuitWorkshop",
+       "name": {
+        "en": "L.E.M. Station",
+        "fr": "Station LEM",
+        "de": "LEM-Station",
+        "es": "Puesto de LEM",
+        "pl": "Stacja LEM",
+        "pt-BR": "Estação de LEM",
+        "ru": "Станция LEM",
+        "ja": "LEMステーション",
+        "ko": "LEM 스테이션",
+        "th": "สถานี LEM",
+        "zh-Hans": "LEM 站",
+        "zh-Hant": "LEM 站"
+       },
+       "icon": "/assets/items/t_suitworkshop_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 5,
+     "reputationRequired": 17600,
+     "buildings": [
+      {
+       "id": "BD_FoodProcessor",
+       "name": {
+        "en": "Food Station",
+        "fr": "Poste de cuisine",
+        "de": "Nahrungsstation",
+        "es": "Puesto de comida",
+        "pl": "Stacja gastronomiczna",
+        "pt-BR": "Estação de Alimento",
+        "ru": "Станция питания",
+        "ja": "フードステーション",
+        "ko": "식품 스테이션",
+        "th": "เครื่องทำอาหาร",
+        "zh-Hans": "食品站",
+        "zh-Hant": "食品站"
+       },
+       "icon": "/assets/items/t_foodprocessor_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 6,
+     "reputationRequired": 37800,
+     "buildings": [
+      {
+       "id": "BD_GasExtractor",
+       "name": {
+        "en": "Helium-3 Extractor",
+        "fr": "Extracteur d’hélium 3",
+        "de": "Helium-3-Extraktor",
+        "es": "Extractor de helio-3",
+        "pl": "Ekstraktor Helu-3",
+        "pt-BR": "Extrator de Hélio-3",
+        "ru": "Добытчик гелия-3",
+        "ja": "ヘリウム-3エクストラクター",
+        "ko": "헬륨-3 추출기",
+        "th": "เครื่องสกัดฮีเลียม-3",
+        "zh-Hans": "氦-3萃取器",
+        "zh-Hant": "氦-3 萃取器"
+       },
+       "icon": "/assets/items/t_gasextractor_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 7,
+     "reputationRequired": 69700,
+     "buildings": [],
+     "items": [],
+     "upgrades": [],
+     "collections": [
+      {
+       "id": "InventorySlotsCollection",
+       "name": {
+        "en": "Inventory Upgrade",
+        "fr": "Amélioration de l’inventaire",
+        "de": "Inventarverbesserung",
+        "es": "Mejora de inventario",
+        "pl": "Ulepszenie Ekwipunku",
+        "pt-BR": "Melhoria de Inventário",
+        "ru": "Улучшение инвентаря",
+        "ja": "インベントリアップグレード",
+        "ko": "소지품 공간 업그레이드",
+        "th": "การอัปเกรดช่องเก็บของ",
+        "zh-Hans": "升级背包",
+        "zh-Hant": "升級背包"
+       },
+       "icon": "/assets/items/t_inventoryslotscollection_icon-64.png"
+      }
+     ],
+     "features": [
+      "BiggerInventory"
+     ],
+     "inventorySlots": 8
+    },
+    {
+     "level": 8,
+     "reputationRequired": 116000,
+     "buildings": [
+      {
+       "id": "BD_Refinery",
+       "name": {
+        "en": "Pressurizer",
+        "fr": "Pressuriseur",
+        "de": "Druckhalter",
+        "es": "Presurizador",
+        "pl": "Sprężarka",
+        "pt-BR": "Pressurizador",
+        "ru": "Нагнетатель",
+        "ja": "加圧装置",
+        "ko": "가압기",
+        "th": "เครื่องอัดความดัน",
+        "zh-Hans": "加压器",
+        "zh-Hant": "加壓器"
+       },
+       "icon": "/assets/items/t_refineryicon-64.png"
+      },
+      {
+       "id": "BD_AcidExtractor",
+       "name": {
+        "en": "Sulfur Extractor",
+        "fr": "Extracteur de soufre",
+        "de": "Schwefel-Extraktor",
+        "es": "Extractor de azufre",
+        "pl": "Ekstraktor Siarki",
+        "pt-BR": "Extrator de Enxofre",
+        "ru": "Добытчик серы",
+        "ja": "硫黄エクストラクター",
+        "ko": "황 추출기",
+        "th": "เครื่องสกัดซัลเฟอร์",
+        "zh-Hans": "硫萃取器",
+        "zh-Hant": "硫萃取器"
+       },
+       "icon": "/assets/items/t_acidextractor_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 9,
+     "reputationRequired": 179400,
+     "buildings": [
+      {
+       "id": "BD_Synthetizer",
+       "name": {
+        "en": "Compounder",
+        "fr": "Synthétiseur",
+        "de": "Aufbereiter",
+        "es": "Componedor",
+        "pl": "Spajacz",
+        "pt-BR": "Substanciadora",
+        "ru": "Смешиватель",
+        "ja": "コンパウンダー",
+        "ko": "합성기",
+        "th": "เครื่องผสมสาร",
+        "zh-Hans": "化合反应炉",
+        "zh-Hant": "化合反應爐"
+       },
+       "icon": "/assets/items/t_synthetizer_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 10,
+     "reputationRequired": 262600,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_CaloriesLossGemT2",
+       "name": {
+        "en": "Dietician LEM",
+        "fr": "LEM Métabolisme II",
+        "de": "LEM „Diätassistenz“",
+        "es": "LEM dietista",
+        "pl": "LEM Dietetyk",
+        "pt-BR": "LEM de Nutricionismo",
+        "ru": "ЛЭМ «Диетолог»",
+        "ja": "ダイエティシャンLEM",
+        "ko": "다이어티션 LEM",
+        "th": "LEM นักโภชนาการ",
+        "zh-Hans": "膳食专家LEM",
+        "zh-Hant": "膳食專家 LEM"
+       },
+       "icon": "/assets/items/sr_lemsurvival_l2_icon-64.png",
+       "amount": 1
+      },
+      {
+       "id": "I_HydrationLossGemT2",
+       "name": {
+        "en": "Irrigator LEM",
+        "fr": "LEM Chameau II",
+        "de": "LEM „Bewässerung“",
+        "es": "LEM irrigadora",
+        "pl": "LEM Nawadniacz",
+        "pt-BR": "LEM Dromedária",
+        "ru": "ЛЭМ «Водохранилище»",
+        "ja": "イリゲーターLEM",
+        "ko": "이리게이터 LEM",
+        "th": "LEM นักชลประทาน",
+        "zh-Hans": "保湿专家LEM",
+        "zh-Hant": "保濕專家 LEM"
+       },
+       "icon": "/assets/items/sr_lemsurvival_l2_icon-64.png",
+       "amount": 1
+      }
+     ],
+     "upgrades": [
+      {
+       "id": "BR_SynthesizerTier2",
+       "name": {
+        "en": "Compounder v.2",
+        "fr": "Synthétiseur v2",
+        "de": "Aufbereiter V. 2",
+        "es": "Componedor v. 2",
+        "pl": "Spajacz v.2",
+        "pt-BR": "Substanciadora v.2",
+        "ru": "Смешиватель вер.2",
+        "ja": "コンパウンダーv.2",
+        "ko": "합성기 v.2",
+        "th": "เครื่องผสมสารรุ่นที่ 2",
+        "zh-Hans": "化合反应炉 v.2",
+        "zh-Hant": "化合反應爐 v.2"
+       },
+       "icon": "/assets/items/t_synthetizertier2_icon-64.png",
+       "building": "BD_SynthetizerTier2"
+      }
+     ],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 11,
+     "reputationRequired": 368300,
+     "buildings": [
+      {
+       "id": "BD_LiquidExtractor",
+       "name": {
+        "en": "Oil Extractor",
+        "fr": "Extracteur d’energium",
+        "de": "Öl-Extraktor",
+        "es": "Extractor de aceite",
+        "pl": "Ekstraktor Ropy",
+        "pt-BR": "Extrator à Óleo",
+        "ru": "Добытчик энергиума",
+        "ja": "オイルエクストラクター",
+        "ko": "원유 추출기",
+        "th": "เครื่องสกัดน้ำมัน",
+        "zh-Hans": "石油萃取器",
+        "zh-Hant": "石油萃取器"
+       },
+       "icon": "/assets/items/t_liquidextractor_icon-64.png"
+      },
+      {
+       "id": "BD_Pressurizer",
+       "name": {
+        "en": "Refinery",
+        "fr": "Raffinerie",
+        "de": "Raffinerie",
+        "es": "Refinería",
+        "pl": "Rafineria",
+        "pt-BR": "Refinaria",
+        "ru": "Очиститель",
+        "ja": "リファイナリー",
+        "ko": "정제소",
+        "th": "เครื่องแปรรูป",
+        "zh-Hans": "精炼厂",
+        "zh-Hant": "精煉廠"
+       },
+       "icon": "/assets/items/t_pressurizer_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 12,
+     "reputationRequired": 499200,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_HydrationLossGemT3",
+       "name": {
+        "en": "Greater Irrigator LEM",
+        "fr": "LEM Chameau III",
+        "de": "LEM „Großer Bewässerung“",
+        "es": "LEM irrigadora superior",
+        "pl": "Silny LEM Nawadniacz",
+        "pt-BR": "LEM Dromedária Maior",
+        "ru": "ЛЭМ «Водохранилище (большой)»",
+        "ja": "上級イリゲーターLEM",
+        "ko": "상급 이리게이터 LEM",
+        "th": "LEM นักชลประทานระดับสูง",
+        "zh-Hans": "保湿大师LEM",
+        "zh-Hant": "保濕大師 LEM"
+       },
+       "icon": "/assets/items/sr_lemsurvival_l3_icon-64.png",
+       "amount": 1
+      },
+      {
+       "id": "I_CaloriesLossGemT3",
+       "name": {
+        "en": "Greater Dietician LEM",
+        "fr": "LEM Métabolisme III",
+        "de": "LEM „Große Diätassistenz“",
+        "es": "LEM dietista superior",
+        "pl": "Silny LEM Dietetyk",
+        "pt-BR": "LEM de Nutricionismo Maior",
+        "ru": "ЛЭМ «Диетолог (большой)»",
+        "ja": "上級ダイエティシャンLEM",
+        "ko": "상급 다이어티션 LEM",
+        "th": "LEM นักโภชนาการระดับสูง",
+        "zh-Hans": "膳食大师LEM",
+        "zh-Hant": "膳食大師 LEM"
+       },
+       "icon": "/assets/items/sr_lemsurvival_l3_icon-64.png",
+       "amount": 1
+      }
+     ],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 13,
+     "reputationRequired": 658000,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_QuartzOre",
+       "name": {
+        "en": "Quartz Ore",
+        "fr": "Minerai de quartz",
+        "de": "Quarzerz",
+        "es": "Cuarzo en bruto",
+        "pl": "Ruda Kwarcu",
+        "pt-BR": "Minério de Quartzo",
+        "ru": "Кварцевая руда",
+        "ja": "クオーツ鉱石",
+        "ko": "석영 광석",
+        "th": "แร่ควอตซ์",
+        "zh-Hans": "石英矿石",
+        "zh-Hant": "石英礦石"
+       },
+       "icon": "/assets/items/t_quartzore_icon-64.png",
+       "amount": 70
+      }
+     ],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 14,
+     "reputationRequired": 847400,
+     "buildings": [],
+     "items": [
+      {
+       "id": "I_QuartzOre",
+       "name": {
+        "en": "Quartz Ore",
+        "fr": "Minerai de quartz",
+        "de": "Quarzerz",
+        "es": "Cuarzo en bruto",
+        "pl": "Ruda Kwarcu",
+        "pt-BR": "Minério de Quartzo",
+        "ru": "Кварцевая руда",
+        "ja": "クオーツ鉱石",
+        "ko": "석영 광석",
+        "th": "แร่ควอตซ์",
+        "zh-Hans": "石英矿石",
+        "zh-Hant": "石英礦石"
+       },
+       "icon": "/assets/items/t_quartzore_icon-64.png",
+       "amount": 100
+      }
+     ],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    }
+   ],
+   "reputationItems": [
+    {
+     "id": "I_WolframBar",
+     "name": {
+      "en": "Wolfram Bar",
+      "fr": "Lingot de tungstène",
+      "de": "Wolframbarren",
+      "es": "Barra de wolframio",
+      "pl": "Sztabka Wolframu",
+      "pt-BR": "Barra de Tungstênio",
+      "ru": "Вольфрамовый слиток",
+      "ja": "タングステンバー",
+      "ko": "울프럼 바",
+      "th": "แท่งวูลแฟรม",
+      "zh-Hans": "钨条",
+      "zh-Hant": "鎢條"
+     },
+     "icon": "/assets/items/t_wolframbar_icon-64.png",
+     "points": 1,
+     "level": 1,
+     "recipe": "CrItemRecipeData_2147479154",
+     "inExportTable": true
+    },
+    {
+     "id": "I_WolframBar",
+     "name": {
+      "en": "Wolfram Bar",
+      "fr": "Lingot de tungstène",
+      "de": "Wolframbarren",
+      "es": "Barra de wolframio",
+      "pl": "Sztabka Wolframu",
+      "pt-BR": "Barra de Tungstênio",
+      "ru": "Вольфрамовый слиток",
+      "ja": "タングステンバー",
+      "ko": "울프럼 바",
+      "th": "แท่งวูลแฟรม",
+      "zh-Hans": "钨条",
+      "zh-Hant": "鎢條"
+     },
+     "icon": "/assets/items/t_wolframbar_icon-64.png",
+     "points": 1,
+     "level": 2,
+     "recipe": "CrItemRecipeData_2147479150",
+     "inExportTable": true
+    },
+    {
+     "id": "I_WolframWire",
+     "name": {
+      "en": "Wolfram Wire",
+      "fr": "Fil de tungstène",
+      "de": "Wolframdraht",
+      "es": "Hilo de wolframio",
+      "pl": "Drut Wolframowy",
+      "pt-BR": "Fio de Tungstênio",
+      "ru": "Вольфрамовая проволока",
+      "ja": "タングステンワイヤー",
+      "ko": "울프럼 와이어",
+      "th": "เส้นลวดวูลแฟรม",
+      "zh-Hans": "钨丝",
+      "zh-Hant": "鎢絲"
+     },
+     "icon": "/assets/items/t_wolframwire_icon-64.png",
+     "points": 5,
+     "level": 2,
+     "recipe": "CrItemRecipeData_2147479146",
+     "inExportTable": true
+    },
+    {
+     "id": "I_TitaniumRod",
+     "name": {
+      "en": "Titanium Rod",
+      "fr": "Tige en titane",
+      "de": "Titanstab",
+      "es": "Vara de titanio",
+      "pl": "Pręt Tytanowy",
+      "pt-BR": "Bastão de Titânio",
+      "ru": "Титановый стержень",
+      "ja": "チタンロッド",
+      "ko": "티타늄 막대",
+      "th": "ท่อนไททาเนียม",
+      "zh-Hans": "钛棒",
+      "zh-Hant": "鈦棒"
+     },
+     "icon": "/assets/items/t_titaniumrod_icon-64.png",
+     "points": 4,
+     "level": 3,
+     "recipe": "CrItemRecipeData_2147479142",
+     "inExportTable": true
+    },
+    {
+     "id": "I_TitaniumSheet",
+     "name": {
+      "en": "Titanium Sheet",
+      "fr": "Feuille en titane",
+      "de": "Titanblech",
+      "es": "Lámina de titanio",
+      "pl": "Arkusz Tytanu",
+      "pt-BR": "Placa de Titânio",
+      "ru": "Титановый лист",
+      "ja": "チタンシート",
+      "ko": "티타늄 판",
+      "th": "แผ่นไททาเนียม",
+      "zh-Hans": "钛板",
+      "zh-Hant": "鈦板"
+     },
+     "icon": "/assets/items/t_titaniumsheet_icon-64.png",
+     "points": 15,
+     "level": 3,
+     "recipe": "CrItemRecipeData_2147479138",
+     "inExportTable": true
+    },
+    {
+     "id": "I_CalciumPowder",
+     "name": {
+      "en": "Calcium Powder",
+      "fr": "Poudre de calcium",
+      "de": "Calciumpulver",
+      "es": "Calcio en polvo",
+      "pl": "Sproszkowany Wapń",
+      "pt-BR": "Pó de Cálcio",
+      "ru": "Кальциевый порошок",
+      "ja": "カルシウム粉末",
+      "ko": "칼슘 분말",
+      "th": "ผงแคลเซียม",
+      "zh-Hans": "钙粉",
+      "zh-Hant": "鈣粉"
+     },
+     "icon": "/assets/items/t_calciumpowder_icon-64.png",
+     "points": 25,
+     "level": 4,
+     "recipe": "CrItemRecipeData_2147479126",
+     "inExportTable": true
+    },
+    {
+     "id": "I_WolframPowder",
+     "name": {
+      "en": "Wolfram Powder",
+      "fr": "Poudre de tungstène",
+      "de": "Wolframpulver",
+      "es": "Wolframio en polvo",
+      "pl": "Sproszkowany Wolfram",
+      "pt-BR": "Pó de Tungstênio",
+      "ru": "Вольфрамовый порошок",
+      "ja": "タングステン粉末",
+      "ko": "울프럼 분말",
+      "th": "ผงวูลแฟรม",
+      "zh-Hans": "钨粉",
+      "zh-Hant": "鎢粉"
+     },
+     "icon": "/assets/items/t_wolframpowder_icon-64.png",
+     "points": 12,
+     "level": 4,
+     "recipe": "CrItemRecipeData_2147479125",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Tube",
+     "name": {
+      "en": "Tube",
+      "fr": "Tube",
+      "de": "Rohr",
+      "es": "Tubo",
+      "pl": "Rura",
+      "pt-BR": "Tubo",
+      "ru": "Трубка",
+      "ja": "チューブ",
+      "ko": "튜브",
+      "th": "หลอด",
+      "zh-Hans": "管材",
+      "zh-Hant": "管材"
+     },
+     "icon": "/assets/items/t_tube_icon-64.png",
+     "points": 15,
+     "level": 5,
+     "recipe": "CrItemRecipeData_2147479122",
+     "inExportTable": true
+    },
+    {
+     "id": "I_HeatResistantSheet",
+     "name": {
+      "en": "Heat Resistant Sheet",
+      "fr": "Plaque résistante à la chaleur",
+      "de": "Hitzeresistente Tafel",
+      "es": "Lámina resistente al calor",
+      "pl": "Arkusz Żaroodporny",
+      "pt-BR": "Placa Antitérmica",
+      "ru": "Жаропрочный лист",
+      "ja": "耐熱シート",
+      "ko": "내열판",
+      "th": "แผ่นทนความร้อน",
+      "zh-Hans": "耐热板",
+      "zh-Hant": "耐熱板"
+     },
+     "icon": "/assets/items/t_heatresistantsheet_icon-64.png",
+     "points": 35,
+     "level": 6,
+     "recipe": "CrItemRecipeData_2147479114",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Syringe",
+     "name": {
+      "en": "Applicator",
+      "fr": "Applicateur",
+      "de": "Applikator",
+      "es": "Aplicador",
+      "pl": "Aplikator",
+      "pt-BR": "Aplicador",
+      "ru": "Аппликатор",
+      "ja": "アプリケーター",
+      "ko": "도포기",
+      "th": "อุปกรณ์ทาสาร",
+      "zh-Hans": "给药器",
+      "zh-Hant": "給藥器"
+     },
+     "icon": "/assets/items/t_syringe_icon-64.png",
+     "points": 70,
+     "level": 6,
+     "recipe": "CrItemRecipeData_2147479109",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Explosive",
+     "name": {
+      "en": "Chemicals",
+      "fr": "Produits chimiques",
+      "de": "Chemikalien",
+      "es": "Productos químicos",
+      "pl": "Chemikalia",
+      "pt-BR": "Produtos Químicos",
+      "ru": "Химикаты",
+      "ja": "化学物質",
+      "ko": "화학물질",
+      "th": "สารเคมีต่างๆ",
+      "zh-Hans": "化学品",
+      "zh-Hant": "化學品"
+     },
+     "icon": "/assets/items/t_explosive_icon-64.png",
+     "points": 30,
+     "level": 7,
+     "recipe": "CrItemRecipeData_2147479104",
+     "inExportTable": true
+    },
+    {
+     "id": "I_GoethiteOre",
+     "name": {
+      "en": "Goethite Ore",
+      "fr": "Minerai de goethite",
+      "de": "Goethiterz",
+      "es": "Goetita en bruto",
+      "pl": "Ruda Goetytu",
+      "pt-BR": "Minério de Goethita",
+      "ru": "Гетитовая руда",
+      "ja": "ゲーサイト鉱石",
+      "ko": "침철석 광석",
+      "th": "แร่เกอไทต์",
+      "zh-Hans": "针铁矿",
+      "zh-Hant": "針鐵礦"
+     },
+     "icon": "/assets/items/t_goethiteore_icon-64.png",
+     "points": 80,
+     "level": 8,
+     "recipe": "CrItemRecipeData_2147479094",
+     "inExportTable": true
+    },
+    {
+     "id": "I_HardeningAgent",
+     "name": {
+      "en": "Hardening Agent",
+      "fr": "Agent de renforcement",
+      "de": "Härtungsmittel",
+      "es": "Agente endurecedor",
+      "pl": "Utwardzacz",
+      "pt-BR": "Agente Solidificante",
+      "ru": "Отвердитель",
+      "ja": "硬化剤",
+      "ko": "경화제",
+      "th": "สารทำให้แข็งตัว",
+      "zh-Hans": "硬化剂",
+      "zh-Hant": "硬化劑"
+     },
+     "icon": "/assets/items/t_hardeningagent_icon-64.png",
+     "points": 55,
+     "level": 8,
+     "recipe": "CrItemRecipeData_2147479095",
+     "inExportTable": true
+    },
+    {
+     "id": "I_LiquidHelium",
+     "name": {
+      "en": "Liquid Helium",
+      "fr": "Hélium liquide",
+      "de": "Flüssiges Helium",
+      "es": "Helio líquido",
+      "pl": "Ciekły Hel",
+      "pt-BR": "Hélio Líquido",
+      "ru": "Жидкий гелий",
+      "ja": "液体ヘリウム",
+      "ko": "액체 헬륨",
+      "th": "ฮีเลียมเหลว",
+      "zh-Hans": "液态氦",
+      "zh-Hant": "液態氦"
+     },
+     "icon": "/assets/items/t_liquidhelium_icon-64.png",
+     "points": 50,
+     "level": 9,
+     "recipe": "CrItemRecipeData_2147479088",
+     "inExportTable": true
+    },
+    {
+     "id": "I_SubstanceFHS-135-493",
+     "name": {
+      "en": "Substance #FHS-135-493",
+      "fr": "Substance #FHS-135-493",
+      "de": "Substanz #FHS-135-493",
+      "es": "Sustancia FHS-135-493",
+      "pl": "Substancja #Fhs-135-493",
+      "pt-BR": "Substância #FHS-135-493",
+      "ru": "Состав #FHS-135-493",
+      "ja": "物質#FHS-135-493",
+      "ko": "물질 #FHS-135-493",
+      "th": "สาร #FHS-135-493",
+      "zh-Hans": "物质#FHS-135-493",
+      "zh-Hant": "物質#FHS-135-493"
+     },
+     "icon": "/assets/items/t_substancefhs-135-493_icon-64.png",
+     "points": 180,
+     "level": 9,
+     "recipe": "CrItemRecipeData_2147479084",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Condenser",
+     "name": {
+      "en": "Condenser",
+      "fr": "Condensateur",
+      "de": "Kondensator",
+      "es": "Condensador",
+      "pl": "Skraplacz",
+      "pt-BR": "Condensador",
+      "ru": "Конденсатор",
+      "ja": "蓄電機",
+      "ko": "응축기",
+      "th": "คอนเดนเซอร์",
+      "zh-Hans": "冷凝器",
+      "zh-Hant": "冷凝器"
+     },
+     "icon": "/assets/items/t_condenser_icon-64.png",
+     "points": 500,
+     "level": 10,
+     "recipe": "CrItemRecipeData_2147479075",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Nanosyringe",
+     "name": {
+      "en": "Nanosyringe",
+      "fr": "Nanoseringue",
+      "de": "Nanospritze",
+      "es": "Nanojeringuilla",
+      "pl": "Nanostrzykawka",
+      "pt-BR": "Nanosseringa",
+      "ru": "Наношприц",
+      "ja": "ナノシリンジ",
+      "ko": "나노 주사기",
+      "th": "นาโนไซริงก์",
+      "zh-Hans": "纳米注射器",
+      "zh-Hant": "奈米注射器"
+     },
+     "icon": "/assets/items/t_nanosyringe_icon-64.png",
+     "points": 350,
+     "level": 10,
+     "recipe": "CrItemRecipeData_2147479071",
+     "inExportTable": true
+    },
+    {
+     "id": "I_OrganicCompound",
+     "name": {
+      "en": "Organic Compound",
+      "fr": "Composant organique",
+      "de": "Organische Verbindung",
+      "es": "Compuesto orgánico",
+      "pl": "Związek Organiczny",
+      "pt-BR": "Composto Orgânico",
+      "ru": "Органическое соединение",
+      "ja": "有機化合物",
+      "ko": "유기 화합물",
+      "th": "สารประกอบอินทรีย์",
+      "zh-Hans": "有机化合物",
+      "zh-Hant": "有機化合物"
+     },
+     "icon": "/assets/items/t_organiccompound_icon-64.png",
+     "points": 100,
+     "level": 11,
+     "recipe": "CrItemRecipeData_2147479062",
+     "inExportTable": true
+    },
+    {
+     "id": "I_SyntheticProtein",
+     "name": {
+      "en": "Synthetic Protein",
+      "fr": "Protéine synthétique",
+      "de": "Synthetisches Protein",
+      "es": "Proteína sintética",
+      "pl": "Syntetyczne Białko",
+      "pt-BR": "Proteína Sintética",
+      "ru": "Синтетический белок",
+      "ja": "合成タンパク質",
+      "ko": "합성 단백질",
+      "th": "โปรตีนสังเคราะห์",
+      "zh-Hans": "合成蛋白",
+      "zh-Hant": "合成蛋白"
+     },
+     "icon": "/assets/items/t_syntheticprotein_icon-64.png",
+     "points": 200,
+     "level": 11,
+     "recipe": "CrItemRecipeData_2147479063",
+     "inExportTable": true
+    },
+    {
+     "id": "I_Biofilament",
+     "name": {
+      "en": "Biofilament",
+      "fr": "Biofilament",
+      "de": "Biofilament",
+      "es": "Biofilamento",
+      "pl": "Biofilament",
+      "pt-BR": "Biofilamento",
+      "ru": "Биоволокно",
+      "ja": "バイオフィラメント",
+      "ko": "생체 필라멘트",
+      "th": "ไบโอฟิลาเมนต์",
+      "zh-Hans": "生物纤维",
+      "zh-Hant": "生物纖維"
+     },
+     "icon": "/assets/items/t_biofilament_icon-64.png",
+     "points": 800,
+     "level": 12,
+     "recipe": "CrItemRecipeData_2147479052",
+     "inExportTable": true
+    },
+    {
+     "id": "I_RNAStabilizer",
+     "name": {
+      "en": "RNA Stabilizer",
+      "fr": "Stabilisateur RNA",
+      "de": "RNA-Stabilisator",
+      "es": "Estabilizador de ARN",
+      "pl": "Stabilizator Dna",
+      "pt-BR": "Estabilizador de RNA",
+      "ru": "Стабилизатор РНК",
+      "ja": "RNAスタビライザー",
+      "ko": "RNA 안정기",
+      "th": "ตัวปรับความเสถียร RNA",
+      "zh-Hans": "RNA稳定剂",
+      "zh-Hant": "RNA穩定劑"
+     },
+     "icon": "/assets/items/t_rnastabilizer_icon-64.png",
+     "points": 450,
+     "level": 12,
+     "recipe": "CrItemRecipeData_2147479053",
+     "inExportTable": true
+    },
+    {
+     "id": "I_SyntheticDNA",
+     "name": {
+      "en": "Synthetic DNA",
+      "fr": "ADN synthétique",
+      "de": "Synthetische DNA",
+      "es": "ADN sintético",
+      "pl": "Syntetyczne Dna",
+      "pt-BR": "DNA Sintético",
+      "ru": "Синтетическая ДНК",
+      "ja": "合成DNA",
+      "ko": "합성 DNA",
+      "th": "ดีเอ็นเอสังเคราะห์",
+      "zh-Hans": "合成DNA",
+      "zh-Hant": "合成 DNA"
+     },
+     "icon": "/assets/items/t_syntheticdna_icon-64.png",
+     "points": 900,
+     "level": 13,
+     "recipe": "CrItemRecipeData_2147479044",
+     "inExportTable": true
+    },
+    {
+     "id": "I_SyntheticDNA",
+     "name": {
+      "en": "Synthetic DNA",
+      "fr": "ADN synthétique",
+      "de": "Synthetische DNA",
+      "es": "ADN sintético",
+      "pl": "Syntetyczne Dna",
+      "pt-BR": "DNA Sintético",
+      "ru": "Синтетическая ДНК",
+      "ja": "合成DNA",
+      "ko": "합성 DNA",
+      "th": "ดีเอ็นเอสังเคราะห์",
+      "zh-Hans": "合成DNA",
+      "zh-Hant": "合成 DNA"
+     },
+     "icon": "/assets/items/t_syntheticdna_icon-64.png",
+     "points": 900,
+     "level": 14,
+     "recipe": "CrItemRecipeData_2147479039",
+     "inExportTable": true
+    }
+   ],
+   "reputationColumn": "p6",
+   "reputationItemsProof": "releve serveur : recettes creees a l'execution (entree = objet, sortie = I_FutureCorpReputation x points, Level = niveau); recoupe avec la colonne p6 de ExporterItemsDataTable"
+  },
+  {
+   "id": "StartingCorporation",
+   "asset": "CD_StartingCorp",
+   "textKey": "TutorialCorp",
+   "name": {
+    "en": "Training Corporation",
+    "fr": "Société de formation",
+    "de": "Trainingskonzern",
+    "es": "Corporación de entrenamiento",
+    "pl": "Training Corporation",
+    "pt-BR": "Corporação de Treinamento",
+    "ru": "Учебная корпорация",
+    "ja": "Training Corporation",
+    "ko": "교육용 기업",
+    "th": "เทรนนิง คอร์ป",
+    "zh-Hans": "培训公司",
+    "zh-Hant": "培訓公司"
+   },
+   "description": {
+    "en": "A fictional corporation. We won’t let you deal with the real ones just yet.",
+    "fr": "Une société fictive. Vous ne pouvez pas encore traiter avec les vraies pour le moment.",
+    "de": "Ein fiktiver Konzern. Noch lassen wir Sie nicht mit den echten Unternehmen in Kontakt kommen.",
+    "es": "Una corporación ficticia. Todavía no podemos dejar que trates con las de verdad.",
+    "pl": "Zmyślona korporacja. Na razie nie pozwolimy ci zająć się prawdziwymi.",
+    "pt-BR": "Uma corporação fictícia. Você precisa treinar mais para lidar com as verdadeiras.",
+    "ru": "Выдуманная корпорация. Вы пока не готовы работать с настоящими.",
+    "ja": "架空の会社。現実の会社と取引できるのはまだ先です。",
+    "ko": "가상의 기업입니다. 아직 진짜 기업을 상대하게 할 수는 없습니다.",
+    "th": "บริษัทสมมุติ เราจะยังไม่ให้คุณเจอกับบริษัทของจริง",
+    "zh-Hans": "一家虚构的公司。我们暂时不会让你与真正的公司打交道。",
+    "zh-Hant": "一家虛構的公司。我們暫時不會讓你與真正的公司打交道。"
+   },
+   "logo": "/assets/corporations/depart-128.png",
+   "levels": [
+    {
+     "level": 1,
+     "reputationRequired": 0,
+     "buildings": [
+      {
+       "id": "BD_Exporter",
+       "name": {
+        "en": "Orbital Cargo Launcher",
+        "fr": "Table de lancement orbital",
+        "de": "Orbitaler Frachttransporter",
+        "es": "Lanzador orbital de mercancías",
+        "pl": "Wyrzutnia Ładunków Orbitalnych",
+        "pt-BR": "Lançador Orbital de Carga",
+        "ru": "Орбитальный грузомет",
+        "ja": "軌道貨物発射装置",
+        "ko": "궤도 화물 발사기",
+        "th": "แท่นยิงสินค้าสู่วงโคจร",
+        "zh-Hans": "轨道货运发射器",
+        "zh-Hant": "軌道貨運發射器"
+       },
+       "icon": "/assets/items/t_exporter_icon-64.png"
+      },
+      {
+       "id": "BD_SolarPowerGenerator",
+       "name": {
+        "en": "Solar Generator v.1",
+        "fr": "Générateur solaire v1",
+        "de": "Solargenerator V. 1",
+        "es": "Generador solar v. 1",
+        "pl": "Generator Słoneczny v.1",
+        "pt-BR": "Gerador Solar v.1",
+        "ru": "Солнечный генератор вер.1",
+        "ja": "ソーラージェネレーター v.1",
+        "ko": "태양광 발전기 v.1",
+        "th": "เครื่องกำเนิดไฟฟ้าพลังงานแสงอาทิตย์เวอร์ชัน 1",
+        "zh-Hans": "太阳能发电机 v.1",
+        "zh-Hant": "太陽能發電機 v.1"
+       },
+       "icon": "/assets/items/t_solarpowergenerator_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 2,
+     "reputationRequired": 5,
+     "buildings": [
+      {
+       "id": "BD_MechanicalDrill",
+       "name": {
+        "en": "Ore Excavator",
+        "fr": "Extracteur de minerai",
+        "de": "Erzschürfer",
+        "es": "Extractora de minerales",
+        "pl": "Wydrążacz Złóż",
+        "pt-BR": "Escavador de Minério",
+        "ru": "Рудный извлекатель",
+        "ja": "鉱石掘削機",
+        "ko": "광석 굴착기",
+        "th": "เครื่องขุดแร่",
+        "zh-Hans": "采矿挖掘机",
+        "zh-Hant": "採礦挖掘機"
+       },
+       "icon": "/assets/items/t_mechanicaldrill_icon-64.png"
+      },
+      {
+       "id": "BD_DroneRailT1",
+       "name": {
+        "en": "Rail v.1",
+        "fr": "Rail v1",
+        "de": "Schiene V. 1",
+        "es": "Raíl v. 1",
+        "pl": "Szyna v.1",
+        "pt-BR": "Trilhos v.1",
+        "ru": "Рельс вер.1",
+        "ja": "レール v.1",
+        "ko": "레일 v.1",
+        "th": "รางเวอร์ชัน 1",
+        "zh-Hans": "轨道 v.1",
+        "zh-Hant": "軌道 v.1"
+       },
+       "icon": "/assets/items/t_dronerailt1_icon-64.png"
+      },
+      {
+       "id": "BD_DronePole_320",
+       "name": {
+        "en": "Rail Support",
+        "fr": "Pilier de rails",
+        "de": "Schienenstütze",
+        "es": "Soporte de raíl",
+        "pl": "Wsparcie Szyn",
+        "pt-BR": "Suporte de Trilho",
+        "ru": "Опора рельсов",
+        "ja": "レールサポート",
+        "ko": "레일 지지대",
+        "th": "ตัวรองรับราง",
+        "zh-Hans": "轨道支撑架",
+        "zh-Hant": "軌道支撐架"
+       },
+       "icon": "/assets/items/t_dronerailsupport_icon-64.png"
+      },
+      {
+       "id": "BD_DroneJunction_4_320",
+       "name": {
+        "en": "Rail Connector",
+        "fr": "Connecteur de rails",
+        "de": "Schienenverbindung",
+        "es": "Conector de raíles",
+        "pl": "Łącznik Szyn",
+        "pt-BR": "Conector de trilhos",
+        "ru": "Коннектор рельсов",
+        "ja": "レールコネクター",
+        "ko": "레일 연결 장치",
+        "th": "ตัวเชื่อมต่อราง",
+        "zh-Hans": "轨道连接器",
+        "zh-Hant": "軌道連接器"
+       },
+       "icon": "/assets/items/t_dronejunction_4_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 3,
+     "reputationRequired": 20,
+     "buildings": [
+      {
+       "id": "BD_Analyzer",
+       "name": {
+        "en": "Analyzing Station",
+        "fr": "Station d’analyse",
+        "de": "Analysestation",
+        "es": "Puesto de análisis",
+        "pl": "Stacja Analizowania",
+        "pt-BR": "Estação de Análises",
+        "ru": "Анализатор",
+        "ja": "分析ステーション",
+        "ko": "분석 스테이션",
+        "th": "เครื่องวิเคราะห์",
+        "zh-Hans": "分析站",
+        "zh-Hant": "分析站"
+       },
+       "icon": "/assets/items/t_analyzer_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 4,
+     "reputationRequired": 50,
+     "buildings": [
+      {
+       "id": "BD_Smelter",
+       "name": {
+        "en": "Smelter",
+        "fr": "Fonderie",
+        "de": "Schmelzofen",
+        "es": "Fundición",
+        "pl": "Huta",
+        "pt-BR": "Fundição",
+        "ru": "Плавильня",
+        "ja": "精錬所",
+        "ko": "제련소",
+        "th": "เตาถลุง",
+        "zh-Hans": "冶炼厂",
+        "zh-Hant": "冶煉廠"
+       },
+       "icon": "/assets/items/t_smelter_icon-64.png"
+      }
+     ],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    },
+    {
+     "level": 5,
+     "reputationRequired": 100,
+     "buildings": [],
+     "items": [],
+     "upgrades": [],
+     "collections": [],
+     "features": [],
+     "inventorySlots": 0
+    }
+   ],
+   "reputationItems": [
+    {
+     "id": "I_TitaniumOre",
+     "name": {
+      "en": "Titanium Ore",
+      "fr": "Minerai de titane",
+      "de": "Titanerz",
+      "es": "Titanio en bruto",
+      "pl": "Ruda Tytanu",
+      "pt-BR": "Minério de Titânio",
+      "ru": "Титановая руда",
+      "ja": "チタン鉱石",
+      "ko": "티타늄 광석",
+      "th": "แร่ไททาเนียม",
+      "zh-Hans": "钛矿石",
+      "zh-Hant": "鈦礦石"
+     },
+     "icon": "/assets/items/t_titaniumore_icon-64.png",
+     "points": 1,
+     "level": 1,
+     "recipe": "CrItemRecipeData_2147479034",
+     "inExportTable": false
+    },
+    {
+     "id": "I_TitaniumOre",
+     "name": {
+      "en": "Titanium Ore",
+      "fr": "Minerai de titane",
+      "de": "Titanerz",
+      "es": "Titanio en bruto",
+      "pl": "Ruda Tytanu",
+      "pt-BR": "Minério de Titânio",
+      "ru": "Титановая руда",
+      "ja": "チタン鉱石",
+      "ko": "티타늄 광석",
+      "th": "แร่ไททาเนียม",
+      "zh-Hans": "钛矿石",
+      "zh-Hant": "鈦礦石"
+     },
+     "icon": "/assets/items/t_titaniumore_icon-64.png",
+     "points": 1,
+     "level": 2,
+     "recipe": "CrItemRecipeData_2147479033",
+     "inExportTable": false
+    },
+    {
+     "id": "I_EmptyItem",
+     "name": {
+      "en": "No Assignment",
+      "fr": "Aucune attribution",
+      "de": "Kein Auftrag.",
+      "es": "Sin asignación",
+      "pl": "Brak Zadania",
+      "pt-BR": "Nenhuma tarefa",
+      "ru": "Задач нет",
+      "ja": "割り当てなし",
+      "ko": "할당 없음",
+      "th": "ไม่มีงานมอบหมาย",
+      "zh-Hans": "未分配",
+      "zh-Hant": "未分配"
+     },
+     "icon": "/assets/items/t_noitem_white_icon-64.png",
+     "points": 404,
+     "level": 3,
+     "recipe": "CrItemRecipeData_2147479031",
+     "inExportTable": false
+    },
+    {
+     "id": "I_TitaniumBar",
+     "name": {
+      "en": "Titanium Bar",
+      "fr": "Lingot de titane",
+      "de": "Titanbarren",
+      "es": "Barra de titanio",
+      "pl": "Sztabka Tytanu",
+      "pt-BR": "Barra de Titânio",
+      "ru": "Титановый слиток",
+      "ja": "チタンバー",
+      "ko": "티타늄 바",
+      "th": "แท่งไททาเนียม",
+      "zh-Hans": "钛条",
+      "zh-Hant": "鈦條"
+     },
+     "icon": "/assets/items/t_titaniumbar_icon-64.png",
+     "points": 5,
+     "level": 4,
+     "recipe": "CrItemRecipeData_2147479032",
+     "inExportTable": false
+    }
+   ],
+   "reputationColumn": null,
+   "reputationItemsProof": "releve serveur : recettes creees a l'execution (entree = objet, sortie = I_StartingCorpReputation x points, Level = niveau); table propre aux societes de depart (StartingCorporationExporterItemsDataTable), non decodee"
+  }
+ ]
+}

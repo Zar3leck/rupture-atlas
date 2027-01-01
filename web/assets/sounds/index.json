@@ -1,0 +1,8 @@
+{
+  "source": "Sounds of StarRupture, © Creepy Jar S.A., client build 27247824; mono, 22.05 kHz.",
+  "files": {
+    "reactor.wav": "/Game/Chimera/Audio/Events/MegaMachine/S_MMachine_Alarm_01",
+    "base-attack.wav": "/Game/Chimera/Audio/Other/Monolith_Horde/S_BaseCore_Alarm_Fast_Loop_01",
+    "geoscanner.wav": "/Game/Chimera/Audio/Other/Antenna/S_Antenna_Attack_Alarm_Loop_01"
+  }
+}

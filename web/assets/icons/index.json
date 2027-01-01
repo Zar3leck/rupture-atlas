@@ -1,0 +1,24 @@
+{
+ "source": "Map markers: textures of the StarRupture client (build 27247824), © Creepy Jar S.A. Origin table of 15 December 2026.",
+ "icones": {
+  "abandonedBase": "Chimera/UI/Map/Markers/T_UI_abandonedBase_mapIcon",
+  "antenna": "Chimera/UI/Map/Markers/T_UI_antenna_mapIcon",
+  "baseCore": "Chimera/UI/Map/Markers/T_UI_baseCore_mapIcon",
+  "cave": "Chimera/UI/Map/Markers/T_UI_cave_mapIcon",
+  "deadBody": "Chimera/UI/Map/Markers/T_UI_deadBody_mapIcon",
+  "deathSpot": "Chimera/UI/Map/Markers/T_UI_deathSpot_mapIcon",
+  "drone": "Chimera/UI/Map/Markers/T_UI_drone_mapIcon",
+  "forgottenEngine": "Chimera/UI/Map/Markers/T_UI_forgottenEngine_mapIcon",
+  "coreInfected": "Chimera/UI/HUD/Textures/EffectBars/SR_HUD_effects_infectionIcon",
+  "coreSecured": "Chimera/UI/HUD/Textures/BaseAttack/SR_HUD_baseAttack_securedIcon",
+  "alienSignatures": "Chimera/UI/HUD/Textures/BaseAttack/SR_HUD_baseAttack_alienSignaturesIcon",
+  "habitat": "Chimera/UI/Map/Markers/T_UI_habitat_mapIcon",
+  "obelisk": "Chimera/UI/Map/Markers/T_UI_obelisk_mapIcon",
+  "orbitalLander": "Chimera/UI/Map/Markers/T_UI_orbitalLander_mapIcon",
+  "player": "Chimera/UI/Map/Markers/T_UI_player_mapIcon",
+  "unknown": "Chimera/UI/Map/Markers/T_UI_unknown_mapIcon",
+  "lore": "Chimera/UI/Encyclopedia/Textures/T_EntryFileIcon",
+  "round-32": "(drawn for the interface)",
+  "round-96": "(drawn for the interface)"
+ }
+}

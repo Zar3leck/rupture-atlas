@@ -1,0 +1,1483 @@
+{
+ "version": 1,
+ "build": "27247824",
+ "source": "Read in the running game (default objects) and in the client. (c) Creepy Jar S.A.",
+ "note": "weapons: by class (name of the class without _C); mods: by folder of the game, under /Game/Chimera/ (the sheet of the module named in the save is in that folder).",
+ "weapons": {
+  "BP_MiningTool": {
+   "name": {
+    "en": "Harvester",
+    "fr": "Récolteur",
+    "de": "Abbaulaser",
+    "es": "Recolector",
+    "pl": "Harvester",
+    "pt-BR": "Coletor",
+    "ru": "Экстрактор",
+    "ja": "収穫機",
+    "ko": "채취기",
+    "th": "เครื่องสกัด",
+    "zh-Hans": "采集器。",
+    "zh-Hant": "採集器。"
+   },
+   "description": {
+    "en": "Device used to gather natural resources from the ores.",
+    "fr": null
+   },
+   "icon": "/assets/items/t_sr_invwt_minigtoolicon_1024x512-w320.png",
+   "hud": "/assets/items/sr_hud_toolsharvicon_1024x256-w320.png",
+   "type": [
+    {
+     "TagName": "Item.Weapon.Harvester"
+    }
+   ],
+   "proof": "releve-direct"
+  },
+  "BP_BuildingTool": {
+   "name": {
+    "en": "BuildingTool",
+    "fr": null
+   },
+   "description": null,
+   "icon": null,
+   "hud": null,
+   "type": [
+    {
+     "TagName": "Item.BuildingTool"
+    },
+    {
+     "TagName": "Item.Type.Tool"
+    }
+   ],
+   "proof": "releve-direct"
+  },
+  "I_RifleDataItem": {
+   "name": {
+    "en": "MAR-9 \"Phantom\"",
+    "fr": "MAR-9 Phantom",
+    "de": "MAR-9 „Phantom“",
+    "es": "FAM-9 \"Phantom\"",
+    "pl": "MAR-9 \"Phantom\"",
+    "pt-BR": "FAM-9 \"Fantasma\"",
+    "ru": "MAR-9 Phantom",
+    "ja": "MAR-9「ファントム」",
+    "ko": "MAR-9 \"유령\"",
+    "th": "MAR-9 \"แฟนทอม\"",
+    "zh-Hans": "MAR-9“幻影”",
+    "zh-Hant": "MAR-9「幻影」"
+   },
+   "description": {
+    "en": "Modular Assault Rifle - v9 Medium range automatic weapon. Standard gear for the mission.",
+    "fr": "Fusil d’assaut modulaire - v9 Une arme à feu automatique de portée moyenne. Souvent employée par les Marines de l’espace de l’IRO.",
+    "de": "Modulares Sturmgewehr V9 Eine automatische Waffe für mittlere Distanzen. Standardausstattung der IRO-Weltraumelite.",
+    "es": "Fusil de Asalto Modular - Versión 9 Un arma automática de alcance medio. De uso común entre los marines del IRO.",
+    "pl": "Modułowy Karabin Szturmowy - v9 Broń automatyczna średniego zasięgu. Powszechnie używana przez Kosmiczne Siły Desantowe IRO.",
+    "pt-BR": "Fuzil de Assalto Modular - v9 Uma arma automática de médio alcance. Frequentemente usada pelos fuzileiros espaciais da IRO.",
+    "ru": "Модульная штурмовая винтовка вер.9 Автоматическое оружие средней дальности. Широко используется космическими пехотинцами ООМ.",
+    "ja": "モジュラーアサルトライフル - v9 中距離用の自動射撃武器。IRO宇宙海兵隊で広く使用されています。",
+    "ko": "모듈형 돌격소총 - v9 중거리 자동 무기입니다. IRO 우주 해병대가 흔히 사용합니다.",
+    "th": "ปืนไรเฟิลจู่โจมแบบโมดูลาร์ - v9 อาวุธอัตโนมัติระยะกลาง หน่วยนาวิกโยธินอวกาศของ IRO นิยมใช้",
+    "zh-Hans": "模块化突击步枪 - v9 中距离自动武器，普遍列装于IRO星际陆战队。",
+    "zh-Hant": "模組化突擊步槍 - v9 中距離自動武器，廣泛配備於 IRO 星際陸戰隊。"
+   },
+   "icon": "/assets/items/t_sr_invwt_riffleicon_1024x512-w320.png",
+   "hud": "/assets/items/sr_hud_wpnriffleicon_1024x256-w320.png",
+   "type": [
+    {
+     "TagName": "Item.Weapon.Rifle"
+    },
+    {
+     "TagName": "Item.Type.Firearm"
+    }
+   ],
+   "proof": "releve-direct"
+  },
+  "BP_MedTool": {
+   "name": {
+    "en": "Medtool",
+    "fr": "Médifast",
+    "de": "Mediwerkzeug",
+    "es": "Mediequipo",
+    "pl": "Medtool",
+    "pt-BR": "Kit Médico",
+    "ru": "Мединструмент",
+    "ja": "回復器",
+    "ko": "메드툴",
+    "th": "อุปกรณ์แพทย์",
+    "zh-Hans": "医疗工具",
+    "zh-Hant": "醫療工具"
+   },
+   "description": {
+    "en": "Advanced medical tool full of pharmaceutics that speed up regeneration of the body. Gets charged with biological matter gained through killing aliens, gathering plants and receiving damage.",
+    "fr": "Un instrument médical à la technologie avancée qui administre une large dose de médicaments conçus pour accélérer la régénération cellulaire. Se recharge à partir de matière organique obtenue en tuant des extraterrestres, en récoltant des plantes et en subissant des dégâts.",
+    "de": "Ein fortschrittliches medizinisches Werkzeug voller Medikamente, welche die körperliche Genesung beschleunigen. Kann mit Biomasse aufgeladen werden, die anfällt, wenn du Aliens vernichtest, Pflanzen sammelst oder Schaden erleidest.",
+    "es": "Una herramienta médica repleta de fármacos que aceleran la regeneración del cuerpo. Se recarga con materia orgánica, obtenida de matar alienígenas, recoger plantas o recibir daño.",
+    "pl": "Zaawansowane urządzenie medyczne pełne leków przyspieszających regenerację. Ładowany poprzez przyjmowanie obrażeń i zbieranie materii organicznej (z ciał kosmitów lub roślin).",
+    "pt-BR": "Uma ferramenta médica avançada, repleta de fármacos que aceleram a regeneração do corpo. Pode ser recarregada com matéria biológica obtida ao matar alienígenas, coletar plantas e sofrer dano.",
+    "ru": "Современный медицинский инструмент, полный ускоряющих регенерацию лекарственных препаратов. Заряжается биологическим материалом при убийстве инопланетян, сборе растений и получении урона.",
+    "ja": "先進的な医療ツールで、体の再生を促進する医薬品が詰まっている。 エイリアンを倒す、植物を採集する、ダメージを受けることで充電できる。",
+    "ko": "신체 재생을 촉진하는 의약품을 가득 채운 고급 의료 도구입니다. 외계 생명체를 처치하거나, 식물을 채집하거나, 피해를 입는 과정에서 얻는 생체 물질로 충전됩니다.",
+    "th": "เครื่องมือแพทย์ขั้นสูง อัดแน่นไปด้วยยาที่ช่วยเร่งอัตราการฟื้นฟูของร่างกาย สามารถรีชาร์จได้ด้วยสารอินทรีย์ซึ่งได้จากการสังหารเอเลี่ยน เก็บรวบรวมพืช และรับดาเมจ",
+    "zh-Hans": "装满加速身体再生药物的先进医疗工具。 通过消灭异星生物获取生物物质、收集植物和承受伤害进行充能。",
+    "zh-Hant": "裝滿加速身體再生藥物的先進醫療工具。 透過消滅異星生物獲取生物物質、採集植物或承受傷害來充能。"
+   },
+   "icon": "/assets/items/t_sr_invwt_medtoolicon_512x512-64.png",
+   "hud": null,
+   "type": [
+    {
+     "TagName": "Item.Type.Tool"
+    },
+    {
+     "TagName": "Item.Type.MedTool"
+    }
+   ],
+   "proof": "releve-direct"
+  },
+  "BP_Grenade": {
+   "name": {
+    "en": "Grenade",
+    "fr": "Grenade",
+    "de": "Granate",
+    "es": "Granada",
+    "pl": "Granat",
+    "pt-BR": "Granada",
+    "ru": "Граната",
+    "ja": "グレネード",
+    "ko": "수류탄",
+    "th": "ระเบิด",
+    "zh-Hans": "手榴弹",
+    "zh-Hant": "手榴彈"
+   },
+   "description": {
+    "en": "An energetic bomb that attracts aliens upon deployment. Charged through destroying aliens and meteor pieces.",
+    "fr": "Une bombe énergétique qui attire les extraterrestres quand elle est lancée. Se recharge en détruisant les extraterrestres et les fragments de météorite.",
+    "de": "Eine Energiebombe, die eingesetzt wird, um Aliens anzulocken. Kann durch die Vernichtung von Aliens und Meteoritenstücken aufgeladen werden.",
+    "es": "Una bomba de energía que atrae a los alienígenas al desplegarse. Se carga al destruir alienígenas y trozos de meteorito.",
+    "pl": "Bomba energetyczna, której użycie przyciąga kosmitów. Ładowany przez zabijanie kosmitów i niszczenie Meteorytów.",
+    "pt-BR": "Uma bomba de energia que atrai alienígenas quando ativada. Destrua alienígenas e pedaços de meteoro para carregar.",
+    "ru": "Энергетическая бомба, способная привлечь инопланетные формы жизни. Ее можно восстановить, истребляя пришельцев и уничтожая фрагменты метеоритов.",
+    "ja": "配置するとエイリアンを引き寄せるエネルギーボム。 エイリアンやメテオの破片を破壊することで充電できる。",
+    "ko": "투척 시 외계 생명체를 끌어들이는 에너지 폭탄입니다. 외계 생명체나 운석 조각 파괴하면 충전됩니다.",
+    "th": "ระเบิดพลังงานที่จะดึงดูดเอเลี่ยนเมื่อใช้งาน ชาร์จโดยการทำลายชิ้นส่วนอุกกาบาตและเหล่าเอเลี่ยน",
+    "zh-Hans": "一款能量炸弹，部署后会吸引异星生物。 通过消灭异星生物和采集陨石碎片进行充能。",
+    "zh-Hant": "一款能量炸彈，部署後會吸引異星生物。 透過消滅異星生物與採集隕石碎片來充能。"
+   },
+   "icon": "/assets/items/t_sr_invwt_granadeicon_512x512-64.png",
+   "hud": null,
+   "type": [
+    {
+     "TagName": "Item.Weapon.Grenade"
+    },
+    {
+     "TagName": "Item.Type.Tool"
+    },
+    {
+     "TagName": "Item.Type.Grenade"
+    }
+   ],
+   "proof": "releve-direct"
+  },
+  "I_MachineGunDataItem": {
+   "name": {
+    "en": "M175 \"GRIM\"",
+    "fr": "M175 GRIM",
+    "de": "M175 „GRIM“",
+    "es": "M175 \"GRIM\"",
+    "pl": "M175 \"GRIM\"",
+    "pt-BR": "\"MEGERA\" M175",
+    "ru": "M175 GRIM",
+    "ja": "M175「GRIM」",
+    "ko": "M175 \"GRIM\"",
+    "th": "M175 \"GRIM\"",
+    "zh-Hans": "M175“阴郁杀手”",
+    "zh-Hant": "M175「陰鬱殺手」"
+   },
+   "description": {
+    "en": "Model 175 Griffith Response Infantry Machine Gun Fast shooting weapon with great damage.",
+    "fr": "Mitrailleuse d’infanterie Griffits, modèle 175 Une arme à haute cadence de tir qui peut infliger de lourds dégâts.",
+    "de": "Griffits Reaktionsinfanterie-Maschinengewehr Modell 175. Eine Waffe mit hoher Schussfrequenz, die massiven Schaden anrichtet.",
+    "es": "Modelo 175 Griffits - Respuesta a la Infantería Multimodal Un arma de fuego rápido, capaz de infligir un daño enorme.",
+    "pl": "Karabin maszynowy szybkiego reagowania Griffits - Model 175 Szybkostrzelna broń, zdolna do zadawania ogromnych obrażeń.",
+    "pt-BR": "Metralhadora Especial Griffits de Execução Rápida Automática, Modelo 175 Uma arma de disparo rápido, capaz de causar grande estrago.",
+    "ru": "Пехотный пулемет модели 175 Griffits Response Оружие с высокой скорострельностью, способное наносить огромный урон.",
+    "ja": "モデル175 グリフィッツ・レスポンス歩兵用マシンガン 高速連射が可能で、強力なダメージを与える武器。",
+    "ko": "모델 175 그리피츠 반응형 보병 기관총 막대한 피해를 줄 수 있는 속사형 무기입니다.",
+    "th": "ปืนกลทหารราบระบบตอบสนองโมเดล 175 ของบริษัทกริฟฟิตส์ อาวุธยิงรัวที่สามารถสร้างดาเมจได้มหาศาล",
+    "zh-Hans": "175型格里菲斯响应式步兵机枪 一款威力巨大的速射武器。",
+    "zh-Hant": "175 型葛里菲茲回應式步兵機槍 一款威力強大的速射武器。"
+   },
+   "icon": "/assets/items/t_sr_invwt_machinegunicon_1024x512-w320.png",
+   "hud": "/assets/items/sr_hud_wpnmachinegunicon_1024x256-w320.png",
+   "type": [
+    {
+     "TagName": "Item.Weapon.MachineGun"
+    },
+    {
+     "TagName": "Item.Type.Firearm"
+    }
+   ],
+   "proof": "releve-direct"
+  },
+  "I_UnarmedDataItem": {
+   "name": {
+    "en": "Unarmed",
+    "fr": null
+   },
+   "description": {
+    "en": "Unarmed",
+    "fr": null
+   },
+   "icon": null,
+   "hud": "/assets/items/sr_hud_unarmedicon_512x512-64.png",
+   "type": [],
+   "proof": "releve-direct"
+  }
+ },
+ "mods": {
+  "Weapons/Mods/MachineGun/Front/Front_Buzzsaw/": {
+   "item": "I_MachineGun_Mod_Front_Buzzsaw",
+   "name": {
+    "en": "Buzzsaw Barrel",
+    "fr": "Canon « Faucheuse »",
+    "de": "Kettensägen-Lauf",
+    "es": "Cañón Buzzsaw",
+    "pl": "Lufa Buzzsaw",
+    "pt-BR": "Cano de Serra Circular",
+    "ru": "Ствол «Пила»",
+    "ja": "バズソーバレル",
+    "ko": "회전톱 총열",
+    "th": "กระบอกปืนบัซซอว์",
+    "zh-Hans": "圆锯枪管",
+    "zh-Hant": "圓鋸槍管"
+   },
+   "effects": {
+    "en": [
+     "Increased Rate of Fire"
+    ],
+    "fr": [
+     "Cadence de tir supérieure"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_MG_FrontBuzzsaw",
+   "icon": null,
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/MachineGun/Front/Front_Default/": {
+   "item": "I_MachineGun_Mod_Front_Default",
+   "name": {
+    "en": "Front GMS Barrel",
+    "fr": "Canon avant GBC",
+    "de": "GBC-Frontlauf",
+    "es": "Cañón frontal de GMS",
+    "pl": "Lufa GBC",
+    "pt-BR": "Cano Frontal da GMS",
+    "ru": "Передняя ствольная коробка GMS",
+    "ja": "フロントGMSバレル",
+    "ko": "전면 GBC 총열",
+    "th": "กระบอกลำกล้องนอก GMS",
+    "zh-Hans": "GMS前置枪管",
+    "zh-Hant": "GMS 前置槍管"
+   },
+   "effects": {
+    "en": [
+     "Reduced Recoil"
+    ],
+    "fr": [
+     "Réduction de recul"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_MG_FrontDef",
+   "icon": "/assets/items/t_front_default_icon-64.png",
+   "proof": "releve-direct"
+  },
+  "Weapons/Mods/MachineGun/Front/Front_Sidegrip/": {
+   "item": "I_MachineGun_Mod_Front_Sidegrip",
+   "name": {
+    "en": "Uplift Dampener",
+    "fr": "Désouleveur",
+    "de": "Vertikaler Dämpfer",
+    "es": "Amortiguador vertical",
+    "pl": "Tłumik Odrzutu Pionowego",
+    "pt-BR": "Amortecedor de Elevação",
+    "ru": "Вертикальный амортизатор",
+    "ja": "アップリフトダンバー",
+    "ko": "업리프트 진동 감쇠 총열",
+    "th": "ตัวลดแรงยก",
+    "zh-Hans": "垂直减震枪管",
+    "zh-Hant": "垂直減震槍管"
+   },
+   "effects": {
+    "en": [
+     "Reduced Vertical Recoil"
+    ],
+    "fr": [
+     "Réduction de recul vertical"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_MG_FrontSidegrip",
+   "icon": "/assets/items/t_front_barrel_extension_icon-64.png",
+   "proof": "releve-direct"
+  },
+  "Weapons/Mods/MachineGun/Magazine/Compact/": {
+   "item": "I_MachineGun_Mod_MagazineCompact",
+   "name": {
+    "en": "Light Magazine",
+    "fr": "Chargeur léger",
+    "de": "Leichtes Magazin",
+    "es": "Cargador ligero",
+    "pl": "Lekki Magazynek",
+    "pt-BR": "Carregador Leve",
+    "ru": "Облегченный магазин",
+    "ja": "ライトマガジン",
+    "ko": "경량 탄창",
+    "th": "แมกกาซีนแบบเบา",
+    "zh-Hans": "轻型弹匣",
+    "zh-Hant": "輕型彈匣"
+   },
+   "effects": {
+    "en": [
+     "Reduced Reload Time"
+    ],
+    "fr": [
+     "Temps de rechargement réduit"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_MG_MagCompact",
+   "icon": null,
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/MachineGun/Magazine/Counterweight/": {
+   "item": "I_MachineGun_Mod_MagazineCounterweight",
+   "name": {
+    "en": "Horizontal Stabilizer Magazine",
+    "fr": "Chargeur à stabilisation horizontale",
+    "de": "Horizontales Stabilisierungsmagazin",
+    "es": "Cargador con estabilización horizontal",
+    "pl": "Magazynek ze Stabilizacją Poziomą",
+    "pt-BR": "Carregador Estabilizador Horizontal",
+    "ru": "Магазин с горизонтальным стабилизатором",
+    "ja": "水平スタビライザーマガジン",
+    "ko": "수평 안정기 탄창",
+    "th": "แมกกาซีนปรับความเสถียรแนวนอน",
+    "zh-Hans": "水平稳定弹匣",
+    "zh-Hant": "水平穩定彈匣"
+   },
+   "effects": {
+    "en": [
+     "Reduced Horizontal Recoil"
+    ],
+    "fr": [
+     "Réduction de recul horizontal"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_MG_MagCounter",
+   "icon": null,
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/MachineGun/Magazine/Default/": {
+   "item": "I_MachineGun_Mod_MagazineDefault",
+   "name": {
+    "en": "Hi-Cap",
+    "fr": "Cap-max",
+    "de": "HoKa",
+    "es": "Altacap",
+    "pl": "Hi-Cap",
+    "pt-BR": "CACap",
+    "ru": "Магазин большой емкости",
+    "ja": "ハイキャップ",
+    "ko": "하이캡",
+    "th": "ไฮแคป",
+    "zh-Hans": "高容弹匣",
+    "zh-Hant": "高容彈匣"
+   },
+   "effects": {
+    "en": [
+     "Increased Magazine Capacity"
+    ],
+    "fr": [
+     "Capacité de chargeur améliorée"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_MG_MagDef",
+   "icon": "/assets/items/t_mag_default_icon-64.png",
+   "proof": "releve-direct"
+  },
+  "Weapons/Mods/MachineGun/Stock/Default/": {
+   "item": "I_MachineGun_Mod_StockDefault",
+   "name": {
+    "en": "Ergonomic Stock",
+    "fr": "Crosse ergonomique",
+    "de": "Ergonomischer Schaft",
+    "es": "Culata ergonómica",
+    "pl": "Kolba Ergonomiczna",
+    "pt-BR": "Coronha Ergonômica",
+    "ru": "Эргономичный приклад",
+    "ja": "エルゴノミックストック",
+    "ko": "인체공학 개머리판",
+    "th": "พานท้ายแบบเออร์โกโนมิก",
+    "zh-Hans": "人体工学枪托",
+    "zh-Hant": "人體工學槍托"
+   },
+   "effects": {
+    "en": [
+     "Reduced Weapon Sway"
+    ],
+    "fr": [
+     "Balancement réduit"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_MG_StockDef",
+   "icon": "/assets/items/t_sr_machinegunstockdeficon_1024x1024-64.png",
+   "proof": "releve-direct"
+  },
+  "Weapons/Mods/MachineGun/Stock/Recoil/": {
+   "item": "I_MachineGun_Mod_StockErgonomic",
+   "name": {
+    "en": "Rear Force Dampener",
+    "fr": "Compensateur arrière",
+    "de": "Rückstoßdämpfer",
+    "es": "Amortiguador de fuerza trasera",
+    "pl": "Tłumik Siły Tylnej",
+    "pt-BR": "Amortecedor de Força Traseira",
+    "ru": "Задний амортизатор",
+    "ja": "リアフォースダンパー",
+    "ko": "후방 충격 감쇠기",
+    "th": "ตัวลดแรงด้านหลัง",
+    "zh-Hans": "后坐力减震枪托",
+    "zh-Hant": "後座力減震槍托"
+   },
+   "effects": {
+    "en": [
+     "Spread Recovery Delay"
+    ],
+    "fr": [
+     "Délai de récupération de dispersion"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_MG_StockRecoil",
+   "icon": "/assets/items/t_sr_machinegunstockergoicon_1024x1024-64.png",
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/MachineGun/Stock/Stable/": {
+   "item": "I_MachineGun_Mod_StockFolding",
+   "name": {
+    "en": "Folding Stock",
+    "fr": "Crosse pliable",
+    "de": "Faltbarer Schaft",
+    "es": "Culata plegable",
+    "pl": "Składana Kolba",
+    "pt-BR": "Coronha Dobrável",
+    "ru": "Складной приклад",
+    "ja": "フォールディングストック",
+    "ko": "접이식 개머리판",
+    "th": "พานท้ายแบบพับ",
+    "zh-Hans": "折叠枪托",
+    "zh-Hant": "折疊槍托"
+   },
+   "effects": {
+    "en": [
+     "Reduced Deployment Time"
+    ],
+    "fr": [
+     "Temps de déploiement réduit"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_MG_StockStable",
+   "icon": "/assets/items/t_sr_machinegunstockfoldicon_1024x1024-64.png",
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Pistol/Front/Default/": {
+   "item": "I_Pistol_Mod_Front_Default",
+   "name": {
+    "en": "Pistol Mod Front - Default",
+    "fr": null
+   },
+   "effects": null,
+   "textKey": null,
+   "icon": "/assets/items/t_front_light_icon-64.png",
+   "proof": "releve-direct"
+  },
+  "Weapons/Mods/Pistol/Magazine/Default/": {
+   "item": "I_Pistol_Mod_Magazine_Default",
+   "name": {
+    "en": "Pistol Mod Magazine - Default",
+    "fr": null
+   },
+   "effects": null,
+   "textKey": null,
+   "icon": "/assets/items/t_front_light_icon-64.png",
+   "proof": "releve-direct"
+  },
+  "Weapons/Mods/Pistol/Sight/Default/": {
+   "item": "I_Pistol_Mod_Sight_Default",
+   "name": {
+    "en": "Pistol Mod Sight - Default",
+    "fr": null
+   },
+   "effects": null,
+   "textKey": null,
+   "icon": "/assets/items/t_front_light_icon-64.png",
+   "proof": "releve-direct"
+  },
+  "Weapons/Mods/Pistol/Stock/": {
+   "item": "I_Pistol_Mod_Stock_Default",
+   "name": {
+    "en": "Pistol Mod Stock - Default",
+    "fr": null
+   },
+   "effects": null,
+   "textKey": null,
+   "icon": "/assets/items/t_front_light_icon-64.png",
+   "proof": "releve-direct"
+  },
+  "Weapons/Mods/Rifle/Front/Front_BarrelExtension/": {
+   "item": "I_Rifle_Mod_Front_BarrelExtension",
+   "name": {
+    "en": "Long Barrel",
+    "fr": "Canon long",
+    "de": "Langer Lauf",
+    "es": "Cañón largo",
+    "pl": "Długa Lufa",
+    "pt-BR": "Cano Longo",
+    "ru": "Длинный ствол",
+    "ja": "ロングバレル",
+    "ko": "긴 총열",
+    "th": "กระบอกปืนยาว",
+    "zh-Hans": "长枪管",
+    "zh-Hant": "長槍管"
+   },
+   "effects": {
+    "en": [
+     "Lower Damage Falloff"
+    ],
+    "fr": [
+     "Diminution moindre des dégâts"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_Rifle_FrontBarExt",
+   "icon": "/assets/items/t_front_barrel_extension_icon-64.png",
+   "proof": "releve-direct"
+  },
+  "Weapons/Mods/Rifle/Front/Front_Heatsink/": {
+   "item": "I_Rifle_Mod_Front_Heatsink",
+   "name": {
+    "en": "Cooled Barrel",
+    "fr": "Canon à refroidissement",
+    "de": "Gekühlter Lauf",
+    "es": "Cañón refrigerado",
+    "pl": "Schładzana lufa",
+    "pt-BR": "Cano Refrigerado",
+    "ru": "Ствол с охлаждением",
+    "ja": "クードバレル",
+    "ko": "냉각 총열",
+    "th": "กระบอกปืนหล่อเย็น",
+    "zh-Hans": "冷却枪管",
+    "zh-Hant": "冷卻槍管"
+   },
+   "effects": {
+    "en": [
+     "Increased Rate of Fire"
+    ],
+    "fr": [
+     "Cadence de tir supérieure"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_Rifle_FrontHeatsink",
+   "icon": "/assets/items/t_front_heatsink_icon_new-64.png",
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Rifle/Front/Front_Light/": {
+   "item": "I_Rifle_Mod_Front_Light",
+   "name": {
+    "en": "Short Barrel",
+    "fr": "Canon court",
+    "de": "Kurzer Lauf",
+    "es": "Cañón corto",
+    "pl": "Krótka Lufa",
+    "pt-BR": "Cano Curto",
+    "ru": "Короткий ствол",
+    "ja": "ショートバレル",
+    "ko": "짧은 총열",
+    "th": "กระบอกปืนสั้น",
+    "zh-Hans": "短枪管",
+    "zh-Hant": "短槍管"
+   },
+   "effects": {
+    "en": [
+     "Reduced Deployment Time"
+    ],
+    "fr": [
+     "Temps de déploiement réduit"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_Rifle_FrontLight",
+   "icon": "/assets/items/t_front_light_icon-64.png",
+   "proof": "releve-direct"
+  },
+  "Weapons/Mods/Rifle/Magazine/Extended/": {
+   "item": "I_Rifle_Mod_MagazineExtended",
+   "name": {
+    "en": "Extended Magazine",
+    "fr": "Grand chargeur",
+    "de": "Erweitertes Magazin",
+    "es": "Cargador ampliado",
+    "pl": "Powiększony Magazynek",
+    "pt-BR": "Carregador Estendido",
+    "ru": "Увеличенный магазин",
+    "ja": "エクステンデッドマガジン",
+    "ko": "확장 탄창",
+    "th": "แมกกาซีนขนาดใหญ่",
+    "zh-Hans": "扩容弹匣",
+    "zh-Hant": "擴容彈匣"
+   },
+   "effects": {
+    "en": [
+     "Increased Magazine Capacity"
+    ],
+    "fr": [
+     "Capacité de chargeur améliorée"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_Rifle_MagExtended",
+   "icon": "/assets/items/t_mag_extended_icon-64.png",
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Rifle/Magazine/Light/": {
+   "item": "I_Rifle_Mod_MagazineLight",
+   "name": {
+    "en": "Light Magazine",
+    "fr": "Chargeur léger",
+    "de": "Leichtes Magazin",
+    "es": "Cargador ligero",
+    "pl": "Lekki Magazynek",
+    "pt-BR": "Carregador Leve",
+    "ru": "Облегченный магазин",
+    "ja": "ライトマガジン",
+    "ko": "경량 탄창",
+    "th": "แมกกาซีนแบบเบา",
+    "zh-Hans": "轻型弹匣",
+    "zh-Hant": "輕型彈匣"
+   },
+   "effects": {
+    "en": [
+     "Faster Reload"
+    ],
+    "fr": [
+     "Rechargement rapide"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_Rifle_MagLight",
+   "icon": "/assets/items/t_sr_invwt_rifflemagdeficon-64.png",
+   "proof": "releve-direct"
+  },
+  "Weapons/Mods/Rifle/Magazine/Piercing/": {
+   "item": "I_Rifle_Mod_MagazinePiercing",
+   "name": {
+    "en": "Piercing Magazine",
+    "fr": "Chargeur à transpercement",
+    "de": "Durchschlagmagazin",
+    "es": "Cargador de penetración",
+    "pl": "Magazynek penetrujący",
+    "pt-BR": "Carregador Perfurante",
+    "ru": "Пробивающий магазин",
+    "ja": "ピアシングマガジン",
+    "ko": "관통 탄창",
+    "th": "แมกกาซีนเจาะทะลวง",
+    "zh-Hans": "穿甲弹匣",
+    "zh-Hant": "穿甲彈匣"
+   },
+   "effects": {
+    "en": [
+     "Enemy Penetration"
+    ],
+    "fr": [
+     "Transpercement corporel"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_Rifle_MagPiercing",
+   "icon": "/assets/items/t_mag_quickfeed_icon-64.png",
+   "proof": "releve-direct"
+  },
+  "Weapons/Mods/Rifle/Sights/Sight_CQB/": {
+   "item": "I_Rifle_Mod_SightCQB",
+   "name": {
+    "en": "CCS Sight",
+    "fr": "Viseur CCS",
+    "de": "NK-Visier",
+    "es": "Mira CCS",
+    "pl": "Celownik CCS",
+    "pt-BR": "Mira CCS",
+    "ru": "Прицел CCS",
+    "ja": "CCSサイト",
+    "ko": "CCS 조준경",
+    "th": "ศูนย์เล็ง CCS",
+    "zh-Hans": "CCS瞄具",
+    "zh-Hant": "CCS 瞄具"
+   },
+   "effects": {
+    "en": [
+     "Advanced Sight"
+    ],
+    "fr": [
+     "Viseur avancé"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_Rifle_SightsCQB",
+   "icon": "/assets/items/t_sight_cqb_icon-64.png",
+   "proof": "releve-direct"
+  },
+  "Weapons/Mods/Rifle/Sights/Sight_Default/": {
+   "item": "I_Rifle_Mod_SightDefault",
+   "name": {
+    "en": "TH Sight Mk2",
+    "fr": "Viseur THS Mk 2",
+    "de": "AHV V2",
+    "es": "Mira THS Mk2",
+    "pl": "Holograficzny Celownik Mk2",
+    "pt-BR": "Mira TH Mk2",
+    "ru": "Прицел THS Mk2",
+    "ja": "トゥルー・ホロサイト Mk2",
+    "ko": "TH 조준경 Mk2",
+    "th": "TH Sight Mk2",
+    "zh-Hans": "Mk2真实全息瞄具",
+    "zh-Hant": "Mk2 真實全息瞄具"
+   },
+   "effects": {
+    "en": [
+     "Standard Sight"
+    ],
+    "fr": [
+     "Viseur standard"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_Rifle_SightsDef",
+   "icon": "/assets/items/t_sr_invwt_rifflesightdeficon-64.png",
+   "proof": "releve-direct"
+  },
+  "Weapons/Mods/Rifle/Sights/Sight_Magnifier/": {
+   "item": "I_Rifle_Mod_SightMagnifier",
+   "name": {
+    "en": "3x Optic",
+    "fr": "Viseur x3",
+    "de": "3x-Optik",
+    "es": "Óptica x3",
+    "pl": "Optyka 3x",
+    "pt-BR": "Mira x3",
+    "ru": "Прицел х3",
+    "ja": "3xオプティック",
+    "ko": "3x 광학 조준경",
+    "th": "เลนส์ขยาย 3 เท่า",
+    "zh-Hans": "3倍光学瞄具",
+    "zh-Hant": "3 倍光學瞄具"
+   },
+   "effects": {
+    "en": [
+     "Magnifying Sight"
+    ],
+    "fr": [
+     "Viseur télescopique"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_Rifle_SightsMagnifier",
+   "icon": "/assets/items/t_sight_magnifier_icon-64.png",
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Rifle/Stock/Light/": {
+   "item": "I_Rifle_Mod_StockLight",
+   "name": {
+    "en": "Lightweight Stock",
+    "fr": "Crosse allégée",
+    "de": "Leichter Schaft",
+    "es": "Culata ligera",
+    "pl": "Lekka Kolba",
+    "pt-BR": "Coronha Leve",
+    "ru": "Облегченный приклад",
+    "ja": "軽量ストック",
+    "ko": "경량 개머리판",
+    "th": "พานท้ายน้ำหนักเบา",
+    "zh-Hans": "轻量化枪托",
+    "zh-Hant": "輕量化槍托"
+   },
+   "effects": {
+    "en": [
+     "Movement Speed"
+    ],
+    "fr": [
+     "Vitesse de déplacement"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_Rifle_StockLight",
+   "icon": "/assets/items/t_stock_light_icon-64.png",
+   "proof": "releve-direct"
+  },
+  "Weapons/Mods/Rifle/Stock/Recoil/": {
+   "item": "I_Rifle_Mod_StockRecoil",
+   "name": {
+    "en": "Recoil Dampening Stock",
+    "fr": "Crosse à compensation",
+    "de": "Rückstoßreduzierender Schaft",
+    "es": "Culata de amortiguación de retroceso",
+    "pl": "Kolba Tłumiąca Odrzut",
+    "pt-BR": "Coronha de Amortecimento de Recuo",
+    "ru": "Приклад с амортизатором отдачи",
+    "ja": "軽減ダンピングストック",
+    "ko": "반동 감쇠 개머리판",
+    "th": "พานท้ายลดแรงดีดกลับ",
+    "zh-Hans": "后坐力减震枪托",
+    "zh-Hant": "後座力減震槍托"
+   },
+   "effects": {
+    "en": [
+     "Reduced Recoil"
+    ],
+    "fr": [
+     "Réduction de recul"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_Rifle_StockRecoil",
+   "icon": "/assets/items/t_stock_recoil_icon-64.png",
+   "proof": "releve-direct"
+  },
+  "Weapons/Mods/Rifle/Stock/Stable/": {
+   "item": "I_Rifle_Mod_StockStable",
+   "name": {
+    "en": "Gyro Stock",
+    "fr": "Crosse gyroscopique",
+    "de": "Gyro-Schaft",
+    "es": "Culata giroscópica",
+    "pl": "Żyro-kolba",
+    "pt-BR": "Coronha Giroscópica",
+    "ru": "Гироскопический приклад",
+    "ja": "ジャイロストック",
+    "ko": "자이로 개머리판",
+    "th": "พานท้ายแบบไจโร",
+    "zh-Hans": "陀螺仪枪托",
+    "zh-Hant": "陀螺儀槍托"
+   },
+   "effects": {
+    "en": [
+     "Reduced Weapon Sway"
+    ],
+    "fr": [
+     "Balancement réduit"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_Rifle_StockStable",
+   "icon": "/assets/items/t_sr_invwt_rifflestockdefstableicon_1024x1024-64.png",
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Shotgun/Barrel/Barrel_Extended/": {
+   "item": "I_Shotgun_Mod_Barrel_Extended",
+   "name": {
+    "en": "Range Mod",
+    "fr": "Mod de portée",
+    "de": "Reichweiten-Mod",
+    "es": "Modificación de alcance",
+    "pl": "Mod Zwiększający Zasięg",
+    "pt-BR": "Modificação de Alcance",
+    "ru": "Модуль дальности",
+    "ja": "レンジモッド",
+    "ko": "범위 개조 부품",
+    "th": "ตัวปรับระยะ",
+    "zh-Hans": "射程模块",
+    "zh-Hant": "射程模組"
+   },
+   "effects": {
+    "en": [
+     "Lower Damage Falloff"
+    ],
+    "fr": [
+     "Diminution moindre des dégâts"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_Shotgun_BarrelExtended",
+   "icon": "/assets/items/t_barrel_extended_icon-64.png",
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Shotgun/Barrel/Barrel_Piercing/": {
+   "item": "I_Shotgun_Mod_Barrel_Piercing",
+   "name": {
+    "en": "Piercing Barrel",
+    "fr": "Canon à transpercement",
+    "de": "Durchschlaglauf",
+    "es": "Cañón perforador",
+    "pl": "Lufa Penetrująca",
+    "pt-BR": "Cano Perfurante",
+    "ru": "Пробивающий ствол",
+    "ja": "ピアシングバレル",
+    "ko": "관통 총열",
+    "th": "กระบอกปืนเจาะทะลวง",
+    "zh-Hans": "穿甲枪管",
+    "zh-Hant": "穿甲槍管"
+   },
+   "effects": {
+    "en": [
+     "Enemy Penetration"
+    ],
+    "fr": [
+     "Transpercement corporel"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_Shotgun_BarrelPiercing",
+   "icon": "/assets/items/t_barrel_choke_extension_icon-64.png",
+   "proof": "releve-direct"
+  },
+  "Weapons/Mods/Shotgun/Barrel/Barrel_Short/": {
+   "item": "I_Shotgun_Mod_Barrel_Short",
+   "name": {
+    "en": "Short Barrel",
+    "fr": "Canon court",
+    "de": "Kurzer Lauf",
+    "es": "Cañón corto",
+    "pl": "Krótka Lufa",
+    "pt-BR": "Cano Curto",
+    "ru": "Короткий ствол",
+    "ja": "ショートバレル",
+    "ko": "짧은 총열",
+    "th": "กระบอกปืนสั้น",
+    "zh-Hans": "短枪管",
+    "zh-Hant": "短槍管"
+   },
+   "effects": {
+    "en": [
+     "Wider Pellet Spread"
+    ],
+    "fr": [
+     "Dispersion des plombs améliorée"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_Shotgun_BarrelShort",
+   "icon": null,
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Shotgun/Magazine/Assisted_loading/": {
+   "item": "I_Shotgun_Mod_MagazineAssisted_Loading",
+   "name": {
+    "en": "ALM Magazine",
+    "fr": "Chargeur ALM",
+    "de": "FLM-Magazin",
+    "es": "Cargador ALM",
+    "pl": "Magazynek ALM",
+    "pt-BR": "Carregador ALM",
+    "ru": "Магазин ALM",
+    "ja": "ALMマガジン",
+    "ko": "ALM 탄창",
+    "th": "แมกกาซีน ALM",
+    "zh-Hans": "ALM弹匣",
+    "zh-Hant": "ALM 彈匣"
+   },
+   "effects": {
+    "en": [
+     "Faster Reload"
+    ],
+    "fr": [
+     "Rechargement rapide"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_Shotgun_MagAssisted",
+   "icon": null,
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Shotgun/Magazine/Fastloading/": {
+   "item": "I_Shotgun_Mod_MagazineFastloading",
+   "name": {
+    "en": "Rapid Fire Mag",
+    "fr": "Chargeur à tir rapide",
+    "de": "Schnellfeuer-Magazin",
+    "es": "Cargador de fuego rápido",
+    "pl": "Szybkostrzelny Magazynek",
+    "pt-BR": "Carregador de Disparo Rápido",
+    "ru": "Скорострельный магазин",
+    "ja": "ラピッドファイヤーマガジン",
+    "ko": "속사 탄창",
+    "th": "แมกกาซีนยิงรัว",
+    "zh-Hans": "速射弹匣",
+    "zh-Hant": "速射彈匣"
+   },
+   "effects": {
+    "en": [
+     "Increased Fire Rate"
+    ],
+    "fr": [
+     "Cadence de tir supérieure"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_Shotgun_MagFast",
+   "icon": "/assets/items/t_mag_compact_icon-64.png",
+   "proof": "releve-direct"
+  },
+  "Weapons/Mods/Shotgun/Magazine/Shredder/": {
+   "item": "I_Shotgun_Mod_MagazineShredder",
+   "name": {
+    "en": "Shredder Ammo",
+    "fr": "Balles « Lacérateur »",
+    "de": "Schredder-Munition",
+    "es": "Munición Shredder",
+    "pl": "Amunicja Rozrywająca",
+    "pt-BR": "Munição da Trituradora",
+    "ru": "Боеприпасы «Шинковка»",
+    "ja": "シュレッダー弾薬",
+    "ko": "파쇄자 탄약",
+    "th": "กระสุนเชรดเดอร์",
+    "zh-Hans": "粉碎者弹药",
+    "zh-Hant": "粉碎者彈藥"
+   },
+   "effects": {
+    "en": [
+     "Increased Damage"
+    ],
+    "fr": [
+     "Augmentation des dégâts"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_Shotgun_MagShredder",
+   "icon": null,
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Shotgun/Stock/Default/": {
+   "item": "I_Shotgun_Mod_StockDefault",
+   "name": {
+    "en": "Standard Stock",
+    "fr": "Crosse standard",
+    "de": "Standard-Schaft",
+    "es": "Culata estándar",
+    "pl": "Standardowa Kolba",
+    "pt-BR": "Coronha Padrão",
+    "ru": "Стандартный приклад",
+    "ja": "スタンダードストック",
+    "ko": "표준 개머리판",
+    "th": "พานท้ายแบบมาตรฐาน",
+    "zh-Hans": "制式枪托",
+    "zh-Hant": "制式槍托"
+   },
+   "effects": {
+    "en": [
+     "Reduced Weapon Sway"
+    ],
+    "fr": [
+     "Balancement réduit"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_Shotgun_StockDef",
+   "icon": "/assets/items/t_stock_ergonomic_icon-64.png",
+   "proof": "releve-direct"
+  },
+  "Weapons/Mods/Shotgun/Stock/Reserve/": {
+   "item": "I_Shotgun_Mod_StockReserve",
+   "name": {
+    "en": "Ammo Reserve",
+    "fr": "Réserve de munitions",
+    "de": "Munitionsreserve",
+    "es": "Reserva de munición",
+    "pl": "Rezerwa Amunicji",
+    "pt-BR": "Reserva de Munição",
+    "ru": "Резервный боезапас",
+    "ja": "弾薬リザーブ",
+    "ko": "탄약 비축",
+    "th": "กล่องเก็บกระสุน",
+    "zh-Hans": "储弹枪托",
+    "zh-Hant": "儲彈槍托"
+   },
+   "effects": {
+    "en": [
+     "Increased Magazine Capacity"
+    ],
+    "fr": [
+     "Capacité de chargeur améliorée"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_Shotgun_StockReserve",
+   "icon": "/assets/items/t_shotgun_stock_recoil_icon-64.png",
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Shotgun/Stock/Runner/": {
+   "item": "I_Shotgun_Mod_StockRunner",
+   "name": {
+    "en": "Runner Stock",
+    "fr": "Crosse mobile",
+    "de": "Läuferschaft",
+    "es": "Culata de corredor",
+    "pl": "Kolba Biegowa",
+    "pt-BR": "Coronha Maratonista",
+    "ru": "Мобильный приклад",
+    "ja": "ランナーストック",
+    "ko": "러너 개머리판",
+    "th": "พานท้ายสำหรับวิ่งยิง",
+    "zh-Hans": "疾行枪托",
+    "zh-Hant": "疾行槍托"
+   },
+   "effects": {
+    "en": [
+     "Reduced Spread During Movement"
+    ],
+    "fr": [
+     "Dispersion réduite en mouvement"
+    ],
+    "proof": "jeu"
+   },
+   "textKey": "Mod_Shotgun_StockRunner",
+   "icon": "/assets/items/t_stock_runner_icon-64.png",
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Sniper/Front/Explosive/": {
+   "item": "I_Sniper_Mod_Front_Explosive",
+   "name": {
+    "en": "Explosive ammo",
+    "fr": "Explosive ammo",
+    "de": "Explosive ammo",
+    "es": "Explosive ammo",
+    "pl": "Explosive ammo",
+    "pt-BR": "Explosive ammo",
+    "ru": "Explosive ammo",
+    "ja": "Explosive ammo",
+    "ko": "Explosive ammo",
+    "th": "Explosive ammo",
+    "zh-Hans": "Explosive ammo",
+    "zh-Hant": "Explosive ammo"
+   },
+   "effects": {
+    "en": [
+     "Uses bullets that fragmentate upon impact hurting whatever finds itself close enough"
+    ],
+    "fr": [
+     "Balles à fragmentation"
+    ],
+    "proof": "traduction-projet"
+   },
+   "textKey": "Mod_Sniper_FrontExplosive",
+   "icon": null,
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Sniper/Front/Piercing/": {
+   "item": "I_Sniper_Mod_Front_Piercing",
+   "name": {
+    "en": "Piercing ammo",
+    "fr": "Piercing ammo",
+    "de": "Piercing ammo",
+    "es": "Piercing ammo",
+    "pl": "Piercing ammo",
+    "pt-BR": "Piercing ammo",
+    "ru": "Piercing ammo",
+    "ja": "Piercing ammo",
+    "ko": "Piercing ammo",
+    "th": "Piercing ammo",
+    "zh-Hans": "Piercing ammo",
+    "zh-Hant": "Piercing ammo"
+   },
+   "effects": {
+    "en": [
+     "Uses heavy bullets that can go through multiple targets at once"
+    ],
+    "fr": [
+     "Transpercement corporel"
+    ],
+    "proof": "traduction-projet"
+   },
+   "textKey": "Mod_Sniper_FrontPiercing",
+   "icon": null,
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Sniper/Front/SemiAuto/": {
+   "item": "I_Sniper_Mod_Front_SemiAuto",
+   "name": {
+    "en": "DMR Barrel",
+    "fr": "DMR Barrel",
+    "de": "DMR Barrel",
+    "es": "DMR Barrel",
+    "pl": "DMR Barrel",
+    "pt-BR": "DMR Barrel",
+    "ru": "DMR Barrel",
+    "ja": "DMR Barrel",
+    "ko": "DMR Barrel",
+    "th": "DMR Barrel",
+    "zh-Hans": "DMR Barrel",
+    "zh-Hant": "DMR Barrel"
+   },
+   "effects": {
+    "en": [
+     "Allows the user to shoot without the need to manually chamber each shot."
+    ],
+    "fr": [
+     "Tir semi-automatique"
+    ],
+    "proof": "traduction-projet"
+   },
+   "textKey": "Mod_Sniper_FrontSemiAuto",
+   "icon": null,
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Sniper/Magazine/Long/": {
+   "item": "I_Sniper_Mod_MagazineLong",
+   "name": {
+    "en": "Extended Magazine",
+    "fr": "Extended Magazine",
+    "de": "Extended Magazine",
+    "es": "Extended Magazine",
+    "pl": "Extended Magazine",
+    "pt-BR": "Extended Magazine",
+    "ru": "Extended Magazine",
+    "ja": "Extended Magazine",
+    "ko": "Extended Magazine",
+    "th": "Extended Magazine",
+    "zh-Hans": "Extended Magazine",
+    "zh-Hant": "Extended Magazine"
+   },
+   "effects": {
+    "en": [
+     "Holds more ammo in one box."
+    ],
+    "fr": [
+     "Capacité de chargeur améliorée"
+    ],
+    "proof": "traduction-projet"
+   },
+   "textKey": "Mod_Sniper_MagLong",
+   "icon": null,
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Sniper/Magazine/Medium/": {
+   "item": "I_Sniper_Mod_MagazineMedium",
+   "name": {
+    "en": "Standard Magazine",
+    "fr": "Standard Magazine",
+    "de": "Standard Magazine",
+    "es": "Standard Magazine",
+    "pl": "Standard Magazine",
+    "pt-BR": "Standard Magazine",
+    "ru": "Standard Magazine",
+    "ja": "Standard Magazine",
+    "ko": "Standard Magazine",
+    "th": "Standard Magazine",
+    "zh-Hans": "Standard Magazine",
+    "zh-Hant": "Standard Magazine"
+   },
+   "effects": {
+    "en": [
+     "Standard issue magazine."
+    ],
+    "fr": [
+     "Chargeur standard"
+    ],
+    "proof": "traduction-projet"
+   },
+   "textKey": "Mod_Sniper_MagMedium",
+   "icon": null,
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Sniper/Magazine/Singleshot/": {
+   "item": "I_Sniper_Mod_MagazineSingleshot",
+   "name": {
+    "en": "AP Chamber",
+    "fr": "AP Chamber",
+    "de": "AP Chamber",
+    "es": "AP Chamber",
+    "pl": "AP Chamber",
+    "pt-BR": "AP Chamber",
+    "ru": "AP Chamber",
+    "ja": "AP Chamber",
+    "ko": "AP Chamber",
+    "th": "AP Chamber",
+    "zh-Hans": "AP Chamber",
+    "zh-Hant": "AP Chamber"
+   },
+   "effects": null,
+   "textKey": "Mod_Sniper_MagSingleshot",
+   "icon": null,
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Sniper/Sight/Magnifier/": {
+   "item": "I_Sniper_Mod_SightMagnifier",
+   "name": {
+    "en": "3x Scope",
+    "fr": "3x Scope",
+    "de": "3x Scope",
+    "es": "3x Scope",
+    "pl": "3x Scope",
+    "pt-BR": "3x Scope",
+    "ru": "3x Scope",
+    "ja": "3x Scope",
+    "ko": "3x Scope",
+    "th": "3x Scope",
+    "zh-Hans": "3x Scope",
+    "zh-Hant": "3x Scope"
+   },
+   "effects": null,
+   "textKey": "Mod_Sniper_SightMagnifier",
+   "icon": null,
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Sniper/Sight/Scope/": {
+   "item": "I_Sniper_Mod_SightScope",
+   "name": {
+    "en": "6x Scope",
+    "fr": "6x Scope",
+    "de": "6x Scope",
+    "es": "6x Scope",
+    "pl": "6x Scope",
+    "pt-BR": "6x Scope",
+    "ru": "6x Scope",
+    "ja": "6x Scope",
+    "ko": "6x Scope",
+    "th": "6x Scope",
+    "zh-Hans": "6x Scope",
+    "zh-Hant": "6x Scope"
+   },
+   "effects": {
+    "en": [
+     "High magnification scope."
+    ],
+    "fr": [
+     "Lunette à fort grossissement"
+    ],
+    "proof": "traduction-projet"
+   },
+   "textKey": "Mod_Sniper_SightScope",
+   "icon": null,
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Sniper/Sight/Thermo/": {
+   "item": "I_Sniper_Mod_SightThermo",
+   "name": {
+    "en": "Thermovision Scope",
+    "fr": "Thermovision Scope",
+    "de": "Thermovision Scope",
+    "es": "Thermovision Scope",
+    "pl": "Thermovision Scope",
+    "pt-BR": "Thermovision Scope",
+    "ru": "Thermovision Scope",
+    "ja": "Thermovision Scope",
+    "ko": "Thermovision Scope",
+    "th": "Thermovision Scope",
+    "zh-Hans": "Thermovision Scope",
+    "zh-Hant": "Thermovision Scope"
+   },
+   "effects": {
+    "en": [
+     "Easier target aquisition through thermal scanning."
+    ],
+    "fr": [
+     "Repérage des cibles par imagerie thermique"
+    ],
+    "proof": "traduction-projet"
+   },
+   "textKey": "Mod_Sniper_SightThermo",
+   "icon": null,
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Sniper/Stock/Falloff/": {
+   "item": "I_Sniper_Mod_StockFalloff",
+   "name": {
+    "en": "ECS Stock",
+    "fr": "ECS Stock",
+    "de": "ECS Stock",
+    "es": "ECS Stock",
+    "pl": "ECS Stock",
+    "pt-BR": "ECS Stock",
+    "ru": "ECS Stock",
+    "ja": "ECS Stock",
+    "ko": "ECS Stock",
+    "th": "ECS Stock",
+    "zh-Hans": "ECS Stock",
+    "zh-Hant": "ECS Stock"
+   },
+   "effects": {
+    "en": [
+     "A device to increase projectile energy along its flight."
+    ],
+    "fr": [
+     "Diminution moindre des dégâts"
+    ],
+    "proof": "traduction-projet"
+   },
+   "textKey": "Mod_Sniper_StockFalloff",
+   "icon": null,
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Sniper/Stock/Spread/": {
+   "item": "I_Sniper_Mod_StockSpread",
+   "name": {
+    "en": "Custom Stock",
+    "fr": "Custom Stock",
+    "de": "Custom Stock",
+    "es": "Custom Stock",
+    "pl": "Custom Stock",
+    "pt-BR": "Custom Stock",
+    "ru": "Custom Stock",
+    "ja": "Custom Stock",
+    "ko": "Custom Stock",
+    "th": "Custom Stock",
+    "zh-Hans": "Custom Stock",
+    "zh-Hant": "Custom Stock"
+   },
+   "effects": {
+    "en": [
+     "A custom designed stock to allow better grip on the weapon during hip fire."
+    ],
+    "fr": [
+     "Meilleure tenue en tir à la hanche"
+    ],
+    "proof": "traduction-projet"
+   },
+   "textKey": "Mod_Sniper_StockSpread",
+   "icon": null,
+   "proof": "referentiel"
+  },
+  "Weapons/Mods/Sniper/Stock/Stable/": {
+   "item": "I_Sniper_Mod_StockStable",
+   "name": {
+    "en": "Stable Stock",
+    "fr": "Stable Stock",
+    "de": "Stable Stock",
+    "es": "Stable Stock",
+    "pl": "Stable Stock",
+    "pt-BR": "Stable Stock",
+    "ru": "Stable Stock",
+    "ja": "Stable Stock",
+    "ko": "Stable Stock",
+    "th": "Stable Stock",
+    "zh-Hans": "Stable Stock",
+    "zh-Hant": "Stable Stock"
+   },
+   "effects": {
+    "en": [
+     "A stock for lower scope sway."
+    ],
+    "fr": [
+     "Balancement réduit"
+    ],
+    "proof": "traduction-projet"
+   },
+   "textKey": "Mod_Sniper_StockStable",
+   "icon": null,
+   "proof": "referentiel"
+  }
+ }
+}

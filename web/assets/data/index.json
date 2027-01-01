@@ -1,0 +1,135 @@
+{
+ "version": 1,
+ "build": "27247824",
+ "gameVersion": "0.4.1",
+ "releveDate": "2026-12-14",
+ "sources": {
+  "releve": "Game engine dump (getall through Remote Control), build 27247824",
+  "textes": "Game.locres of the client (en, fr) and NSLOCTEXT texts of the dump",
+  "client": "Asset names I_* and ExporterItemsDataTable read in the client pakchunk0-Windows (read only)",
+  "icones": "web/assets/items/index.json (textures taken from the client)"
+ },
+ "counts": {
+  "items": 559,
+  "recipes": 480,
+  "buildings": 424,
+  "upgrades": 15,
+  "collections": 12,
+  "corporations": 6,
+  "corporationLevels": 77,
+  "reputationRows": 104
+ },
+ "files": {
+  "items.json": {
+   "key": "items",
+   "fields": [
+    "id",
+    "name",
+    "nameProof",
+    "description",
+    "folder",
+    "category",
+    "icon",
+    "iconProof",
+    "producedByRecipes",
+    "usedInRecipes",
+    "usedInBuildings",
+    "rewardedBy",
+    "reputationPoints",
+    "inClient"
+   ]
+  },
+  "recipes.json": {
+   "key": "recipes",
+   "fields": [
+    "id",
+    "name",
+    "output",
+    "inputs",
+    "level",
+    "corporation",
+    "unlockType",
+    "unlockRequirements",
+    "buildings",
+    "buildingsProof",
+    "craftingLoopDuration",
+    "craftingTimeProof",
+    "buildTime",
+    "isEarlyAccess",
+    "isBuildingUpgrade",
+    "devOnly",
+    "icon",
+    "path",
+    "runtime",
+    "reputationCorporation",
+    "kind",
+    "nameProof"
+   ]
+  },
+  "buildings.json": {
+   "key": "buildings",
+   "fields": [
+    "id",
+    "uniqueName",
+    "name",
+    "description",
+    "type",
+    "uiType",
+    "uiSubType",
+    "uiSortPriority",
+    "uiCorporation",
+    "corporation",
+    "corporationProof",
+    "tier",
+    "tierProof",
+    "cost",
+    "crafting",
+    "power",
+    "recipes",
+    "unlockedBy",
+    "upgradeRecipes",
+    "icon",
+    "path"
+   ]
+  },
+  "upgrades.json": {
+   "key": "upgrades",
+   "fields": [
+    "id",
+    "building",
+    "name",
+    "recipe",
+    "cost",
+    "inputs",
+    "tasks",
+    "unlockedBy",
+    "icon"
+   ]
+  },
+  "corporations.json": {
+   "key": "corporations",
+   "fields": [
+    "id",
+    "asset",
+    "textKey",
+    "name",
+    "description",
+    "logo",
+    "levels",
+    "reputationItems",
+    "reputationColumn",
+    "reputationItemsProof"
+   ],
+   "levelFields": [
+    "level",
+    "reputationRequired",
+    "buildings",
+    "items",
+    "upgrades",
+    "collections",
+    "features",
+    "inventorySlots"
+   ]
+  }
+ }
+}

@@ -1,0 +1,20 @@
+# Rupture Atlas with Docker Compose: docker compose up -d
+# Then open http://<server address>:8780/ and sign in with the Steam account set in ADMIN_STEAM_ID.
+services:
+  rupture-atlas:
+    image: ghcr.io/zar3leck/rupture-atlas:latest
+    container_name: rupture-atlas
+    restart: unless-stopped
+    stop_grace_period: 100s
+    environment:
+      # Required: SteamID64 (17 digits) of the main administrator, who sets up the server in the web interface.
+      ADMIN_STEAM_ID: ""
+      # Time zone of the log and of the interface, for example Europe/Paris.
+      TZ: ""
+    volumes:
+      - rupture-atlas-data:/home/steam/server-files
+    ports:
+      - "7777-7786:7777-7786/udp" # game: one port is used, 7777 unless another is chosen in the interface
+      - "8780:8780/tcp" # web interface. Another port: change the first number only
+volumes:
+  rupture-atlas-data:

@@ -1,0 +1,7 @@
+# Unix line endings everywhere (Linux image, Bash scripts); binary images kept as they are.
+* text=auto eol=lf
+*.sh text eol=lf
+Dockerfile text eol=lf
+*.png binary
+*.jpg binary
+*.webp binary

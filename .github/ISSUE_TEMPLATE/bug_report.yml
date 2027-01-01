@@ -1,0 +1,50 @@
+name: Bug report
+description: Something in Rupture Atlas does not work as described.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the report. Remove passwords, public IP addresses and player addresses from anything you paste.
+        Security problems go to the private report form, not here.
+  - type: input
+    id: version
+    attributes:
+      label: Rupture Atlas version
+      description: Shown in the first lines of the container log.
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Game build
+      description: Shown on the server page of the interface.
+      placeholder: "27247824"
+  - type: dropdown
+    id: method
+    attributes:
+      label: How do you run it?
+      options: [Unraid, Docker Compose, Docker CLI, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the map
+        2. ...
+  - type: textarea
+    id: log
+    attributes:
+      label: Log lines
+      description: The relevant lines of the container log, checked for private information.
+      render: text

@@ -1,0 +1,53 @@
+/* Page layout, loaded after style.css. The whole width of the
+   screen with narrow side margins, never a centred column on wide screens, and a
+   layout that fits every size and proportion (square, 1600 × 800, 16/9, 21/9,
+   2K, 4K, phones). Components keep their look in style.css; this file only
+   decides widths, columns and margins. */
+:root {
+  /* Enlargement of the page on large screens (set at the end of this file). Lengths in vw and vh are divided by it,
+     because they measure the screen and not the enlarged page. */
+  --z: 1;
+  /* Side margin: 10 px on a phone, about 1 % of the width, 24 px at most. */
+  --gap: clamp(10px, calc(1.1vw / var(--z, 1)), 24px);
+  /* Narrowest card of the server view, and of the administration grid. */
+  --card-min: clamp(290px, calc(17vw / var(--z, 1)), 420px);
+  --card-min-wide: clamp(420px, calc(28vw / var(--z, 1)), 760px);
+}
+
+/* No maximum width anywhere: the page uses the screen. */
+.grid, .foot-inner, #adm-restart { max-width: none }
+#view-server, #view-admin { padding: clamp(12px, calc(1.4vw / var(--z, 1)), 26px) var(--gap) clamp(16px, calc(1.6vw / var(--z, 1)), 30px) }
+.header { padding-left: var(--gap); padding-right: var(--gap) }
+.foot-inner { padding-left: var(--gap); padding-right: var(--gap) }
+
+/* As many columns as the width allows, none narrower than --card-min:
+   about 4 at 1366 px, 5 at 1920, 6 at 2560, 9 at 3840. */
+/* dense: a later card fills a hole left at the end of a row by a wide card. */
+.grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--card-min)), 1fr)); gap: clamp(10px, calc(.9vw / var(--z, 1)), 18px); grid-auto-flow: row dense }
+.grid.duo { grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--card-min-wide)), 1fr)) }
+.form { grid-template-columns: repeat(auto-fill, minmax(min(100%, clamp(300px, calc(20vw / var(--z, 1)), 420px)), 1fr)) }
+
+/* The map takes all the room left by the header and the footer; its side
+   panel grows a little on wide screens. */
+.panel { width: clamp(270px, calc(17vw / var(--z, 1)), 380px) }
+
+/* Large screens shown without scaling: the whole interface grows (texts, icons, spacing) so that it reads as on a
+   1920 × 1080 screen instead of shrinking to a corner. Height counts as much as width, so that a very wide but low
+   screen (5120 × 1440) does not lose its rows. The layout then works in a smaller page: 2560 × 1440 as 2226 × 1252,
+   3440 × 1440 as 2646 × 1108, 3840 × 1600 as 2648 × 1103, 3840 × 2160 as 2400 × 1350, 5120 × 2880 as 2560 × 1440. */
+@media (min-width: 2200px) and (min-height: 1100px) { :root { zoom: 1.15; --z: 1.15 } }
+@media (min-width: 2800px) and (min-height: 1200px) { :root { zoom: 1.3; --z: 1.3 } }
+@media (min-width: 3400px) and (min-height: 1500px) { :root { zoom: 1.45; --z: 1.45 } }
+@media (min-width: 3800px) and (min-height: 2000px) { :root { zoom: 1.6; --z: 1.6 } }
+@media (min-width: 5000px) and (min-height: 2600px) { :root { zoom: 2; --z: 2 } }
+
+/* Short but wide screens (1600 × 800, 21/9 laptops): tighter vertical rhythm. */
+@media (max-height: 820px) and (min-width: 1000px) {
+  #view-server, #view-admin { padding-top: 12px; padding-bottom: 14px }
+  .foot-inner { padding-top: 6px; padding-bottom: 8px }
+}
+
+/* Phones and narrow windows keep one column, as before. */
+@media (max-width: 760px) {
+  .grid, .grid.duo { grid-template-columns: minmax(0, 1fr) }
+}

@@ -1,0 +1,41 @@
+{
+ "version": 1,
+ "build": 27247824,
+ "source": "Level ChimeraMain, build 27247824 (read only): actors laid far from the island.",
+ "units": "cm; r: half width of the structure; land: flat ground beside it, outside every dangerous area of world-zones.json",
+ "structures": [
+  {
+   "id": "engine2",
+   "asset": "SM_TEMP_FE2_noAnim",
+   "x": -342600,
+   "y": -380810,
+   "r": 28600,
+   "land": [
+    -342600,
+    -338810
+   ]
+  },
+  {
+   "id": "pump",
+   "asset": "BP_HorizonForgottenEngine_WaterPump",
+   "x": 142518,
+   "y": 490140,
+   "r": 36600,
+   "land": [
+    124582,
+    494614
+   ]
+  },
+  {
+   "id": "tower",
+   "asset": "BP_FE_H_01_TEST1",
+   "x": -186179,
+   "y": -500867,
+   "r": 16000,
+   "land": [
+    -160198,
+    -485867
+   ]
+  }
+ ]
+}

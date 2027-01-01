@@ -1,0 +1,12 @@
+# Only what the image needs (whitelist).
+**
+!Dockerfile
+!VERSION
+!supervisor/
+!scripts/
+!server-module/
+!web/server/
+!web/public/
+!web/assets/
+!tests/
+!tools/

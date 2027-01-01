@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "build": "27247824",
+ "effects": [
+  {"id":"GE_NutriBlockCapsules","folder":"Food","group":"needs","seconds":1800,"raises":[],"tried":true,"icon":"/assets/effects/ge_nutriblockcapsules-64.png","item":"I_NutriBlockCapsules"},
+  {"id":"GE_CalorieStimShards","folder":"Food","group":"needs","seconds":2700,"raises":["calories"],"tried":true,"icon":"/assets/effects/ge_caloriestimshards-64.png","item":"I_CalorieStimShards"},
+  {"id":"GE_AquaStimShards","folder":"Food","group":"needs","seconds":2700,"raises":["hydration"],"tried":true,"icon":"/assets/effects/ge_aquastimshards-64.png","item":"I_AquaStimShards"},
+  {"id":"GE_RegenCapsules","folder":"Food","group":"body","seconds":600,"raises":[],"tried":true,"icon":"/assets/effects/ge_regencapsules-64.png","item":"I_RegenCapsules"},
+  {"id":"GE_Sulbon","folder":"Food","group":"body","seconds":1200,"raises":["health"],"tried":true,"icon":"/assets/effects/ge_sulbon-64.png","item":"I_Sulbon"},
+  {"id":"GE_SerpentSticks","folder":"Food","group":"body","seconds":2400,"raises":[],"tried":true,"icon":"/assets/effects/ge_serpentsticks-64.png","item":"I_SerpentSticks"},
+  {"id":"GE_EnergyStimShards","folder":"Food","group":"body","seconds":3600,"raises":["energy"],"tried":true,"icon":"/assets/effects/ge_energystimshards-64.png","item":"I_EnergyStimShards"},
+  {"id":"GE_PlayerImmuneToAIDamage","folder":"Status","group":"protect","seconds":null,"raises":[],"tried":true,"icon":null,"item":null,"name":"fxImmune","text":"fxImmuneText"},
+  {"id":"GE_AquaBlockCapsules","folder":"Food","group":"needs","seconds":3600,"raises":[],"tried":false,"icon":"/assets/effects/ge_aquablockcapsules-64.png","item":"I_AquaBlockCapsules"},
+  {"id":"GE_CalorieBlockCapsules","folder":"Food","group":"needs","seconds":3600,"raises":[],"tried":false,"icon":"/assets/effects/ge_calorieblockcapsules-64.png","item":"I_CalorieBlockCapsules"},
+  {"id":"GE_NutriStimShards","folder":"Food","group":"needs","seconds":2400,"raises":["calories","hydration"],"tried":false,"icon":"/assets/effects/ge_nutristimshards-64.png","item":"I_NutriStimShards"},
+  {"id":"GE_RefinedVulpirEgg","folder":"Food","group":"body","seconds":300,"raises":["health"],"tried":false,"icon":"/assets/effects/ge_refinedvulpiregg-64.png","item":"I_RefinedVulpirEgg","text":"fxHealthText"},
+  {"id":"GE_ProcessedCoralionEgg","folder":"Food","group":"body","seconds":300,"raises":["energy"],"tried":false,"icon":"/assets/effects/ge_processedcoralionegg-64.png","item":"I_ProcessedCoralionEgg","textOf":"I_EnergyStimShards"},
+  {"id":"GE_EnergyBoostCapsules","folder":"Food","group":"body","seconds":1800,"raises":[],"tried":false,"icon":"/assets/effects/ge_energyboostcapsules-64.png","item":"I_EnergyBoostCapsules"},
+  {"id":"GE_EnergyBoostChew","folder":"Food","group":"body","seconds":1800,"raises":[],"tried":false,"icon":"/assets/effects/ge_energyboostchew-64.png","item":"I_EnergyBoostChew"},
+  {"id":"GE_SerpentRoot","folder":"Food","group":"body","seconds":900,"raises":[],"tried":false,"icon":"/assets/effects/ge_serpentroot-64.png","item":"I_SerpentRoot"},
+  {"id":"GE_SupporterSurvivalPack","folder":"Food","group":"body","seconds":3600,"raises":[],"tried":false,"icon":"/assets/effects/ge_supportersurvivalpack-64.png","item":"I_SupporterSurvivalPackage"},
+  {"id":"GE_ClearCapsules","folder":"Food","group":"resist","seconds":1800,"raises":[],"tried":false,"icon":"/assets/effects/ge_clearcapsules-64.png","item":"I_ClearCapsules"},
+  {"id":"GE_CorrosionResPlasm","folder":"Food","group":"resist","seconds":600,"raises":["corrosion"],"tried":false,"icon":"/assets/effects/ge_corrosionresplasm-64.png","item":"I_CorrosionResPlasm"},
+  {"id":"GE_DrainResPlasm","folder":"Food","group":"resist","seconds":600,"raises":["drain"],"tried":false,"icon":"/assets/effects/ge_drainresplasm-64.png","item":"I_DrainResPlasm"},
+  {"id":"GE_InfectionResPlasm","folder":"Food","group":"resist","seconds":600,"raises":["infection"],"tried":false,"icon":"/assets/effects/ge_infectionresplasm-64.png","item":"I_InfectionResPlasm"},
+  {"id":"GE_TermoResPlasm","folder":"Food","group":"resist","seconds":600,"raises":["heat"],"tried":false,"icon":"/assets/effects/ge_termoresplasm-64.png","item":"I_TermoResPlasm"}
+ ]
+}

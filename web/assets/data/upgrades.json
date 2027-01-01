@@ -1,0 +1,1292 @@
+{
+ "version": 1,
+ "build": "27247824",
+ "gameVersion": "0.4.1",
+ "upgrades": [
+  {
+   "id": "BR_CoolerActive",
+   "building": "BD_CoolerActive",
+   "name": {
+    "en": "Base Core Amplifier v.2",
+    "fr": "Amplificateur de tour de base v2",
+    "de": "Basiskern-Verstärker V. 2",
+    "es": "Amplificador del núcleo de la base v. 2",
+    "pl": "Wzmacniacz Rdzenia Bazy v.2",
+    "pt-BR": "Amplificador do Núcleo da Base v.2",
+    "ru": "Усилитель центров базы вер.2",
+    "ja": "ベースコアアンプ v.1",
+    "ko": "기지 코어 증폭기 v.1",
+    "th": "ตัวขยายแกนฐานเวอร์ชัน 2",
+    "zh-Hans": "基地核心增幅器 v.2",
+    "zh-Hant": "基地核心增幅器 v.2"
+   },
+   "recipe": "CR_CoolerActive",
+   "cost": [
+    {
+     "item": "I_QuartzOre",
+     "amount": 120
+    },
+    {
+     "item": "I_FireWaveOre",
+     "amount": 50
+    },
+    {
+     "item": "I_DataPoint",
+     "amount": 10000
+    }
+   ],
+   "inputs": [],
+   "tasks": [
+    {
+     "id": "5DF422F64F2ABF7152C8A593F190056C",
+     "text": {
+      "en": "Mine Meteorite Hearts",
+      "fr": "Obtenez des noyaux de météorite",
+      "de": "Baue Meteoritenherzen ab",
+      "es": "Extrae corazones de meteorito.",
+      "pl": "Wydobądź Serca Meteorytu",
+      "pt-BR": "Minere Corações de Meteoro",
+      "ru": "Добудьте ископаемые из ядер метеоритов",
+      "ja": "メテオハートを採掘する",
+      "ko": "운석 심장 채굴",
+      "th": "ขุดแกนกลางอุกกาบาต",
+      "zh-Hans": "开采陨石核心",
+      "zh-Hant": "開採隕石核心"
+     },
+     "context": "OnPickupViaHarvester",
+     "contextValue": "MeteorCore",
+     "contextNumber": 25
+    },
+    {
+     "id": "F029E7E9459E49A38CF3FBAE5A94EC12",
+     "text": {
+      "en": "Have a Base Core upgraded to Level 4 or higher",
+      "fr": "Ayez une tour de base améliorée au niveau 4 ou supérieur",
+      "de": "Besitze einen Basiskern, der auf Stufe 4 oder höher verbessert wurde",
+      "es": "Mejora un núcleo de la base a nivel 4 o superior.",
+      "pl": "Ulepsz Rdzeń Bazy do poziomu 4 lub wyższego",
+      "pt-BR": "Melhore um Núcleo da Base para o nível 4 ou acima",
+      "ru": "Требуется центр базы 4-го уровня или выше",
+      "ja": "ベースコアをレベル4以上にアップグレードする",
+      "ko": "기지 코어를 레벨 4 이상으로 업그레이드",
+      "th": "อัปเกรดแกนฐานเป็นระดับ 4 ขึ้นไป",
+      "zh-Hans": "将任意基地核心升级至4级或更高等级",
+      "zh-Hant": "將任一基地核心升級至4級或以上"
+     },
+     "context": "OnHave",
+     "contextValue": "BaseCore_4",
+     "contextNumber": 1
+    },
+    {
+     "id": "F0FCF7D04A922E60BB645D86604C86DD",
+     "text": {
+      "en": "Spent Cooling Capacity of a Base Core",
+      "fr": "Capacité de refroidissement utilisée (tour de base)",
+      "de": "Verbrauchte Kühlkapazität eines Basiskerns",
+      "es": "Capacidad de refrigeración gastada de un núcleo de la base",
+      "pl": "Zużyj Pojemność Cieplną Rdzenia Bazy",
+      "pt-BR": "Consuma a Capacidade de Resfriamento do Núcleo da Base",
+      "ru": "Расход охлаждающей способности центра базы",
+      "ja": "ベースコアで消費された冷却容量",
+      "ko": "기지 코어의 냉각 용량 소진",
+      "th": "ใช้ความจุการระบายความร้อนของแกนฐาน",
+      "zh-Hans": "占用基地核心冷却负载",
+      "zh-Hant": "占用基地核心冷卻負載"
+     },
+     "context": "OnHaveBaseCoreCapacity",
+     "contextValue": "Used",
+     "contextNumber": 1500
+    }
+   ],
+   "unlockedBy": [
+    {
+     "corporation": "MoonCorporation",
+     "level": 8
+    }
+   ],
+   "icon": "/assets/items/t_cooleractive_icon-64.png"
+  },
+  {
+   "id": "BR_CrafterTier2",
+   "building": "BD_CrafterTier2",
+   "name": {
+    "en": "Fabricator v.2",
+    "fr": "Façonneur v2",
+    "de": "Fabrikator V. 2",
+    "es": "Fabricador v. 2",
+    "pl": "Fabrykator v.2",
+    "pt-BR": "Fabricadora v.2",
+    "ru": "Фабрикатор вер.2",
+    "ja": "ファブリケーターv.2",
+    "ko": "제조기 v.2",
+    "th": "เครื่องประดิษฐ์รุ่นที่ 2",
+    "zh-Hans": "制造厂 v.2",
+    "zh-Hant": "製造廠 v.2"
+   },
+   "recipe": "CR_CrafterTier2",
+   "cost": [
+    {
+     "item": "I_QuartzOre",
+     "amount": 50
+    },
+    {
+     "item": "I_FireWaveOre",
+     "amount": 20
+    },
+    {
+     "item": "I_DataPoint",
+     "amount": 2500
+    }
+   ],
+   "inputs": [],
+   "tasks": [
+    {
+     "id": "B609B98B420597EDA997599846113A5A",
+     "text": {
+      "en": "Build Fabricators",
+      "fr": "Construisez des façonneurs",
+      "de": "Errichte Fabrikatoren",
+      "es": "Construye fabricadores.",
+      "pl": "Zbuduj Fabrykatory",
+      "pt-BR": "Construa Fabricadoras",
+      "ru": "Постройте фабрикаторы",
+      "ja": "ファブリケーターを建設する",
+      "ko": "제조기 건설",
+      "th": "สร้างเครื่องผลิต",
+      "zh-Hans": "建造制造厂",
+      "zh-Hant": "建造製造廠"
+     },
+     "context": "OnHave",
+     "contextValue": "Crafter",
+     "contextNumber": 25
+    },
+    {
+     "id": "718FBB8D4C9BB3483B7CD9B874215683",
+     "text": {
+      "en": "Unlock all Fabricator recipes",
+      "fr": "Déverrouillez tous les schémas du façonneur",
+      "de": "Schalte alle Fabrikator-Anleitungen frei",
+      "es": "Desbloquea todas las recetas del fabricador.",
+      "pl": "Odblokuj wszystkie przepisy dla Fabrykatora",
+      "pt-BR": "Desbloqueie todas as fórmulas da Fabricadora",
+      "ru": "Откройте все рецепты фабрикатора",
+      "ja": "すべてのファブリケーターレシピをアンロックする",
+      "ko": "모든 제조기 제조법 잠금 해제",
+      "th": "ปลดล็อกสูตรเครื่องผลิตทั้งหมด",
+      "zh-Hans": "解锁所有制造厂配方",
+      "zh-Hant": "解鎖所有製造廠配方"
+     },
+     "context": "OnAllRecipesUnlocked",
+     "contextValue": "Crafter",
+     "contextNumber": 1
+    }
+   ],
+   "unlockedBy": [
+    {
+     "corporation": "SelenianCorporation",
+     "level": 4
+    }
+   ],
+   "icon": "/assets/items/t_craftert2_icon-64.png"
+  },
+  {
+   "id": "BR_ExporterTier2",
+   "building": "BD_ExporterTier2",
+   "name": {
+    "en": "Orbital Cargo Launcher v.2",
+    "fr": "Table de lancement orbital v2",
+    "de": "Orbitaler Frachttransporter V. 2",
+    "es": "Lanzador orbital de mercancías v. 2",
+    "pl": "Wyrzutnia Ładunków Orbitalnych v.2",
+    "pt-BR": "Lançador Orbital de Carga v.2",
+    "ru": "Орбитальный грузомет вер.2",
+    "ja": "軌道貨物発射装置v.2",
+    "ko": "궤도 화물 발사기 v.2",
+    "th": "แท่นยิงสินค้าสู่วงโคจรรุ่นที่ 2",
+    "zh-Hans": "轨道货运发射器 v.2",
+    "zh-Hant": "軌道貨運發射器 v.2"
+   },
+   "recipe": "CR_ExporterTier2",
+   "cost": [
+    {
+     "item": "I_QuartzOre",
+     "amount": 30
+    },
+    {
+     "item": "I_FireWaveOre",
+     "amount": 20
+    },
+    {
+     "item": "I_DataPoint",
+     "amount": 700
+    }
+   ],
+   "inputs": [],
+   "tasks": [
+    {
+     "id": "920FA2F34FA916399DF1F1B9B66C92C8",
+     "text": {
+      "en": "Build Orbital Cargo Launchers",
+      "fr": "Construisez des tables de lancement orbital",
+      "de": "Errichte Orbitale Frachttransporter",
+      "es": "Construye lanzadores orbitales de mercancías.",
+      "pl": "Zbuduj Wyrzutnie Ładunków Orbitalnych",
+      "pt-BR": "Construa Lançadores Orbitais de Carga",
+      "ru": "Постройте орбитальные грузометы",
+      "ja": "軌道貨物発射装置を建設する",
+      "ko": "궤도 화물 발사기 건설",
+      "th": "สร้างแท่นยิงสินค้าสู่วงโคจร",
+      "zh-Hans": "建造轨道货运发射器",
+      "zh-Hant": "建造軌道貨運發射器"
+     },
+     "context": "OnHave",
+     "contextValue": "BasicExporter",
+     "contextNumber": 20
+    },
+    {
+     "id": "84931D0448B68027515777BD04300F14",
+     "text": {
+      "en": "Total Power consumed by buildings",
+      "fr": "Total d’électricité consommée par les bâtiments",
+      "de": "Insgesamt von Konstruktionen verbrauchter Strom",
+      "es": "Energía total consumida por los edificios",
+      "pl": "Łączna Moc zużyta przez Budynki",
+      "pt-BR": "Energia total consumida por estruturas",
+      "ru": "Общее количество энергии, потребляемой конструкциями",
+      "ja": "建物で消費された総電力",
+      "ko": "건축물에서 사용하는 총 전력",
+      "th": "พลังงานทั้งหมดที่สิ่งปลูกสร้างใช้",
+      "zh-Hans": "建筑总能耗",
+      "zh-Hant": "建築總耗能"
+     },
+     "context": "OnHave",
+     "contextValue": "ElectricityConsumed",
+     "contextNumber": 450
+    }
+   ],
+   "unlockedBy": [
+    {
+     "corporation": "GriffithsCorporation",
+     "level": 3
+    }
+   ],
+   "icon": "/assets/items/t_exportertier2_icon-64.png"
+  },
+  {
+   "id": "BR_FactoryTier2",
+   "building": "BD_FactoryTier2",
+   "name": {
+    "en": "Constructorizer v.2",
+    "fr": "Constructeur v2",
+    "de": "Konstruktisator V. 2",
+    "es": "Constructorizador v. 2",
+    "pl": "Konstruktor v.2",
+    "pt-BR": "Construtorizador v.2",
+    "ru": "Конструктор вер.2",
+    "ja": "コンストラクタライザーv.2",
+    "ko": "생성기 v.2",
+    "th": "เครื่องประกอบสร้างรุ่นที่ 2",
+    "zh-Hans": "加工厂 v.2",
+    "zh-Hant": "加工廠 v.2"
+   },
+   "recipe": "CR_FactoryTier2",
+   "cost": [
+    {
+     "item": "I_QuartzOre",
+     "amount": 140
+    },
+    {
+     "item": "I_FireWaveOre",
+     "amount": 60
+    },
+    {
+     "item": "I_DataPoint",
+     "amount": 12000
+    }
+   ],
+   "inputs": [],
+   "tasks": [
+    {
+     "id": "829F3CB345916E93C09DD59B44B0670F",
+     "text": {
+      "en": "Have a Base Core upgraded to Level 5 or higher",
+      "fr": "Ayez une tour de base améliorée au niveau 5 ou supérieur",
+      "de": "Besitze einen Basiskern, der auf Stufe 5 oder höher verbessert wurde",
+      "es": "Mejora un núcleo de la base a nivel 5 o superior.",
+      "pl": "Ulepsz Rdzeń Bazy do poziomu 5 lub wyższego",
+      "pt-BR": "Melhore um Núcleo da Base para o nível 5 ou acima",
+      "ru": "Требуется центр базы 5-го уровня или выше",
+      "ja": "ベースコアをレベル5以上にアップグレードする",
+      "ko": "기지 코어를 레벨 5 이상으로 업그레이드",
+      "th": "อัปเกรดแกนฐานเป็นระดับ 5 ขึ้นไป",
+      "zh-Hans": "将任意基地核心升级至5级或更高等级",
+      "zh-Hant": "將任一基地核心升級至5級或以上"
+     },
+     "context": "OnHave",
+     "contextValue": "BaseCore_5",
+     "contextNumber": 1
+    },
+    {
+     "id": "6E1578264071F66063C547A1B8D391E4",
+     "text": {
+      "en": "Unlock all Constructorizer recipes",
+      "fr": "Déverrouillez tous les schémas du constructeur",
+      "de": "Schalte alle Konstruktisator-Anleitungen frei",
+      "es": "Desbloquea todas las recetas del constructorizador.",
+      "pl": "Odblokuj wszystkie przepisy dla Konstruktora",
+      "pt-BR": "Desbloqueie todas as fórmulas do Construtorizador",
+      "ru": "Откройте все рецепты конструктора",
+      "ja": "すべてのコンストラクタライザーレシピをアンロックする",
+      "ko": "모든 생성기 제조법 잠금 해제",
+      "th": "ปลดล็อกเครื่องประกอบสร้างทั้งหมด",
+      "zh-Hans": "解锁所有加工厂配方",
+      "zh-Hant": "解鎖所有加工廠配方"
+     },
+     "context": "OnAllRecipesUnlocked",
+     "contextValue": "Factory",
+     "contextNumber": 1
+    },
+    {
+     "id": "AC1F4A8C4C5C7851DBAAC7B42884859C",
+     "text": {
+      "en": "Total Power available in grid",
+      "fr": "Total d’électricité disponible",
+      "de": "Insgesamt verfügbarer Strom im Stromnetz",
+      "es": "Energía total disponible en la red",
+      "pl": "Łączna Moc dostępna w połączeniu",
+      "pt-BR": "Energia total disponível na rede",
+      "ru": "Общее количество доступной энергии в сети",
+      "ja": "グリッド内で使用可能な総電力",
+      "ko": "사용 가능한 그리드 내 총 전력",
+      "th": "พลังงานทั้งหมดที่มีในพื้นที่",
+      "zh-Hans": "电网总可用功率",
+      "zh-Hant": "電網總可用功率"
+     },
+     "context": "OnHave",
+     "contextValue": "ElectricityProduced",
+     "contextNumber": 30000
+    }
+   ],
+   "unlockedBy": [
+    {
+     "corporation": "SelenianCorporation",
+     "level": 12
+    }
+   ],
+   "icon": "/assets/items/t_factorytier2_icon-64.png"
+  },
+  {
+   "id": "BR_FurnanceTier2",
+   "building": "BD_FurnaceTier2",
+   "name": {
+    "en": "Furnace v.2",
+    "fr": "Fourneau v2",
+    "de": "Schmelzhütte V. 2",
+    "es": "Horno v. 2",
+    "pl": "Piec v.2",
+    "pt-BR": "Fornalha v.2",
+    "ru": "Печь вер.2",
+    "ja": "ファーネスv.2",
+    "ko": "용광로 v.2",
+    "th": "เตาหลอมรุ่นที่ 2",
+    "zh-Hans": "熔炉 v.2",
+    "zh-Hant": "熔爐 v.2"
+   },
+   "recipe": "CR_FurnanceTier2",
+   "cost": [
+    {
+     "item": "I_QuartzOre",
+     "amount": 80
+    },
+    {
+     "item": "I_FireWaveOre",
+     "amount": 20
+    },
+    {
+     "item": "I_DataPoint",
+     "amount": 4000
+    }
+   ],
+   "inputs": [],
+   "tasks": [
+    {
+     "id": "F51314B94C14DDE0F0827D9F04B1E45C",
+     "text": {
+      "en": "Build Furnaces",
+      "fr": "Construisez des fourneaux",
+      "de": "Errichte Schmelzöfen.",
+      "es": "Construye hornos",
+      "pl": "Zbuduj Piece",
+      "pt-BR": "Construa Fornalhas",
+      "ru": "Постройте печи",
+      "ja": "ファーネスを建設する",
+      "ko": "용광로 건설",
+      "th": "สร้างเตาหลอม",
+      "zh-Hans": "建造熔炉",
+      "zh-Hant": "建造熔爐"
+     },
+     "context": "OnHave",
+     "contextValue": "Furnace",
+     "contextNumber": 30
+    },
+    {
+     "id": "459BD3A04902120D17CECFBB25A76A96",
+     "text": {
+      "en": "Unlock all Furnace recipes",
+      "fr": "Déverrouillez tous les schémas du fourneau",
+      "de": "Schalte alle Schmelzofen-Anleitungen frei",
+      "es": "Desbloquea todas las recetas del horno.",
+      "pl": "Odblokuj wszystkie przepisy dla Pieca",
+      "pt-BR": "Desbloqueie todas as fórmulas da Fornalha",
+      "ru": "Откройте все рецепты печи",
+      "ja": "すべてのファーネスレシピをアンロックする",
+      "ko": "모든 용광로 제조법 잠금 해제",
+      "th": "ปลดล็อกสูตรเตาหลอมทั้งหมด",
+      "zh-Hans": "解锁所有熔炉配方",
+      "zh-Hant": "解鎖所有熔爐配方"
+     },
+     "context": "OnAllRecipesUnlocked",
+     "contextValue": "Furnace",
+     "contextNumber": 1
+    }
+   ],
+   "unlockedBy": [
+    {
+     "corporation": "SelenianCorporation",
+     "level": 6
+    }
+   ],
+   "icon": "/assets/items/t_furnacetier2_icon-64.png"
+  },
+  {
+   "id": "BR_HabitatBig",
+   "building": "BD_HabitatBig",
+   "name": {
+    "en": "Large Habitat",
+    "fr": "Habitat étendu",
+    "de": "Großer Wohnkomplex",
+    "es": "Hábitat grande",
+    "pl": "Duży Habitat",
+    "pt-BR": "Habitat Grande",
+    "ru": "Большой жилой модуль",
+    "ja": "大型居住地",
+    "ko": "대형 주거지",
+    "th": "ที่พักขนาดใหญ่",
+    "zh-Hans": "大型居住舱",
+    "zh-Hant": "大型居住艙"
+   },
+   "recipe": "CR_HabitatBig",
+   "cost": [
+    {
+     "item": "I_QuartzOre",
+     "amount": 10
+    },
+    {
+     "item": "I_FireWaveOre",
+     "amount": 5
+    },
+    {
+     "item": "I_DataPoint",
+     "amount": 800
+    }
+   ],
+   "inputs": [],
+   "tasks": [
+    {
+     "id": "2E49D39E42E1C365437E48B4B2B699B2",
+     "text": {
+      "en": "Build Viewports",
+      "fr": "Construisez des baies vitrées",
+      "de": "Errichte Sichtfenster.",
+      "es": "Construye portillos",
+      "pl": "Zbuduj Wizjery",
+      "pt-BR": "Construa Visores",
+      "ru": "Создайте иллюминаторы",
+      "ja": "ビューポートを建設する",
+      "ko": "전망창 건설",
+      "th": "สร้างช่องสำหรับสังเกตการณ์",
+      "zh-Hans": "建造观察窗",
+      "zh-Hant": "建造觀察窗"
+     },
+     "context": "OnHave",
+     "contextValue": "Viewport",
+     "contextNumber": 4
+    },
+    {
+     "id": "FE54E7EF4F7871B43149B9B71AE9560A",
+     "text": {
+      "en": "Build Habitats",
+      "fr": "Construisez des habitats",
+      "de": "Errichte Wohnkomplexe.",
+      "es": "Construye hábitats",
+      "pl": "Zbuduj Habitaty",
+      "pt-BR": "Construa Habitats",
+      "ru": "Постройте жилые модули",
+      "ja": "居住地を建設する",
+      "ko": "주거지 건설",
+      "th": "สร้างที่พัก",
+      "zh-Hans": "建造居住舱",
+      "zh-Hant": "建造居住艙"
+     },
+     "context": "OnHave",
+     "contextValue": "Habitat",
+     "contextNumber": 3
+    },
+    {
+     "id": "7D2FD90943ADFA04992667BEDCC0B474",
+     "text": {
+      "en": "Build Vertical Connectors",
+      "fr": "Construisez des connecteurs verticaux",
+      "de": "Errichte vertikale Verbindungen.",
+      "es": "Construye conectores verticales",
+      "pl": "Zbuduj Łączniki Pionowe",
+      "pt-BR": "Construa Conectores Verticais",
+      "ru": "Постройте вертикальные коннекторы",
+      "ja": "垂直コネクターを建設する",
+      "ko": "수직 연결 장치 건설",
+      "th": "สร้างจุดเชื่อมต่อแนวตั้ง",
+      "zh-Hans": "建造纵向连接舱",
+      "zh-Hant": "建造縱向連接艙"
+     },
+     "context": "OnHave",
+     "contextValue": "VerticalBridge",
+     "contextNumber": 1
+    },
+    {
+     "id": "C2A4EF034F440556B33DA6A30C6D9707",
+     "text": {
+      "en": "Build Horizontal Connectors",
+      "fr": "Construisez des connecteurs horizontaux",
+      "de": "Errichte horizontale Verbindungen.",
+      "es": "Construye conectores horizontales",
+      "pl": "Zbuduj Łączniki Poziome",
+      "pt-BR": "Construa Conectores Horizontais",
+      "ru": "Постройте горизонтальные коннекторы",
+      "ja": "水平コネクターを建設する",
+      "ko": "수평 연결 장치 건설",
+      "th": "สร้างจุดเชื่อมต่อแนวนอน",
+      "zh-Hans": "建造横向连接舱",
+      "zh-Hant": "建造橫向連接艙"
+     },
+     "context": "OnHave",
+     "contextValue": "HorizontalBridge",
+     "contextNumber": 1
+    }
+   ],
+   "unlockedBy": [
+    {
+     "corporation": "SelenianCorporation",
+     "level": 2
+    }
+   ],
+   "icon": "/assets/items/t_habitatbig_icon-64.png"
+  },
+  {
+   "id": "BR_MechanicalDrillTier2",
+   "building": "BD_MechanicalDrillTier2",
+   "name": {
+    "en": "Ore Excavator v.2",
+    "fr": "Extracteur de minerai v2",
+    "de": "Erzschürfer V. 2",
+    "es": "Extractora de minerales v. 2",
+    "pl": "Wydrążacz Złóż v.2",
+    "pt-BR": "Escavador de Minério v.2",
+    "ru": "Рудный извлекатель вер.2",
+    "ja": "鉱石掘削機v.2",
+    "ko": "광석 굴착기 v.2",
+    "th": "เครื่องขุดแร่รุ่นที่ 2",
+    "zh-Hans": "采矿挖掘机 v.2",
+    "zh-Hant": "採礦挖掘機 v.2"
+   },
+   "recipe": "CR_MechanicalDrillTier2",
+   "cost": [
+    {
+     "item": "I_QuartzOre",
+     "amount": 100
+    },
+    {
+     "item": "I_FireWaveOre",
+     "amount": 35
+    },
+    {
+     "item": "I_DataPoint",
+     "amount": 7000
+    }
+   ],
+   "inputs": [],
+   "tasks": [
+    {
+     "id": "84FE931246821C614DF20185FDB19C80",
+     "text": {
+      "en": "Have a Base Core upgraded to Level 3 or higher",
+      "fr": "Ayez une tour de base améliorée au niveau 3 ou supérieur",
+      "de": "Besitze einen Basiskern, der auf Stufe 3 oder höher verbessert wurde",
+      "es": "Mejora un núcleo de la base a nivel 3 o superior.",
+      "pl": "Ulepsz Rdzeń Bazy do poziomu 3 lub wyższego",
+      "pt-BR": "Melhore um Núcleo da Base para o nível 3 ou acima",
+      "ru": "Требуется центр базы 3-го уровня или выше",
+      "ja": "ベースコアをレベル3以上にアップグレードする",
+      "ko": "기지 코어를 레벨 3 이상으로 업그레이드",
+      "th": "อัปเกรดแกนฐานเป็นระดับ 3 ขึ้นไป",
+      "zh-Hans": "将任意基地核心升级至3级或更高等级",
+      "zh-Hant": "將任一基地核心升級至3級或以上"
+     },
+     "context": "OnHave",
+     "contextValue": "BaseCore_3",
+     "contextNumber": 1
+    },
+    {
+     "id": "2699168344DBBD7FF63C489ECAFF4937",
+     "text": {
+      "en": "Build Ore Excavators on Pure resource deposits",
+      "fr": "Construisez des foreuses mécaniques sur des gisements de ressources pures",
+      "de": "Errichte mechanische Bohrer auf reinen Ressourcenvorkommen",
+      "es": "Construye taladrados mecánicos en depósitos de recursos puros.",
+      "pl": "Zbuduj Ekstraktory Złóż na czystych złożach",
+      "pt-BR": "Construa Brocas Mecânicas e jazidas de recursos puros",
+      "ru": "Постройте механические буры на чистых месторождениях ресурсов",
+      "ja": "純資源鉱床で機械式ドリルを建設する",
+      "ko": "순수 자원 매장지에 기계식 드릴 건설",
+      "th": "สร้างสว่านกลบนแหล่งแร่บริสุทธิ์",
+      "zh-Hans": "在纯净矿床上建造机械钻机",
+      "zh-Hant": "在純淨礦床上建造機械鑽機"
+     },
+     "context": "OnHavePureResourceHarvested",
+     "contextValue": "MechanicalDrill",
+     "contextNumber": 10
+    }
+   ],
+   "unlockedBy": [
+    {
+     "corporation": "SelenianCorporation",
+     "level": 8
+    }
+   ],
+   "icon": "/assets/items/t_mechanicaldrillt2_icon-64.png"
+  },
+  {
+   "id": "BR_PersonalStorageBig",
+   "building": "BD_PersonalStorageBig",
+   "name": {
+    "en": "Large Personal Storage",
+    "fr": "Grand coffre personnel",
+    "de": "Großes persönliches Lager",
+    "es": "Almacén personal grande",
+    "pl": "Duża Szafka Osobista",
+    "pt-BR": "Armazenamento Pessoal Grande",
+    "ru": "Большое личное хранилище",
+    "ja": "大型個人用格納箱",
+    "ko": "대형 개인용 보관함",
+    "th": "ที่เก็บของส่วนตัวขนาดใหญ่",
+    "zh-Hans": "大型私人储物箱",
+    "zh-Hant": "大型私人儲物箱"
+   },
+   "recipe": "CR_PersonalStorageBig",
+   "cost": [
+    {
+     "item": "I_QuartzOre",
+     "amount": 5
+    },
+    {
+     "item": "I_FireWaveOre",
+     "amount": 5
+    },
+    {
+     "item": "I_DataPoint",
+     "amount": 600
+    }
+   ],
+   "inputs": [],
+   "tasks": [
+    {
+     "id": "354158444F8FF4D1360D7E8FCD5B4A73",
+     "text": {
+      "en": "Build Small Personal Storages",
+      "fr": "Construisez des petits coffres personnels",
+      "de": "Errichte kleine persönliche Lager",
+      "es": "Construye almacenes personales pequeños",
+      "pl": "Zbuduj Szafkę Osobistą",
+      "pt-BR": "Construa Armazenamentos Pessoais Pequenos",
+      "ru": "Постройте небольшие личные хранилища",
+      "ja": "小型パーソナルストレージを建設する",
+      "ko": "소형 개인용 보관함 제작",
+      "th": "สร้างพื้นที่จัดเก็บส่วนตัวขนาดเล็ก",
+      "zh-Hans": "建造小型私人储物箱",
+      "zh-Hant": "建造小型私人儲物箱"
+     },
+     "context": "OnBuilt",
+     "contextValue": "PersonalStorage",
+     "contextNumber": 5
+    },
+    {
+     "id": "06768B384E5432A27F4DB39561A4C3C0",
+     "text": {
+      "en": "Loot containers, dead bodies, or drone wrecks found in the world",
+      "fr": "Stockez le butin des conteneurs, corps et épaves de drones trouvés dans le monde",
+      "de": "Plündere Container, Leichen oder Drohnenwracks in der Spielwelt",
+      "es": "Saquea contenedores, cadáveres o drones accidentados que encuentres en el entorno.",
+      "pl": "Przeszukaj pojemniki, trupy lub wraki dronów znajdowane podczas eksploracji",
+      "pt-BR": "Contêineres de espólio, cadáveres e destroços de drones encontrados pelo mundo",
+      "ru": "Соберите добычу из контейнеров, трупов или обломков дронов в мире",
+      "ja": "ワールド内で見つけたコンテナ、死体、ドローンの残骸から略奪したアイテムを保管する",
+      "ko": "월드에서 발견한 컨테이너, 시신 또는 드론 잔해에서 아이템 획득",
+      "th": "ที่เก็บสิ่งของ ศพ หรือซากโดรนที่พบระหว่างสำรวจ",
+      "zh-Hans": "搜刮世界中的容器、尸体或无人机残骸",
+      "zh-Hant": "搜刮世界中的容器、屍體或無人機殘骸"
+     },
+     "context": "OnLootTaken",
+     "contextValue": null,
+     "contextNumber": 50
+    }
+   ],
+   "unlockedBy": [
+    {
+     "corporation": "CleverCorporation",
+     "level": 3
+    }
+   ],
+   "icon": "/assets/items/t_personalstoragebig-64.png"
+  },
+  {
+   "id": "BR_RailT2",
+   "building": "BD_DroneRailT2",
+   "name": {
+    "en": "Rail v.2",
+    "fr": "Rail v2",
+    "de": "Schiene V. 2",
+    "es": "Raíl v. 2",
+    "pl": "Szyna v.2",
+    "pt-BR": "Trilhos v.2",
+    "ru": "Рельс вер.2",
+    "ja": "レール v.2",
+    "ko": "레일 v.2",
+    "th": "รางเวอร์ชัน 2",
+    "zh-Hans": "轨道 v.2",
+    "zh-Hant": "軌道 v.2"
+   },
+   "recipe": "CR_RailT2",
+   "cost": [
+    {
+     "item": "I_QuartzOre",
+     "amount": 40
+    },
+    {
+     "item": "I_FireWaveOre",
+     "amount": 25
+    },
+    {
+     "item": "I_DataPoint",
+     "amount": 1200
+    }
+   ],
+   "inputs": [],
+   "tasks": [
+    {
+     "id": "DD83DE5F450AE528C22F2793D942D5F1",
+     "text": {
+      "en": "Length of Drone Rails built",
+      "fr": "Longueur des rails à drones construits",
+      "de": "Länge der gebauten Drohnenschienen",
+      "es": "Longitud de los raíles de drones construidos",
+      "pl": "Długość zbudowanych Szyn",
+      "pt-BR": "Comprimento de Trilhos de Drones construído",
+      "ru": "Длина проложенных рельсов для дронов",
+      "ja": "建設したドローンレールの総延長",
+      "ko": "설치한 드론 레일의 길이",
+      "th": "ระยะทางรางโดรนที่สร้าง",
+      "zh-Hans": "建造的无人机轨道总长度",
+      "zh-Hant": "建造的無人機軌道總長度"
+     },
+     "context": "OnHave",
+     "contextValue": "RailsLength",
+     "contextNumber": 1000
+    }
+   ],
+   "unlockedBy": [
+    {
+     "corporation": "CleverCorporation",
+     "level": 4
+    }
+   ],
+   "icon": "/assets/items/t_dronerailt2_icon-64.png"
+  },
+  {
+   "id": "BR_RailT3",
+   "building": "BD_DroneRailT3",
+   "name": {
+    "en": "Rail v.3",
+    "fr": "Rail v3",
+    "de": "Schiene V. 3",
+    "es": "Raíl v. 3",
+    "pl": "Szyna v.3",
+    "pt-BR": "Trilhos v.3",
+    "ru": "Рельс вер.3",
+    "ja": "レール v.3",
+    "ko": "레일 v.3",
+    "th": "รางเวอร์ชัน 3",
+    "zh-Hans": "轨道 v.3",
+    "zh-Hant": "軌道 v.3"
+   },
+   "recipe": "CR_RailT3",
+   "cost": [
+    {
+     "item": "I_QuartzOre",
+     "amount": 100
+    },
+    {
+     "item": "I_FireWaveOre",
+     "amount": 40
+    },
+    {
+     "item": "I_DataPoint",
+     "amount": 3000
+    }
+   ],
+   "inputs": [],
+   "tasks": [
+    {
+     "id": "F118B0E64530EDA09D079EB4B72578F9",
+     "text": {
+      "en": "Unlock Drone Rail v.2",
+      "fr": "Déverrouillez les rails à drones v2",
+      "de": "Schalte Drohnenschiene V. 2 frei",
+      "es": "Desbloquea el raíl de drones v.2.",
+      "pl": "Odblokuj Szynę Dronową v.2",
+      "pt-BR": "Desbloqueie Trilho de Drones v.2",
+      "ru": "Откройте рельсы для дронов вер. 2",
+      "ja": "ドローンレールv.2をアンロックする",
+      "ko": "드론 레일 v.2 잠금 해제",
+      "th": "ปลดล็อกรางโดรน v.2",
+      "zh-Hans": "解锁无人机轨道 v.2",
+      "zh-Hant": "解鎖無人機軌道 v.2"
+     },
+     "context": "OnBuildingUpgraded",
+     "contextValue": "DroneRailT2",
+     "contextNumber": 1
+    },
+    {
+     "id": "1CF914874FC403BE65148A9045EB653E",
+     "text": {
+      "en": "Length of Drone Rails built",
+      "fr": "Longueur des rails à drones construits",
+      "de": "Länge der gebauten Drohnenschienen",
+      "es": "Longitud de los raíles de drones construidos",
+      "pl": "Długość zbudowanych Szyn",
+      "pt-BR": "Comprimento de Trilhos de Drones construído",
+      "ru": "Длина проложенных рельсов для дронов",
+      "ja": "建設したドローンレールの総延長",
+      "ko": "설치한 드론 레일의 길이",
+      "th": "ระยะทางรางโดรนที่สร้าง",
+      "zh-Hans": "建造的无人机轨道总长度",
+      "zh-Hant": "建造的無人機軌道總長度"
+     },
+     "context": "OnHave",
+     "contextValue": "RailsLength",
+     "contextNumber": 3000
+    }
+   ],
+   "unlockedBy": [
+    {
+     "corporation": "CleverCorporation",
+     "level": 7
+    }
+   ],
+   "icon": "/assets/items/t_dronerailt3_icon-64.png"
+  },
+  {
+   "id": "BR_SolarPowerGeneratorTier2",
+   "building": "BD_SolarPowerGeneratorTier2",
+   "name": {
+    "en": "Solar Generator v.2",
+    "fr": "Générateur solaire v2",
+    "de": "Solargenerator V. 2",
+    "es": "Generador solar v. 2",
+    "pl": "Generator Słoneczny v.2",
+    "pt-BR": "Gerador Solar v.2",
+    "ru": "Солнечный генератор вер.2",
+    "ja": "ソーラージェネレーター v.2",
+    "ko": "태양광 발전기 v.2",
+    "th": "เครื่องกำเนิดไฟฟ้าพลังงานแสงอาทิตย์เวอร์ชัน 2",
+    "zh-Hans": "太阳能发电机 v.2",
+    "zh-Hant": "太陽能發電機 v.2"
+   },
+   "recipe": "CR_SolarPowerGeneratorTier2",
+   "cost": [
+    {
+     "item": "I_QuartzOre",
+     "amount": 20
+    },
+    {
+     "item": "I_FireWaveOre",
+     "amount": 15
+    },
+    {
+     "item": "I_DataPoint",
+     "amount": 1500
+    }
+   ],
+   "inputs": [],
+   "tasks": [
+    {
+     "id": "3486EFAD41CC159DF8B59194C1EBB937",
+     "text": {
+      "en": "Total Power consumed by buildings",
+      "fr": "Total d’électricité consommée par les bâtiments",
+      "de": "Insgesamt von Konstruktionen verbrauchter Strom",
+      "es": "Energía total consumida por los edificios",
+      "pl": "Łączna Moc zużyta przez Budynki",
+      "pt-BR": "Energia total consumida por estruturas",
+      "ru": "Общее количество энергии, потребляемой конструкциями",
+      "ja": "建物で消費された総電力",
+      "ko": "건축물에서 사용하는 총 전력",
+      "th": "พลังงานทั้งหมดที่สิ่งปลูกสร้างใช้",
+      "zh-Hans": "建筑总能耗",
+      "zh-Hant": "建築總耗能"
+     },
+     "context": "OnHave",
+     "contextValue": "ElectricityConsumed",
+     "contextNumber": 500
+    }
+   ],
+   "unlockedBy": [
+    {
+     "corporation": "MoonCorporation",
+     "level": 4
+    }
+   ],
+   "icon": "/assets/items/t_solarpowergeneratort2_icon-64.png"
+  },
+  {
+   "id": "BR_Storage",
+   "building": "BD_Storage",
+   "name": {
+    "en": "Storage Depot v.2",
+    "fr": "Entrepôt v2",
+    "de": "Lagerdepot V. 2",
+    "es": "Depósito de almacenamiento v. 2",
+    "pl": "Magazyn v.2",
+    "pt-BR": "Depósito de Armazenamento v.2",
+    "ru": "Склад хранения вер.2",
+    "ja": "ストレージデポ v.2",
+    "ko": "보관 창고 v.2",
+    "th": "คลังเก็บของเวอร์ชัน 2",
+    "zh-Hans": "储物仓库 v.2",
+    "zh-Hant": "儲物倉庫 v.2"
+   },
+   "recipe": "CR_Storage",
+   "cost": [
+    {
+     "item": "I_QuartzOre",
+     "amount": 60
+    },
+    {
+     "item": "I_FireWaveOre",
+     "amount": 25
+    },
+    {
+     "item": "I_DataPoint",
+     "amount": 2000
+    }
+   ],
+   "inputs": [],
+   "tasks": [
+    {
+     "id": "EB86535843841894BB553C9AF132F159",
+     "text": {
+      "en": "Build Storage v.1",
+      "fr": "Construisez un entrepôt v1",
+      "de": "Errichte ein Lager V. 1",
+      "es": "Construye el almacén v. 1.",
+      "pl": "Zbuduj Magazyn v.1",
+      "pt-BR": "Construa Armazenamento v.1",
+      "ru": "Постройте склад вер. 1",
+      "ja": "ストレージv.1を建設する",
+      "ko": "보관함 v.1 제작",
+      "th": "สร้างที่เก็บของ v.1",
+      "zh-Hans": "建造储物仓库 v.1",
+      "zh-Hant": "建造儲物倉庫 v.1"
+     },
+     "context": "OnHave",
+     "contextValue": "ResourceRedistributor",
+     "contextNumber": 20
+    }
+   ],
+   "unlockedBy": [
+    {
+     "corporation": "CleverCorporation",
+     "level": 6
+    }
+   ],
+   "icon": "/assets/items/t_storage_icon-64.png"
+  },
+  {
+   "id": "BR_StorageDepot",
+   "building": "BD_StorageDepot",
+   "name": {
+    "en": "Expandable Storage",
+    "fr": "Coffre extensible",
+    "de": "Erweiterbares Lager",
+    "es": "Almacén ampliable",
+    "pl": "Rozciągalny Magazyn",
+    "pt-BR": "Armazenamento Expansível",
+    "ru": "Расширяемое хранилище",
+    "ja": "拡張可能ストレージ",
+    "ko": "확장형 보관함",
+    "th": "ที่เก็บของแบบขยายได้",
+    "zh-Hans": "可扩展仓库",
+    "zh-Hant": "可擴展倉庫"
+   },
+   "recipe": "CR_StorageDepot",
+   "cost": [
+    {
+     "item": "I_QuartzOre",
+     "amount": 90
+    },
+    {
+     "item": "I_FireWaveOre",
+     "amount": 30
+    },
+    {
+     "item": "I_DataPoint",
+     "amount": 6000
+    }
+   ],
+   "inputs": [],
+   "tasks": [
+    {
+     "id": "B64B81F24810CF3458D313B503FC7D1B",
+     "text": {
+      "en": "Build Storage v.2",
+      "fr": "Construisez un entrepôt v2",
+      "de": "Errichte ein Lager V. 2",
+      "es": "Construye el almacén v. 2.",
+      "pl": "Zbuduj Magazyn v.2",
+      "pt-BR": "Construa Armazenamento v.2",
+      "ru": "Постройте склад вер. 2",
+      "ja": "ストレージv.2を建設する",
+      "ko": "보관함 v.2 제작",
+      "th": "สร้างที่เก็บของ v.2",
+      "zh-Hans": "建造储物仓库 v.2",
+      "zh-Hant": "建造儲物倉庫 v.2"
+     },
+     "context": "OnHave",
+     "contextValue": "RedistributorMK2",
+     "contextNumber": 30
+    },
+    {
+     "id": "8789CC7247478BDB4575CDA33311AD28",
+     "text": {
+      "en": "Total Power available in grid",
+      "fr": "Total d’électricité disponible",
+      "de": "Insgesamt verfügbarer Strom im Stromnetz",
+      "es": "Energía total disponible en la red",
+      "pl": "Łączna Moc dostępna w połączeniu",
+      "pt-BR": "Energia total disponível na rede",
+      "ru": "Общее количество доступной энергии в сети",
+      "ja": "グリッド内で使用可能な総電力",
+      "ko": "사용 가능한 그리드 내 총 전력",
+      "th": "พลังงานทั้งหมดที่มีในพื้นที่",
+      "zh-Hans": "电网总可用功率",
+      "zh-Hant": "電網總可用功率"
+     },
+     "context": "OnHave",
+     "contextValue": "ElectricityProduced",
+     "contextNumber": 15000
+    },
+    {
+     "id": "45BA06D14CE3C92A7BDDE2B9E9D8E6B7",
+     "text": {
+      "en": "Upgrade a Base Core",
+      "fr": "Améliorez une tour de base",
+      "de": "Verbessere einen Basiskern",
+      "es": "Mejora un núcleo de la base.",
+      "pl": "Ulepsz Rdzeń Bazy",
+      "pt-BR": "Melhora um Núcleo da Base",
+      "ru": "Улучшить центр базы",
+      "ja": "ベースコアをアップグレードする",
+      "ko": "기지 코어 업그레이드",
+      "th": "อัปเกรดแกนฐาน",
+      "zh-Hans": "升级一个基地核心",
+      "zh-Hant": "升級一個基地核心"
+     },
+     "context": "OnBaseCoreUpgrade",
+     "contextValue": null,
+     "contextNumber": 1
+    }
+   ],
+   "unlockedBy": [
+    {
+     "corporation": "CleverCorporation",
+     "level": 8
+    }
+   ],
+   "icon": "/assets/items/t_storagedepot_icon-64.png"
+  },
+  {
+   "id": "BR_SynthesizerTier2",
+   "building": "BD_SynthetizerTier2",
+   "name": {
+    "en": "Compounder v.2",
+    "fr": "Synthétiseur v2",
+    "de": "Aufbereiter V. 2",
+    "es": "Componedor v. 2",
+    "pl": "Spajacz v.2",
+    "pt-BR": "Substanciadora v.2",
+    "ru": "Смешиватель вер.2",
+    "ja": "コンパウンダーv.2",
+    "ko": "합성기 v.2",
+    "th": "เครื่องผสมสารรุ่นที่ 2",
+    "zh-Hans": "化合反应炉 v.2",
+    "zh-Hant": "化合反應爐 v.2"
+   },
+   "recipe": "CR_SynthesizerTier2",
+   "cost": [
+    {
+     "item": "I_QuartzOre",
+     "amount": 100
+    },
+    {
+     "item": "I_FireWaveOre",
+     "amount": 50
+    },
+    {
+     "item": "I_DataPoint",
+     "amount": 10000
+    }
+   ],
+   "inputs": [],
+   "tasks": [
+    {
+     "id": "CDA9800B45D37E4AE8138FACC5E76715",
+     "text": {
+      "en": "Have a Base Core upgraded to Level 4 or higher",
+      "fr": "Ayez une tour de base améliorée au niveau 4 ou supérieur",
+      "de": "Besitze einen Basiskern, der auf Stufe 4 oder höher verbessert wurde",
+      "es": "Mejora un núcleo de la base a nivel 4 o superior.",
+      "pl": "Ulepsz Rdzeń Bazy do poziomu 4 lub wyższego",
+      "pt-BR": "Melhore um Núcleo da Base para o nível 4 ou acima",
+      "ru": "Требуется центр базы 4-го уровня или выше",
+      "ja": "ベースコアをレベル4以上にアップグレードする",
+      "ko": "기지 코어를 레벨 4 이상으로 업그레이드",
+      "th": "อัปเกรดแกนฐานเป็นระดับ 4 ขึ้นไป",
+      "zh-Hans": "将任意基地核心升级至4级或更高等级",
+      "zh-Hant": "將任一基地核心升級至4級或以上"
+     },
+     "context": "OnHave",
+     "contextValue": "BaseCore_4",
+     "contextNumber": 1
+    },
+    {
+     "id": "9FD8D0424C79C940A5D910AD85A3206C",
+     "text": {
+      "en": "Unlock all Compounder recipes",
+      "fr": "Déverrouillez tous les schémas du synthétiseur",
+      "de": "Schalte alle Aufbereiter-Anleitungen frei",
+      "es": "Desbloquea todas las recetas del componedor.",
+      "pl": "Odblokuj wszystkie przepisy dla Spajacza",
+      "pt-BR": "Desbloqueie todas as fórmulas da Substanciadora",
+      "ru": "Откройте все рецепты смешивателя",
+      "ja": "すべてのコンパウンダーレシピをアンロックする",
+      "ko": "모든 합성기 제조법 잠금 해제",
+      "th": "ปลดล็อกสูตรเครื่องประสมทั้งหมด",
+      "zh-Hans": "解锁所有化合反应炉配方",
+      "zh-Hant": "解鎖所有化合反應爐配方"
+     },
+     "context": "OnAllRecipesUnlocked",
+     "contextValue": "Synthetizer",
+     "contextNumber": 1
+    }
+   ],
+   "unlockedBy": [
+    {
+     "corporation": "FutureCorporation",
+     "level": 10
+    }
+   ],
+   "icon": "/assets/items/t_synthetizertier2_icon-64.png"
+  },
+  {
+   "id": "BR_WindPowerGeneratorTier2",
+   "building": "BD_WindPowerGeneratorTier2",
+   "name": {
+    "en": "Wind Turbine v.2",
+    "fr": "Éolienne v2",
+    "de": "Windturbine V. 2",
+    "es": "Turbina eólica v. 2",
+    "pl": "Turbina Wiatrowa v.2",
+    "pt-BR": "Turbina Eólica v.2",
+    "ru": "Ветровая турбина вер.2",
+    "ja": "ウィンドタービン v.2",
+    "ko": "풍력 터빈 v.2",
+    "th": "กังหันลมเวอร์ชัน 2",
+    "zh-Hans": "风力涡轮机 v.2",
+    "zh-Hant": "風力渦輪機 v.2"
+   },
+   "recipe": "CR_WindPowerGeneratorTier2",
+   "cost": [
+    {
+     "item": "I_QuartzOre",
+     "amount": 95
+    },
+    {
+     "item": "I_FireWaveOre",
+     "amount": 35
+    },
+    {
+     "item": "I_DataPoint",
+     "amount": 8000
+    }
+   ],
+   "inputs": [],
+   "tasks": [
+    {
+     "id": "B43F5AD7497AF923B2D03EB668F23F16",
+     "text": {
+      "en": "Have a Base Core upgraded to Level 3 or higher",
+      "fr": "Ayez une tour de base améliorée au niveau 3 ou supérieur",
+      "de": "Besitze einen Basiskern, der auf Stufe 3 oder höher verbessert wurde",
+      "es": "Mejora un núcleo de la base a nivel 3 o superior.",
+      "pl": "Ulepsz Rdzeń Bazy do poziomu 3 lub wyższego",
+      "pt-BR": "Melhore um Núcleo da Base para o nível 3 ou acima",
+      "ru": "Требуется центр базы 3-го уровня или выше",
+      "ja": "ベースコアをレベル3以上にアップグレードする",
+      "ko": "기지 코어를 레벨 3 이상으로 업그레이드",
+      "th": "อัปเกรดแกนฐานเป็นระดับ 3 ขึ้นไป",
+      "zh-Hans": "将任意基地核心升级至3级或更高等级",
+      "zh-Hant": "將任一基地核心升級至3級或以上"
+     },
+     "context": "OnHave",
+     "contextValue": "BaseCore_3",
+     "contextNumber": 1
+    },
+    {
+     "id": "4B335F7044AC381133625B987101AF86",
+     "text": {
+      "en": "Total Power consumed by buildings",
+      "fr": "Total d’électricité consommée par les bâtiments",
+      "de": "Insgesamt von Konstruktionen verbrauchter Strom",
+      "es": "Energía total consumida por los edificios",
+      "pl": "Łączna Moc zużyta przez Budynki",
+      "pt-BR": "Energia total consumida por estruturas",
+      "ru": "Общее количество энергии, потребляемой конструкциями",
+      "ja": "建物で消費された総電力",
+      "ko": "건축물에서 사용하는 총 전력",
+      "th": "พลังงานทั้งหมดที่สิ่งปลูกสร้างใช้",
+      "zh-Hans": "建筑总能耗",
+      "zh-Hant": "建築總耗能"
+     },
+     "context": "OnHave",
+     "contextValue": "ElectricityConsumed",
+     "contextNumber": 6000
+    }
+   ],
+   "unlockedBy": [
+    {
+     "corporation": "MoonCorporation",
+     "level": 10
+    }
+   ],
+   "icon": "/assets/items/t_windpowergeneratort2_icon-64.png"
+  }
+ ]
+}

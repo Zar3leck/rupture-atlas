@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Container version="2">
+  <Name>RuptureAtlas</Name>
+  <Repository>ghcr.io/zar3leck/rupture-atlas:latest</Repository>
+  <Registry>https://github.com/Zar3leck/rupture-atlas/pkgs/container/rupture-atlas</Registry>
+  <Support>https://github.com/Zar3leck/rupture-atlas/issues</Support>
+  <Project>https://github.com/Zar3leck/rupture-atlas</Project>
+  <ReadMe>https://github.com/Zar3leck/rupture-atlas#readme</ReadMe>
+  <TemplateURL>https://raw.githubusercontent.com/Zar3leck/rupture-atlas/main/unraid/rupture-atlas.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/Zar3leck/rupture-atlas/main/web/assets/icons/round-96.png</Icon>
+  <DonateText>Support the development of Rupture Atlas</DonateText>
+  <DonateLink>https://ko-fi.com/zareleck</DonateLink>
+  <Network>bridge</Network>
+  <Privileged>false</Privileged>
+  <Shell>bash</Shell>
+  <Category>GameServers:</Category>
+  <Overview>A complete StarRupture dedicated server with its own web interface, in a single container. StarRupture is developed and published by Creepy Jar; Rupture Atlas is an unofficial community project. Everything is inside. The official game server (run with Wine) is installed by SteamCMD on the first start, then updated only when you ask. Every game save is archived and verified, the game saves before it stops and when the last player leaves, several worlds can live side by side, and restarts can be planned. A web interface for everything else. A guided first setup (new world, or continue a save you upload), the state of the server with start, stop and save, the fire wave countdown, alien attacks, an interactive map of the planet with fog of war, the players, the chat and its commands, the game settings of each world, archives and restore, passwords and the container log. Sign-in with Steam, 12 languages. Secure by default. Only the game (UDP) and the interface are published. The game management service stays inside the container. From the Internet, the interface requires HTTPS.</Overview>
+  <WebUI>http://[IP]:[PORT:8780]/</WebUI>
+  <ExtraParams>--stop-timeout=100</ExtraParams>
+  <Requires>Before you start: an empty folder for the server (the game, about 21 GB, is installed into it, plus as much again for a later game update); your Steam ID (SteamID64) in the field below, without which the container does not start; at least 8 GB of memory for the game. Forward UDP 7777 on your router for players outside your network. Then open the WebUI: it guides the first setup while the game downloads.</Requires>
+  <Config Name="Server data" Target="/home/steam/server-files" Default="/mnt/user/appdata/rupture-atlas" Mode="rw" Type="Path" Display="always" Required="true" Mask="false" Description="Everything the server keeps: the game, its worlds, their archives and the settings of the web interface. Use an empty folder for a new server, never the folder of another running server.">/mnt/user/appdata/rupture-atlas</Config>
+  <Config Name="Game ports" Target="7777-7786" Default="7777-7786" Mode="udp" Type="Port" Display="always" Required="true" Mask="false" Description="UDP ports kept for the game. One is used: 7777, unless you choose another one in the web interface (Administration, Server settings, Network), with nothing to change here. Forward the one in use on your router, UDP only, for players outside your network. Already taken on this server? Put another range in both fields, for example 7790-7799, then choose the port in the interface. TCP is never published: the management service of the game stays inside the container.">7777-7786</Config>
+  <Config Name="Web interface port" Target="8780" Default="8780" Mode="tcp" Type="Port" Display="always" Required="true" Mask="false" Description="Port of the web interface (WebUI button), set here only: change the Host Port. It answers HTTP and HTTPS. HTTP is accepted from your local network only; from the Internet, use https:// on this port (a self-signed certificate is created for you, the browser warns once) or an HTTPS reverse proxy.">8780</Config>
+  <Config Name="Administrator Steam ID" Target="ADMIN_STEAM_ID" Default="" Type="Variable" Display="always" Required="true" Mask="false" Description="Required. SteamID64 (17 digits, starting with 7656119) of the main administrator: the only account that can open the interface until the first setup is done, and the only one that can read the administrator password of the game. Find it at https://store.steampowered.com/account/ under your account name." Mode=""></Config>
+  <Config Name="Time zone" Target="TZ" Default="" Type="Variable" Display="always" Required="false" Mask="false" Description="Time zone of the log and the interface, for example Europe/Paris or America/New_York. Blank uses UTC." Mode=""></Config>
+  <Config Name="Public address of the interface" Target="WEB_ADDRESS" Default="" Type="Variable" Display="advanced" Required="false" Mask="false" Description="Domain name used to open the web interface from the Internet, for example atlas.example.com (several separated by commas). Steam sign-in works only there and on your local network. Can also be set in Administration." Mode=""></Config>
+  <Config Name="Start the game with the container" Target="GAME_AUTOSTART" Default="On|Off" Type="Variable" Display="advanced" Required="true" Mask="false" Description="On starts the game server with the container, once the first setup is done. Off waits for a start from the web interface. The interface stays online in both cases." Mode="">On</Config>
+</Container>
