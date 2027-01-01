@@ -6,7 +6,7 @@
 [![Release](https://img.shields.io/github/v/release/Zar3leck/rupture-atlas)](https://github.com/Zar3leck/rupture-atlas/releases)
 [![License: AGPL-3.0-or-later](https://img.shields.io/badge/license-AGPL--3.0--or--later-blue)](LICENSE)
 
-[Quick start](#quick-start) · [Live demo](https://demo.rupture-atlas.com) · [Documentation](docs/README.md) · [Commands](docs/commands.md) · [Contributing](CONTRIBUTING.md)
+[Quick start](#quick-start) · [Online tools](https://rupture-atlas.com) · [Live demo](https://demo.rupture-atlas.com) · [Documentation](docs/README.md) · [Commands](docs/commands.md) · [Contributing](CONTRIBUTING.md)
 
 [StarRupture](https://starrupture-game.com/) is an open-world survival and factory-building game by [Creepy Jar](https://www.creepyjar.com/). Rupture Atlas runs its official dedicated server and adds what a server owner needs: installation through Steam, verified save archives, several worlds, clean shutdowns, and a web page to manage and follow everything.
 
@@ -15,6 +15,18 @@ Players install nothing. You need no command line once the container runs.
 > Rupture Atlas is an unofficial community project. It is not affiliated with or endorsed by Creepy Jar.
 
 ![Server page: state of the game, fire wave countdown, attack on a base core and world progress](docs/images/server.png)
+
+## No server? Use the tools online
+
+**[rupture-atlas.com](https://rupture-atlas.com)** gives you the tools of Rupture Atlas in your browser, free, without an account and without installing anything:
+
+- **Map** of the whole planet, in 2D and 3D: caves, deposits, monoliths, Geo Scanners, abandoned bases.
+- **Encyclopedia** of every machine, item and recipe.
+- **Production calculator.**
+- **Your own save:** open it to see your world on the map, change it, and download it again. It stays on your computer, nothing is sent.
+- **Password files** for any StarRupture dedicated server.
+
+To see the server interface itself, open the **[live demo](https://demo.rupture-atlas.com)**: a simulated server, yours to try. The site is a separate service of the author; its code is not in this repository.
 
 ## What it does
 
@@ -44,22 +56,26 @@ Players install nothing. You need no command line once the container runs.
 - Players sign in with Steam and see the server and their own map. You choose who is an administrator.
 - 12 languages, on any screen from a phone to an ultrawide monitor.
 
+## In pictures
+
 | | |
 |---|---|
-| ![Interactive map of the planet, in 2D](docs/images/map.png) | ![The same map in 3D, with the terrain and the models of the game](docs/images/map-3d.png) |
-| ![Encyclopedia of the machines and items](docs/images/encyclopedia.png) | ![Production calculator](docs/images/calculator.png) |
-
-**Try it without installing anything.** The [live demo](https://demo.rupture-atlas.com) shows a simulated server. The map, the encyclopedia, the calculator and a save editor are also online on [rupture-atlas.com](https://rupture-atlas.com), free and without an account. That site is a separate service of the author; its code is not in this repository.
+| ![Interactive map of the planet, in 2D](docs/images/map.png)<br>The map, with the icons of the game | ![The same map in 3D, with the terrain and the models of the game](docs/images/map-3d.png)<br>The same map in 3D |
+| ![Commands, on the server page](docs/images/commands.png)<br>Commands, typed in the game or clicked on the page | ![Announcements and rights of the commands](docs/images/ingame.png)<br>Announcements, and who may use each command |
+| ![Worlds and their archives](docs/images/worlds.png)<br>Worlds and archives, with what changed in each | ![Production calculator](docs/images/calculator.png)<br>Production calculator |
+| ![Encyclopedia of the machines and items](docs/images/encyclopedia.png)<br>Encyclopedia | ![rupture-atlas.com, the tools without a server](docs/images/site.png)<br>The same tools online, without a server |
 
 ## Quick start
 
 **You need** a Linux x86-64 host with Docker (Unraid is fully supported), 8 GB of memory for the game, about 25 GB of disk, and your [SteamID64](https://store.steampowered.com/account/) (17 digits, under your account name).
 
-**Unraid.** In the *Docker* tab, *Add Container*, paste this template URL, set the data folder and your Steam ID, then *Apply*:
+**Unraid.** Open the *Terminal* of Unraid and download the template:
 
-```text
-https://raw.githubusercontent.com/Zar3leck/rupture-atlas/main/unraid/rupture-atlas.xml
+```bash
+wget -O /boot/config/plugins/dockerMan/templates-user/my-RuptureAtlas.xml https://raw.githubusercontent.com/Zar3leck/rupture-atlas/main/unraid/rupture-atlas.xml
 ```
+
+Then, in the *Docker* tab, *Add Container*, choose **RuptureAtlas** in the *Template* list, set the data folder and your Steam ID, and *Apply*.
 
 **Docker Compose.** Download [compose.yaml](compose.yaml), set `ADMIN_STEAM_ID` and `TZ`, then:
 

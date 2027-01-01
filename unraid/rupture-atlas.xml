@@ -8,6 +8,11 @@
   <ReadMe>https://github.com/Zar3leck/rupture-atlas#readme</ReadMe>
   <TemplateURL>https://raw.githubusercontent.com/Zar3leck/rupture-atlas/main/unraid/rupture-atlas.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/Zar3leck/rupture-atlas/main/web/assets/icons/round-96.png</Icon>
+  <Screenshot>https://raw.githubusercontent.com/Zar3leck/rupture-atlas/main/docs/images/server.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Zar3leck/rupture-atlas/main/docs/images/map.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Zar3leck/rupture-atlas/main/docs/images/map-3d.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Zar3leck/rupture-atlas/main/docs/images/commands.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Zar3leck/rupture-atlas/main/docs/images/worlds.png</Screenshot>
   <DonateText>Support the development of Rupture Atlas</DonateText>
   <DonateLink>https://ko-fi.com/zareleck</DonateLink>
   <Network>bridge</Network>

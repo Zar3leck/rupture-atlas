@@ -4,7 +4,7 @@
 
 Installed through Steam, managed from a web page: verified save archives, several worlds, custom game options, live map in 2D and 3D, commands in the chat, scheduled restarts. Players install nothing. 12 languages.
 
-[Live demo](https://demo.rupture-atlas.com) · [Source code](https://github.com/Zar3leck/rupture-atlas) · [Documentation](https://github.com/Zar3leck/rupture-atlas/blob/main/docs/README.md)
+[Online tools, without a server](https://rupture-atlas.com) · [Live demo](https://demo.rupture-atlas.com) · [Source code](https://github.com/Zar3leck/rupture-atlas) · [Documentation](https://github.com/Zar3leck/rupture-atlas/blob/main/docs/README.md)
 
 ```bash
 docker run -d --name rupture-atlas --restart unless-stopped --stop-timeout 100 \
@@ -14,7 +14,7 @@ docker run -d --name rupture-atlas --restart unless-stopped --stop-timeout 100 \
   zar3leck/rupture-atlas:latest
 ```
 
-Then open `http://<server address>:8780/` and sign in with Steam.
+Then open `http://<server address>:8780/` and sign in with Steam. On Unraid, use the template: [Installation](https://github.com/Zar3leck/rupture-atlas/blob/main/docs/installation.md#unraid).
 
 | | |
 |---|---|

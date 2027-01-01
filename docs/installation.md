@@ -12,8 +12,11 @@ Rupture Atlas is one image, `ghcr.io/zar3leck/rupture-atlas`, for Linux x86-64. 
 
 ## Unraid
 
-1. In the *Docker* tab, choose *Add Container*, then paste the template URL in *Template*:
-   `https://raw.githubusercontent.com/Zar3leck/rupture-atlas/main/unraid/rupture-atlas.xml`
+1. Open the *Terminal* of Unraid (top right of its page) and download the template:
+   ```bash
+   wget -O /boot/config/plugins/dockerMan/templates-user/my-RuptureAtlas.xml https://raw.githubusercontent.com/Zar3leck/rupture-atlas/main/unraid/rupture-atlas.xml
+   ```
+   Then, in the *Docker* tab, choose *Add Container* and pick **RuptureAtlas** in the *Template* list, under *User templates*.
 2. Set **Server data** to an empty folder, for example `/mnt/user/appdata/rupture-atlas`.
 3. Set **Administrator Steam ID**.
 4. Keep the game ports 7777 to 7786 (UDP) and the web interface port 8780 (TCP). If some are taken on your server, see [Using another game port](#using-another-game-port).
